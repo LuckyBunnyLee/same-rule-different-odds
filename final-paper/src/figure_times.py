@@ -7,7 +7,7 @@ def draw(medals,shifts,pairs,coeff,cases,photo):
     def text(x,y,value,**kw):
         kw.setdefault('fontsize',8);kw.setdefault('va','top')
         return fig.text(x/W,1-y/H,value,**kw)
-    text(16.38,4.6,'If the delay is in the signal, it is in the time.',fontsize=11.2,fontweight='bold')
+    text(16.38,4.6,'A delay at the start is a delay at the finish.',fontsize=11.2,fontweight='bold')
     text(16.38,22,'The clock and the reaction time start from the same gun.',color=GRAY)
     text(16.38,35,'A  A start line can be worth\nmore than a medal.',fontsize=9.4,fontweight='bold',linespacing=1.1)
     text(248,41,'B  Same time on the clock,\na different race.',fontsize=9.4,fontweight='bold',linespacing=1.1)
@@ -95,7 +95,7 @@ def draw(medals,shifts,pairs,coeff,cases,photo):
     finish=csv('finishing/lane_fixed_effects.csv')
     finish=finish[(finish.championship=='WCH2025')&(finish.line=='100m_line')&(finish.outcome=='finish_ms')&finish.matched_reactions].iloc[0]
     reaction=js('finishing/reaction_sanity.json')
-    text(16.38,318.5,f'Replays that assume the measured shift is a delay in the start signal; they change no result.\nFinishing times at the Tokyo 100 m line rise {finish.b:.1f} ms per lane (95% interval {finish.lo:.1f} to {finish.hi:.1f}); readings rise {reaction["b"]:.1f}.',color=GRAY)
+    text(16.38,325.37890625,'Replays hold each run fixed and change no official result.',va='baseline',color=GRAY)
     save(fig,'figure_times')
 
 def main():

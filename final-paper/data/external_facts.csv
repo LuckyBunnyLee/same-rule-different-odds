@@ -9,20 +9,20 @@ line,kind,token,reason
 30,published prior-work fact,five,"The number of championships compared in reference 8 is a supplied publication fact, not a regenerated result of this paper."
 30,published threshold proposal,0.115,Published proposal; source interpretation is outside numerical regeneration.
 36,published prior-work fact,Five,Five championships compared in reference 8; supplied external publication fact.
-130,external fact,five,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
-130,external fact,nine,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
-130,external fact,100,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
-130,external fact,one,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
-130,external fact,100,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
-130,external fact,one,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
-146,external fact,109,Published sex-specific limits [12]; external source evidence.
-146,external fact,121,Published sex-specific limits [12]; external source evidence.
-168,external fact,1996,Published starting-sound interpretation [21]; external source evidence.
-168,external fact,15,Published lane and sound-intensity findings [14]; external source evidence.
-168,external fact,2004,Published lane and sound-intensity findings [14]; external source evidence.
-168,external fact,18,Published lane and sound-intensity findings [14]; external source evidence.
-168,external fact,80,Published lane and sound-intensity findings [14]; external source evidence.
-168,external fact,120,Published lane and sound-intensity findings [14]; external source evidence.
+132,external fact,five,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
+132,external fact,nine,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
+132,external fact,100,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
+132,external fact,one,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
+132,external fact,100,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
+132,external fact,one,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
+148,external fact,109,Published sex-specific limits [12]; external source evidence.
+148,external fact,121,Published sex-specific limits [12]; external source evidence.
+170,external fact,1996,Published starting-sound interpretation [21]; external source evidence.
+170,external fact,15,Published lane and sound-intensity findings [14]; external source evidence.
+170,external fact,2004,Published lane and sound-intensity findings [14]; external source evidence.
+170,external fact,18,Published lane and sound-intensity findings [14]; external source evidence.
+170,external fact,80,Published lane and sound-intensity findings [14]; external source evidence.
+170,external fact,120,Published lane and sound-intensity findings [14]; external source evidence.
 178,external fact,0.1,Rule-book wind reporting/record limit [6]; external regulatory fact.
 178,external fact,2.0,Rule-book wind reporting/record limit [6]; external regulatory fact.
 180,published photo-finish margin,0.005,"The 0.005 s margin is a published sporting-history fact in reference 17, not regenerated from rounded hundredths."

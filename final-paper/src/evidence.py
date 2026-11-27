@@ -214,10 +214,12 @@ def main():
     finish=csv('lanes/finish_adjustments.csv');pair=finish[finish.model.eq('source')&finish.event.eq('100mH')&finish.sex.eq('W')&finish['round'].eq('F')&finish.lane.isin([2,9])]
     assert len(pair)==2 and pair.finish_s.nunique()==1
     add('lanes.tokyo_hurdles_shared_finish_s',pair.finish_s.iloc[0],'lanes/finish_adjustments.csv#source/100mH/W/F/lanes2and9')
+    add('lanes.tokyo_hurdles_lower_place',pair.old_rank.min(),'lanes/finish_adjustments.csv#source/100mH/W/F/lanes2and9/old_rank')
+    add('lanes.tokyo_hurdles_upper_place',pair.old_rank.max(),'lanes/finish_adjustments.csv#source/100mH/W/F/lanes2and9/old_rank')
     z=csv('lanes/finish_summary.csv');z=z[z.model.eq('source')].iloc[0]
     add('lanes.tokyo_changed_time_qualifiers',z.qualification_entries,'lanes/finish_summary.csv#source/qualification_entries')
     add('lanes.tokyo_changed_medals',z.medal_order_changes,'lanes/finish_summary.csv#source/medal_order_changes')
-    for path in ['wind_rounding','research_randomization','capture_recapture','finishing_speeds','wind_extended']:
+    for path in ['wind_rounding','research_randomization','capture_recapture','finishing_speeds','wind_extended','derived_statements','shape_evidence','band_evidence','count_evidence','split_evidence']:
         rows.extend(csv(path+'/metrics.csv').to_dict('records'))
     pd.DataFrame(rows).to_csv(OUT/'metrics.csv',index=False,lineterminator='\n')
     print(f'{len(rows)} traceable numeric metrics generated.',flush=True)

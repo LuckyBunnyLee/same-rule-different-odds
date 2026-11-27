@@ -44,8 +44,10 @@ def main():
     medal_summary=pd.read_csv(OUT/'medals/summary.csv')
     medal_facts=json.loads((OUT/'medals/facts.json').read_text())
     additional={}
-    for name,path in [('finishing','finishing/independent_validation.json'),('wind_all','wind_all/independent_validation.json'),('scales','scales/independent_validation.json'),('search','search/independent_validation.json'),('end_of_day','end_of_day/independent_validation.json'),('new_analyses','new_analyses/validation.json'),('updated_analyses','updated_checks/validation.json'),('wind_and_start_analyses','wind_extended/validation.json')]:
+    for name,path in [('finishing','finishing/independent_validation.json'),('wind_all','wind_all/independent_validation.json'),('scales','scales/independent_validation.json'),('search','search/independent_validation.json'),('end_of_day','end_of_day/independent_validation.json'),('new_analyses','new_analyses/validation.json'),('updated_analyses','updated_checks/validation.json'),('wind_and_start_analyses','wind_extended/validation.json'),('derived_statements','derived_statements/validation.json')]:
         additional[name]=json.loads((OUT/path).read_text());assert additional[name]['passed']
+    for evidence_stage in ['shape','band','count','split']:
+        result=json.loads((OUT/(evidence_stage+'_evidence/validation.json')).read_text());assert result['passed']
     rows=[]
     for r in ledger.to_dict('records'):
         status='FAIL';actual='not regenerated';source='';metric='';note=r['note']
@@ -78,6 +80,7 @@ def main():
     for row in mapping:assert (OUT/'figures'/(row['output']+'.png')).is_file() and (OUT/'figures'/(row['output']+'.pdf')).is_file()
     failed=report[report.status.eq('FAIL')];empirical=report[report.scope.eq('estimate')]
     summary=dict(rows=len(report),pass_rows=int(report.status.eq('PASS').sum()),fail_rows=len(failed),empirical_rows=len(empirical),empirical_pass=int(empirical.status.eq('PASS').sum()),external_occurrences=len(external),figures=9,independent_check_programs=len(checks)+4+len(additional),equation_definition_checks=len(equations['checks']),equation_definition_failures=0,calibration_zero_error_gap=calibration_check['zero_error_odds_gap'],calibration_with_offset_uncertainty_gap=calibration_check['with_offset_uncertainty_odds_gap'],prospective_targets=len(target_rows),prospective_target_failures=sum(r['status']=='FAIL' for r in target_rows),complete_paper_match=failed.empty,execution_completed=True,single_paper=True)
+    summary['evidence_source_reference_stage_checks']=4
     summary['unverified_external_identification_judgments']=int(external.kind.str.startswith('unverified').sum())
     (OUT/'verification.json').write_text(json.dumps(summary,indent=2)+'\n',encoding='utf-8')
     notes=json.loads((ROOT/'data/audit_scope.json').read_text());outside=json.loads((ROOT/'data/external_statements.json').read_text())
@@ -87,7 +90,7 @@ def main():
       f"Unverified numeric identification counts outside the ledger: {summary['unverified_external_identification_judgments']}. The exact 32-link lower bound is tabulated separately.",
       '', '## Exceptions and source limits', '', '| Line | Exact sentence | Interpretation |','|---:|---|---|']
     for r in notes:lines.append('| '+' | '.join(str(r[k]).replace('|','/') for k in ['line','sentence','interpretation'])+' |')
-    lines+=['','## End-of-day update check','','The final printed end-of-day range 0.46 to 0.53 in place of 0.38 to 0.46 agrees with the all/no-review endpoints. The earlier 0.46 versus 0.38 comparison is correct with all reviews settled. The end-of-day settled result and the start-by-start unsettled result happen to round to the same 0.46. State the review assumption explicitly. The end-of-day range with all/no reviews settled is 0.46 to 0.53; early passing is 11.15 to 11.43 percent. The three 17 July decisions stay cleared and no legal start is newly flagged under the per-line end-of-day variant.','', '| Policy | Wrong all / none settled | Early passing percent all / none | Reviews |','|---|---:|---:|---:|']
+    lines+=['','## Retained end-of-day sensitivity','','This sensitivity remains an executed repository output; the current manuscript omits its former range. The end-of-day per-line all/no-review endpoints are 0.46 to 0.53, with early passing 11.15 to 11.43 percent. The three 17 July decisions stay cleared and no legal start is newly flagged under this variant.','', '| Policy | Wrong all / none settled | Early passing percent all / none | Reviews |','|---|---:|---:|---:|']
     for r in eod.itertuples():lines.append(f'| {r.policy} | {r.wrong_all_reviews:.12g} / {r.wrong_no_reviews:.12g} | {r.early_all_reviews_pct:.12g} / {r.early_no_reviews_pct:.12g} | {r.reviews:.12g} |')
     lines+=['','Calendar-prefix medians, exact-binomial intervals, decisions and all 20 modeled endpoints have an independent check in `end_of_day/independent_validation.json`. The primary model stage executes all 5,000-draw day-update variants; record replay tables are in `end_of_day/`.','','## Numeric failures','','| ID | Line | Printed | Regenerated | Source |','|---|---:|---|---|---|']
     for r in failed.itertuples():lines.append(f'| {r.id} | {r.line} | {r.paper_number} | {r.regenerated} | {r.source} |')
