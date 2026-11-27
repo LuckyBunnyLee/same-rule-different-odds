@@ -44,7 +44,7 @@ def main():
     medal_summary=pd.read_csv(OUT/'medals/summary.csv')
     medal_facts=json.loads((OUT/'medals/facts.json').read_text())
     additional={}
-    for name,path in [('finishing','finishing/independent_validation.json'),('wind_all','wind_all/independent_validation.json'),('scales','scales/independent_validation.json'),('search','search/independent_validation.json'),('end_of_day','end_of_day/independent_validation.json')]:
+    for name,path in [('finishing','finishing/independent_validation.json'),('wind_all','wind_all/independent_validation.json'),('scales','scales/independent_validation.json'),('search','search/independent_validation.json'),('end_of_day','end_of_day/independent_validation.json'),('new_analyses','new_analyses/validation.json')]:
         additional[name]=json.loads((OUT/path).read_text());assert additional[name]['passed']
     rows=[]
     for r in ledger.to_dict('records'):

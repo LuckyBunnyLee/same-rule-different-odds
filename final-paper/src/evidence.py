@@ -206,6 +206,17 @@ def main():
     rows.extend(csv('comparison/metrics.csv').to_dict('records'))
     rows.extend(csv('medals/metrics.csv').to_dict('records'))
     rows.extend(csv('extension_metrics.csv').to_dict('records'))
+    rows.extend(csv('medal_margins/metrics.csv').to_dict('records'))
+    rows.extend(csv('line_shifts/metrics.csv').to_dict('records'))
+    lookup={r['metric']:r['value']for r in rows}
+    for key,num,den in [('percent.extreme_slower','extreme_pair_faster','extreme_pair_n_athletes'),('percent.pair_majority','pairs.pairs_majority_faster','pairs.n_pairs'),('percent.median_rank','scales.all.slow_readings_above_fast_median','scales.all.slow_n')]:
+        add(key,100*lookup[num]/lookup[den],'regenerated count '+num+' / '+den,'derived percentage')
+    finish=csv('lanes/finish_adjustments.csv');pair=finish[finish.model.eq('source')&finish.event.eq('100mH')&finish.sex.eq('W')&finish['round'].eq('F')&finish.lane.isin([2,9])]
+    assert len(pair)==2 and pair.finish_s.nunique()==1
+    add('lanes.tokyo_hurdles_shared_finish_s',pair.finish_s.iloc[0],'lanes/finish_adjustments.csv#source/100mH/W/F/lanes2and9')
+    z=csv('lanes/finish_summary.csv');z=z[z.model.eq('source')].iloc[0]
+    add('lanes.tokyo_changed_time_qualifiers',z.qualification_entries,'lanes/finish_summary.csv#source/qualification_entries')
+    add('lanes.tokyo_changed_medals',z.medal_order_changes,'lanes/finish_summary.csv#source/medal_order_changes')
     pd.DataFrame(rows).to_csv(OUT/'metrics.csv',index=False,lineterminator='\n')
     print(f'{len(rows)} traceable numeric metrics generated.',flush=True)
 if __name__=='__main__':main()

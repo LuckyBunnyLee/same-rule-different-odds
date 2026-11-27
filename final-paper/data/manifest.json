@@ -2,7 +2,7 @@
   {
     "path": "data/audit_scope.json",
     "bytes": 456,
-    "sha256": "942c6c299f9cc9d8c93232f0113d68c3963d7c6a8edeba5b707630aa34936e1d",
+    "sha256": "99169072e367ef3a534586af2692c187578be9f8c7a06beedc4837a0d2fd1135",
     "generated": false
   },
   {
@@ -44,8 +44,8 @@
   },
   {
     "path": "data/external_facts.csv",
-    "bytes": 6001,
-    "sha256": "268d2b83c60acd5f01306ebbf60eab56e8ae66b559e83430e45da40fe53f23ce",
+    "bytes": 6103,
+    "sha256": "599af20d1c43b98ccf3a980c0c5d92150dfc5c2b4f0d5b4663a587e9202c60e1",
     "generated": false
   },
   {
@@ -207,8 +207,8 @@
   },
   {
     "path": "data/paper_numbers.csv",
-    "bytes": 143483,
-    "sha256": "52bc4802de59fb51ecd5ca9600342351a3fc54c4cbccd5672c358d7f6a12ea2c",
+    "bytes": 153739,
+    "sha256": "cadea6820d0298809b8651099690bc6897a1eb6ad297cfd22a00955ebe35fa8d",
     "generated": false
   },
   {
