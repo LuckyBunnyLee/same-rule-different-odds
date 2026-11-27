@@ -1,0 +1,10 @@
+outputs/
+tmp/
+__pycache__/
+*.pyc
+
+# Reconstructed third-party material: never redistribute
+data/raw/fiore/rxntime.csv
+data/derived/rt_fiore.csv
+data/lanes/historical.csv
+data/starts.csv

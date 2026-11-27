@@ -1,0 +1,9 @@
+source,method,query,hits,retrieved
+OpenAlex,keyword,sprint reaction time championship athletics,1919,1919
+OpenAlex,keyword,response time false start athletics sprint,1017,400
+OpenAlex,keyword,reaction time track field Olympic hurdles 100m,174,174
+OpenAlex,citing eight seed records,citation chasing,279,279
+OpenAlex,cited by eight seed records,reference chasing,92,92
+Crossref,keyword,reaction time sprint championship athletics false start,2680223,200
+PubMed,keyword,reaction time OR response time; sprint OR athletics OR track and field OR hurdles OR 100 m; championship OR Olympic OR elite OR false start,405,405
+Semantic Scholar,keyword,sprint reaction time championship athletics false start,100,100

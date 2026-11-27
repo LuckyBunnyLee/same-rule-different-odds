@@ -1,0 +1,554 @@
+[
+  [
+    "Current, nine championships",
+    "prospective_history_9_current_wrong_flags_per_championship",
+    0.87,
+    0.005
+  ],
+  [
+    "Per-line, all reviews resolved",
+    "prospective_history_9_L_wrong_flags_per_championship",
+    0.38,
+    0.005
+  ],
+  [
+    "Per-line, no resolution, current-rule default",
+    "prospective_history_9_L_wrong_flags_current_fallback",
+    0.46,
+    0.005
+  ],
+  [
+    "Whole-meet, all reviews resolved",
+    "prospective_history_9_W_wrong_flags_per_championship",
+    0.29,
+    0.005
+  ],
+  [
+    "Whole-meet, no resolution, current-rule default",
+    "prospective_history_9_W_wrong_flags_current_fallback",
+    0.35,
+    0.005
+  ],
+  [
+    "Per-line reviews per championship",
+    "prospective_history_9_L_reviews_per_championship",
+    0.58,
+    0.005
+  ],
+  [
+    "Per-line end-of-day wrong flags",
+    "prospective_history_9_L_day_wrong_flags_per_championship",
+    0.46,
+    0.005
+  ],
+  [
+    "Record: cleared readings across nine",
+    "record_L_cleared",
+    3,
+    0
+  ],
+  [
+    "Record: newly flagged legal readings",
+    "record_L_new_legal_flags",
+    0,
+    0
+  ],
+  [
+    "Record: reviews across nine",
+    "record_L_reviews",
+    2,
+    0
+  ],
+  [
+    "Record: cleared readings share one date",
+    "record_L_cleared_same_day",
+    1,
+    0
+  ],
+  [
+    "Record: date of cleared readings, July",
+    "record_L_cleared_day",
+    17,
+    0
+  ],
+  [
+    "Record: cleared championships",
+    "record_L_cleared_championships",
+    1,
+    0
+  ],
+  [
+    "Eugene 95 ms: limit in force",
+    "record_L_Eugene_95_limit",
+    81,
+    0
+  ],
+  [
+    "Eugene 93 ms: limit in force",
+    "record_L_Eugene_93_limit",
+    81,
+    0
+  ],
+  [
+    "Eugene 99 ms: limit in force",
+    "record_L_Eugene_99_limit",
+    85,
+    0
+  ],
+  [
+    "Eugene 96 ms preliminary remains flagged",
+    "prospective_L_reading_96_flagged",
+    1,
+    0
+  ],
+  [
+    "Eugene 95 ms reading no longer flagged",
+    "prospective_L_reading_95_flagged",
+    0,
+    0
+  ],
+  [
+    "Eugene 93 ms reading no longer flagged",
+    "prospective_L_reading_93_flagged",
+    0,
+    0
+  ],
+  [
+    "Eugene 99 ms reading no longer flagged",
+    "prospective_L_reading_99_flagged",
+    0,
+    0
+  ],
+  [
+    "Eugene 100 m line alarm, July day",
+    "alarm_WCH2022_straight100_day",
+    15,
+    0
+  ],
+  [
+    "Eugene 110 m hurdles alarm, July day",
+    "alarm_WCH2022_straight110H_day",
+    16,
+    0
+  ],
+  [
+    "Eugene 200 m start alarm, July day",
+    "alarm_WCH2022_bend200_day",
+    18,
+    0
+  ],
+  [
+    "Tokyo 2025 100 m line alarm",
+    "alarm_WCH2025_straight100",
+    1,
+    0
+  ],
+  [
+    "Tokyo 2025 110 m hurdles alarm",
+    "alarm_WCH2025_straight110H",
+    1,
+    0
+  ],
+  [
+    "Tokyo 2025 200 m start alarm",
+    "alarm_WCH2025_bend200",
+    0,
+    0
+  ],
+  [
+    "Tokyo 2020 Olympic line alarms",
+    "record_OG2020_line_alarms",
+    3,
+    0
+  ],
+  [
+    "Other history championships silent",
+    "prospective_silent_history_count",
+    6,
+    0
+  ],
+  [
+    "Tokyo day-one whole-to-bend error, ms",
+    "prospective_Tokyo_day1_bend_error",
+    23,
+    0.5
+  ],
+  [
+    "Tokyo continuously updated whole-meet new legal bend flag",
+    "prospective_W_Tokyo_bend_flags",
+    1,
+    0
+  ],
+  [
+    "Tokyo day-one frozen whole-meet new legal bend flags (separate diagnostic)",
+    "prospective_W_Tokyo_frozen_bend_flags",
+    2,
+    0
+  ],
+  [
+    "Tokyo per-line new legal bend flag",
+    "prospective_L_Tokyo_bend_flags",
+    0,
+    0
+  ],
+  [
+    "Tokyo per-line day-one reviews",
+    "prospective_L_Tokyo_reviews",
+    2,
+    0
+  ],
+  [
+    "Later end-of-day distance from final, ms",
+    "live_eod_max_distance",
+    1.2,
+    0.05
+  ],
+  [
+    "Nine: current wrong flags",
+    "nine_current_wrong_all_reviews",
+    0.87,
+    0.005
+  ],
+  [
+    "Nine: guard wrong flags",
+    "nine_guard_wrong_all_reviews",
+    0.03,
+    0.005
+  ],
+  [
+    "Nine: day-one correct-review wrong flags",
+    "nine_day_one_wrong_all_reviews",
+    0.38,
+    0.005
+  ],
+  [
+    "Nine: day-one unsettled-review wrong flags",
+    "nine_day_one_wrong_no_reviews",
+    0.46,
+    0.005
+  ],
+  [
+    "Nine: signal-test correct-review wrong flags",
+    "nine_installation_wrong_all_reviews",
+    0.06,
+    0.005
+  ],
+  [
+    "Nine: signal-test unsettled-review wrong flags",
+    "nine_installation_wrong_no_reviews",
+    0.87,
+    0.005
+  ],
+  [
+    "Nine: known-offset wrong flags",
+    "nine_calibration_wrong_all_reviews",
+    0.13,
+    0.005
+  ],
+  [
+    "Nine: current early passing percent",
+    "nine_current_early_all_reviews_pct",
+    14,
+    0.5
+  ],
+  [
+    "Nine: guard early passing percent",
+    "nine_guard_early_all_reviews_pct",
+    65,
+    0.5
+  ],
+  [
+    "Nine: day-one correct-review early passing percent",
+    "nine_day_one_early_all_reviews_pct",
+    9,
+    0.5
+  ],
+  [
+    "Nine: day-one unsettled-review early passing percent as printed",
+    "nine_day_one_early_no_reviews_pct",
+    10,
+    0.5
+  ],
+  [
+    "Nine: signal-test correct-review early passing percent",
+    "nine_installation_early_all_reviews_pct",
+    0,
+    0
+  ],
+  [
+    "Nine: known-offset early passing percent",
+    "nine_calibration_early_all_reviews_pct",
+    2,
+    0.5
+  ],
+  [
+    "Nine: day-one reviews per championship",
+    "nine_day_one_reviews",
+    0.6,
+    0.05
+  ],
+  [
+    "Nine: signal-test reviews per championship",
+    "nine_installation_reviews",
+    0.9,
+    0.05
+  ],
+  [
+    "Record: guard clears",
+    "record_nine_guard_cleared",
+    4,
+    0
+  ],
+  [
+    "Record: guard new legal flags",
+    "record_nine_guard_new_legal_flags",
+    0,
+    0
+  ],
+  [
+    "Record: day-one clears",
+    "record_nine_day_one_cleared",
+    3,
+    0
+  ],
+  [
+    "Record: day-one new legal flags",
+    "record_nine_day_one_new_legal_flags",
+    0,
+    0
+  ],
+  [
+    "Record: known-offset clears",
+    "record_nine_calibration_cleared",
+    4,
+    0
+  ],
+  [
+    "Record: known-offset new legal flags",
+    "record_nine_calibration_new_legal_flags",
+    1,
+    0
+  ],
+  [
+    "Record: known-offset newly flagged seconds",
+    "record_calibration_new_seconds",
+    0.104,
+    0
+  ],
+  [
+    "Alarm grid combinations",
+    "alarm_grid_settings",
+    9,
+    0
+  ],
+  [
+    "Alarm grid settings without new legal flags",
+    "alarm_grid_no_legal_flags",
+    9,
+    0
+  ],
+  [
+    "Alarm grid both semifinals cleared settings",
+    "alarm_grid_semifinal_settings",
+    9,
+    0
+  ],
+  [
+    "Alarm grid hurdles final cleared settings",
+    "alarm_grid_cleared_99",
+    7,
+    0
+  ],
+  [
+    "Ranking score point jump",
+    "ranking_score_jump",
+    12,
+    0
+  ],
+  [
+    "Ranking score marginal deduction",
+    "ranking_score_marginal",
+    0.6,
+    0.05
+  ],
+  [
+    "Ranking score ratio",
+    "ranking_score_ratio",
+    20,
+    0.5
+  ],
+  [
+    "Medal replay finals",
+    "medals_straight_finals",
+    31,
+    0
+  ],
+  [
+    "Medal replay outdoor championships",
+    "medals_outdoor_championships",
+    8,
+    0
+  ],
+  [
+    "Expected new winners",
+    "medals_3_8_expected_winner",
+    2.3,
+    0.05
+  ],
+  [
+    "Expected new medal orders",
+    "medals_3_8_expected_order",
+    4.1,
+    0.05
+  ],
+  [
+    "Winner half-probability count",
+    "medals_3_8_p50_winner",
+    3,
+    0
+  ],
+  [
+    "Medal-order half-probability count",
+    "medals_3_8_p50_order",
+    4,
+    0
+  ],
+  [
+    "Winner sensitivity minimum",
+    "medals_range_p50_winner_min",
+    1,
+    0
+  ],
+  [
+    "Winner sensitivity maximum",
+    "medals_range_p50_winner_max",
+    3,
+    0
+  ],
+  [
+    "Medal-order sensitivity minimum",
+    "medals_range_p50_order_min",
+    2,
+    0
+  ],
+  [
+    "Medal-order sensitivity maximum",
+    "medals_range_p50_order_max",
+    6,
+    0
+  ],
+  [
+    "Olympic winning lane",
+    "medals_olympic_first_lane",
+    7,
+    0
+  ],
+  [
+    "Olympic second-place lane",
+    "medals_olympic_second_lane",
+    4,
+    0
+  ],
+  [
+    "Olympic lane separation",
+    "medals_lane_difference",
+    3,
+    0
+  ],
+  [
+    "Three-lane scenario delay",
+    "medals_delay_ms",
+    11,
+    0.5
+  ],
+  [
+    "200 m winning result",
+    "medals_winning_200m_seconds",
+    19.31,
+    1e-10
+  ],
+  [
+    "200 m start line fast",
+    "medals_start_line_fast_ms",
+    16,
+    0.5
+  ],
+  [
+    "Later-five championship count",
+    "post_eugene_championships",
+    5,
+    0
+  ],
+  [
+    "Later-five grid settings",
+    "post_eugene_settings",
+    9,
+    0
+  ],
+  [
+    "Later-five maximum new legal flags",
+    "post_eugene_max_new_legal_flags",
+    0,
+    0
+  ],
+  [
+    "At least 10 ms: non-Tokyo alarms",
+    "post_eugene_ge10_nonTokyo_alarms",
+    0,
+    0
+  ],
+  [
+    "Smallest tested Tokyo-only threshold",
+    "post_eugene_min_tokyo_only_threshold",
+    10,
+    0
+  ],
+  [
+    "Ranking marginal deduction",
+    "ranking_score_marginal",
+    0.6,
+    1e-12
+  ],
+  [
+    "Two-sided hold-simulation percent",
+    "hold_sim_pct",
+    22,
+    0.5
+  ],
+  [
+    "Alternative shape probability ratio, first",
+    "shape_slognorm_probability_ratio",
+    240,
+    5
+  ],
+  [
+    "Alternative shape probability ratio, second",
+    "shape_swald_probability_ratio",
+    240,
+    5
+  ],
+  [
+    "First-day checkpoint index",
+    "live_Eugene_day1_index",
+    1,
+    0
+  ],
+  [
+    "Day one to hurdles final, days",
+    "live_Eugene_day1_to_hurdles_final_days",
+    2,
+    0
+  ],
+  [
+    "Returning starts at end of day one",
+    "live_Eugene_day1_n",
+    50,
+    0
+  ],
+  [
+    "Integer-rounded first-day shift",
+    "live_Eugene_day1",
+    18,
+    0.5
+  ]
+]

@@ -1,0 +1,73 @@
+from figure_style import *
+from matplotlib.lines import Line2D
+
+def main():
+    pairs = csv('matched_readings.csv')
+    limits = csv('model/mens_limits.csv').sort_values('barrier_ms').reset_index(drop=True)
+    hold = csv('model/hold_correlations.csv')
+    probs = csv('model/primary_probabilities.csv')
+    fig = plt.figure(figsize=(6.5, 6.4))
+    heading(fig, 'One rule, different readings, limits and odds')
+    a = fig.add_axes([0.09, 0.64, 0.37, 0.25])
+    b = fig.add_axes([0.66, 0.6, 0.32, 0.32])
+    c = fig.add_axes([0.13, 0.19, 0.32, 0.24])
+    d = fig.add_axes([0.66, 0.14, 0.32, 0.32])
+    bins = np.arange(90, 356, 5)
+    for col, color, name, med in [('rt_ms_eugene', ORANGE, 'Eugene 2022', 137), ('rt_ms_tokyo', BLUE, 'Tokyo 2025', 171)]:
+        a.hist(pairs[col], bins=bins, alpha=0.5, color=color, edgecolor='white', lw=0.25, label=name)
+        a.axvline(med, color=color, ls='--', lw=1)
+        a.text(med, 0.95, str(med), transform=a.get_xaxis_transform(), ha='right' if med == 137 else 'left', va='top', color=color, fontsize=8.2, fontweight='bold')
+    a.set_xlim(90, 240)
+    a.set_xticks([100, 150, 200, 240])
+    a.set_yticks([0, 10, 20])
+    a.set_xlabel('Recorded reaction (ms)')
+    a.set_ylabel('Matched starts')
+    clean(a, 'y')
+    a.legend(frameon=False, ncol=2, loc='upper left', bbox_to_anchor=(0, -0.29), handlelength=0.8, handletextpad=0.3, columnspacing=0.6, borderpad=0)
+    a.text(0.98, 0.56, '3 Tokyo readings\nabove 240 ms', transform=a.transAxes, ha='right', fontsize=8, color=GRAY)
+    panel(a, 'A', 'The same 87 athletes', pad=8)
+    for i, r in limits.iterrows():
+        b.plot(r.barrier_ms, i, 'o', ms=3.2, color=ORANGE if r.championship in ['WCH2022', 'WCH2013'] else BLUE)
+    for x, col, ls in [(94, GRAY, ':'), (100, ORANGE, '--'), (115, PURPLE, ':')]:
+        b.axvline(x, color=col, ls=ls, lw=0.8)
+    b.set_yticks(range(18), [label(x) for x in limits.championship])
+    b.set_ylim(17.7, -0.7)
+    b.set_xlim(90, 128)
+    b.set_xticks([94, 100, 115, 124])
+    b.set_xlabel('Men’s 1-in-1,000 limit (ms)')
+    clean(b)
+    panel(b, 'B', 'The limit moves', pad=7)
+    fig.text(0.52, 0.535, '94: Fiore   100: rule   115: Brosnan', fontsize=8, color=GRAY)
+    for i, r in hold.iterrows():
+        yy = 1 - i
+        col = BLUE if i == 0 else TEAL
+        c.errorbar(r.r, yy, xerr=[[r.r - r['95% low']], [r['95% high'] - r.r]], fmt='o', color=col, ms=4, capsize=2, lw=1)
+        c.text(r.r, yy + 0.15, f'r = {r.r:.2f}', ha='center', fontweight='bold', fontsize=8.5, color=col)
+    c.axvline(0.16, color=ORANGE, ls='--', lw=0.8)
+    c.text(0.16, -0.42, 'Haugen: 0.16', ha='center', color=ORANGE, fontsize=8)
+    c.set_yticks([1, 0], ['Pooled', 'Within\nchamp.'])
+    c.set_ylim(-0.7, 1.45)
+    c.set_xlim(-0.08, 0.34)
+    c.set_xticks([0, 0.15, 0.3])
+    c.set_xlabel('Hold–reaction correlation (r)')
+    clean(c)
+    panel(c, 'C', 'Same races, two answers', pad=7)
+    order = probs[probs.policy == 'P0'].sort_values('modeled_per_1000', ascending=False).championship.tolist()
+    handles = []
+    for p, col, marker, name in [('P0', BLUE, 'o', 'Current'), ('P1', ORANGE, 's', 'Guard'), ('P2', TEAL, 'D', 'Calibration')]:
+        g = probs[probs.policy == p].set_index('championship').reindex(order)
+        d.scatter(g.modeled_per_1000, range(18), s=11, color=col, marker=marker, label=name)
+        handles.append(Line2D([], [], marker=marker, color=col, ls='', ms=3, label=name))
+    d.set_xscale('log')
+    d.set_xlim(1e-06, 40)
+    d.set_xticks([1e-05, 0.001, 0.1, 10], ['10⁻⁵', '0.001', '0.1', '10'])
+    d.set_yticks(range(18), [label(x) for x in order])
+    d.set_ylim(17.7, -0.7)
+    clean(d)
+    d.set_xlabel('Flags per 1,000 legitimate starts')
+    panel(d, 'D', 'Same rule, 48-fold gap', pad=7)
+    fig.text(0.1, 0.095, '48-fold: Eugene / median', color=BLUE, fontweight='bold', fontsize=8)
+    fig.legend(handles=handles, frameon=False, ncol=3, loc='lower right', bbox_to_anchor=(0.985, 0.047), fontsize=8, columnspacing=0.6, handlelength=0.7, handletextpad=0.25, borderpad=0)
+    save(fig, 'figure_01')
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,392 @@
+# Data dictionary and provenance
+
+All shipped athlete fields contain existing anonymous dataset identifiers. Historical third-party readings are deliberately absent from the source folder and are reconstructed before analysis. No identifying result media are redistributed. The per-file SHA-256s in `data/manifest.json` identify the exact numeric release. Every CSV is read by the reproduction command or documented below as a supplied coding table. Empty fields are missing observations, not zeros. Public competition dates describe events, not analysis-run dates. Seeds are fixed integers.
+
+| Input family | Origin and scope |
+|---|---|
+| `starts.csv` | Anonymous normalized public championship start release. Includes missing readings and recorded false-start labels; legal modeling requires 0.100–0.300 seconds and excludes false starts/non-starts. |
+| `derived/rt_athletes.csv`, `derived/races.csv` | Anonymous modern public results, finishing times, and race metadata. Historical Olympic code 2020 denotes the competition held in 2021. |
+| `derived/rt_fiore.csv`, `lanes/historical.csv` | Published historical results and supplied heat-batch reconstruction. Some historical race identifiers are reconstructed batches, not official heat IDs. Deduplication prefers modern public results. |
+| `derived/rt_waveform.csv`, `lanes/rt_waveform_lanes.csv` | Derived official published start-record measurements: Ready Time and force-rise onset/detection positions. The recorded Ready Time definition is not published; image-reading uncertainty is not included in race bootstrap intervals. |
+| `derived/foreperiods.csv`, `hold_annotations.csv` | Supplied measurements/annotations of public broadcast audio. The original recordings are not included. The command redoes the timing arithmetic and paired selection, not the annotation task. |
+| `lanes/official_results.csv`, `lanes/official_rules.csv` | Anonymous published ranks, qualification flags, and advancement rules used for the conditional finishing-time replay. |
+| `wind/marks.csv`, `wind/race_metadata.csv` | Public result times, winds, heat metadata, and Q/q flags. The primary wind replay retains only cohorts exactly reproduced on raw time and without boundary ties. |
+| `wind/scoring.csv` | Three supplied displayed result-score anchors. These are not a reconstruction of the complete official ranking tables. |
+| `fiore2025_params.csv`, `haugen_design.csv` | Supplied published generalized-gamma parameters and simulation-design coding. Parameter/design extraction is a human literature input; quadrature, limits, and simulation are recalculated. |
+| `literature/*.csv`, `literature/classifications.json` | Supplied structured 40-study audit and finding classifications, identified by anonymous study IDs and DOI. Exposed-study and rule-direction totals are recalculated; search completeness and coding judgments are not established by execution. |
+| `paper_numbers.csv` | Complete positional number/reference ledger for the audited paper snapshot. It contains no prose identifying athletes. The ledger binds occurrences to regenerated metrics, definitions, or explicit external/unbound limits. |
+
+The paper snapshot SHA-256 is recorded in the local delivery record. The public package deliberately carries no draft, internal author/reviewer labels, or machine paths.
+
+## Columns
+
+### `data/derived/foreperiods.csv`
+
+| Column | Meaning |
+|---|---|
+| race_id | Anonymous race/heat or reconstructed historical batch key. |
+| attempt | Start attempt number. |
+| attempt_status | Recorded valid/recalled attempt label. |
+| foreperiod_s | Measured hold/foreperiod in seconds. |
+| qc_flag | Supplied quality-control coding. |
+| uncertainty_s | Supplied timing uncertainty in seconds. |
+
+### `data/derived/races.csv`
+
+| Column | Meaning |
+|---|---|
+| race_id | Anonymous race/heat or reconstructed historical batch key. |
+| comp | Competition type: WCH, OG, or WIC. |
+| year | Nominal championship year. |
+| event | Event label; distance in meters, H indicates hurdles. |
+| sex | M or W. |
+| round | PR, R1, R2, SF, F, or other published round label. |
+| heat | Heat identifier within round. |
+| date | Competition race date. |
+| sched_start_local | Published local scheduled start time. |
+| timing | Published timing-system category; observational metadata. |
+
+### `data/derived/rt_athletes.csv`
+
+| Column | Meaning |
+|---|---|
+| race_id | Anonymous race/heat or reconstructed historical batch key. |
+| comp | Competition type: WCH, OG, or WIC. |
+| year | Nominal championship year. |
+| event | Event label; distance in meters, H indicates hurdles. |
+| sex | M or W. |
+| round | PR, R1, R2, SF, F, or other published round label. |
+| heat | Heat identifier within round. |
+| lane | Physical lane number. |
+| athlete | Existing anonymous athlete identifier; empty when unavailable. |
+| rt_s | Reaction time in seconds. |
+| result | Published finishing-time text in seconds or status text. |
+| status | Published result/start status. |
+| athlete_id | Existing anonymous canonical athlete identifier. |
+
+### `data/derived/rt_fiore.csv`
+
+| Column | Meaning |
+|---|---|
+| Year | Supplied source-schema Year. Historical labels are retained for normalization. |
+| Stage | Supplied source-schema Stage. Historical labels are retained for normalization. |
+| TotalTime | Supplied source-schema TotalTime. Historical labels are retained for normalization. |
+| ReactionTime | Supplied source-schema ReactionTime. Historical labels are retained for normalization. |
+| Gender | Supplied source-schema Gender. Historical labels are retained for normalization. |
+| Batch | Supplied source-schema Batch. Historical labels are retained for normalization. |
+| Event | Supplied source-schema Event. Historical labels are retained for normalization. |
+| comp | Competition type: WCH, OG, or WIC. |
+| year | Nominal championship year. |
+| event | Event label; distance in meters, H indicates hurdles. |
+| sex | M or W. |
+| round_guess | Supplied source-schema round guess. Historical labels are retained for normalization. |
+| race_id | Anonymous race/heat or reconstructed historical batch key. |
+| athlete | Existing anonymous athlete identifier; empty when unavailable. |
+| lane | Physical lane number. |
+
+### `data/derived/rt_waveform.csv`
+
+| Column | Meaning |
+|---|---|
+| race_id | Anonymous race/heat or reconstructed historical batch key. |
+| comp | Competition type: WCH, OG, or WIC. |
+| year | Nominal championship year. |
+| event | Event label; distance in meters, H indicates hurdles. |
+| sex | M or W. |
+| round | PR, R1, R2, SF, F, or other published round label. |
+| heat | Heat identifier within round. |
+| wf_attempt | Published start attempt number. |
+| wf_ready_time_s | Recorded Ready Time in seconds. |
+| wf_ok | Published record passed the supplied validity screen. |
+
+### `data/fiore2025_params.csv`
+
+| Column | Meaning |
+|---|---|
+| set | Supplied published-model set; see the numerical model implementation. |
+| primary | Supplied published-model primary; see the numerical model implementation. |
+| n | Supplied published-model n; see the numerical model implementation. |
+| beta0 | Supplied published-model beta0; see the numerical model implementation. |
+| gamma0 | Supplied published-model gamma0; see the numerical model implementation. |
+| nu | Supplied published-model nu; see the numerical model implementation. |
+| tau_v | Supplied published-model tau v; see the numerical model implementation. |
+| tau_h | Supplied published-model tau h; see the numerical model implementation. |
+| pub_p_lt080 | Supplied published-model pub p lt080; see the numerical model implementation. |
+| pub_p_lt090 | Supplied published-model pub p lt090; see the numerical model implementation. |
+| pub_p_lt100 | Supplied published-model pub p lt100; see the numerical model implementation. |
+| pub_barrier_1e2_s | Supplied published-model pub barrier 1e2 s in seconds. |
+| pub_barrier_1e3_s | Supplied published-model pub barrier 1e3 s in seconds. |
+| pub_barrier_1e4_s | Supplied published-model pub barrier 1e4 s in seconds. |
+| source | Published parameter/design provenance descriptor. |
+
+### `data/haugen_design.csv`
+
+| Column | Meaning |
+|---|---|
+| subgroup | Supplied simulation-design subgroup. |
+| primary | Supplied simulation-design primary. |
+| n_champs | Supplied simulation-design n champs. |
+| heats_per_champ | Supplied simulation-design heats per champ. |
+| starts_per_heat | Supplied simulation-design starts per heat. |
+| starts_per_athlete | Supplied simulation-design starts per athlete. |
+| hold_mean_s | Supplied simulation-design hold mean s in seconds. |
+| hold_lo_s | Supplied simulation-design hold lo s in seconds. |
+| hold_hi_s | Supplied simulation-design hold hi s in seconds. |
+| truncate | Supplied simulation-design truncate. |
+| sd_hold_between_s | Supplied simulation-design sd hold between s in seconds. |
+| sd_hold_within_s | Supplied simulation-design sd hold within s in seconds. |
+| source | Published parameter/design provenance descriptor. |
+
+### `data/hold_annotations.csv`
+
+| Column | Meaning |
+|---|---|
+| race_id | Anonymous race/heat or reconstructed historical batch key. |
+| attempt | Start attempt number. |
+| attempt_status | Recorded valid/recalled attempt label. |
+| t_set_on | Annotated broadcast set-onset timestamp in seconds. |
+| t_gun | Annotated broadcast gun timestamp in seconds. |
+| clean | Supplied annotation quality flag: 1 is clean. |
+
+### `data/lanes/historical.csv`
+
+| Column | Meaning |
+|---|---|
+| race_id | Anonymous race/heat or reconstructed historical batch key. |
+| comp | Competition type: WCH, OG, or WIC. |
+| year | Nominal championship year. |
+| event | Event label; distance in meters, H indicates hurdles. |
+| sex | M or W. |
+| round | PR, R1, R2, SF, F, or other published round label. |
+| heat | Heat identifier within round. |
+| lane | Physical lane number. |
+| rt_s | Reaction time in seconds. |
+| result | Published finishing-time text in seconds or status text. |
+| status | Published result/start status. |
+| athlete_id | Existing anonymous canonical athlete identifier. |
+
+### `data/lanes/official_results.csv`
+
+| Column | Meaning |
+|---|---|
+| race_id | Anonymous race/heat or reconstructed historical batch key. |
+| athlete_id | Existing anonymous canonical athlete identifier. |
+| lane | Physical lane number. |
+| official_rank | Published rank, including published tie resolution. |
+| official_order | Published ordering of rows. |
+| official_mark | Published finishing mark. |
+| qualification | Published Q/q qualification flag. |
+
+### `data/lanes/official_rules.csv`
+
+| Column | Meaning |
+|---|---|
+| race_id | Anonymous race/heat or reconstructed historical batch key. |
+| rule | Published advancement-rule text. |
+
+### `data/lanes/rt_waveform_lanes.csv`
+
+| Column | Meaning |
+|---|---|
+| race_id | Anonymous race/heat or reconstructed historical batch key. |
+| lane | Physical lane number. |
+| json_status | Derived start-record availability/status. |
+| onset_5pct_s | Derived force-rise onset after trigger in seconds. |
+| red_minus_onset_ms | Recorded detection line minus derived onset in milliseconds. |
+
+### `data/literature/findings.csv`
+
+| Column | Meaning |
+|---|---|
+| finding_id | Anonymous literature-finding key. |
+| study_id | Anonymous literature-study key. |
+| doi | Published article DOI. |
+| primary_type | Coded finding family. |
+| reported_direction | Coded direction of a published finding. |
+| finding_category | Supplied assessability/noise-floor category. |
+| n_recoverable_assessable_subcontrasts | Count of recoverable numerical subcontrasts. |
+| subcontrast_classes | Supplied classification of recoverable contrasts. |
+| nominal_F95_ms | Championship-noise 95% half-width in milliseconds. |
+
+### `data/literature/inventory.csv`
+
+| Column | Meaning |
+|---|---|
+| study_id | Anonymous literature-study key. |
+| year | Nominal championship year. |
+| doi | Published article DOI. |
+| exposed | Supplied judgment of exposure to championship comparisons. |
+| strict_exposed | Supplied strict exposure judgment. |
+| upper_bound_exposed | Supplied inclusive exposure judgment. |
+| n_findings | Number of coded findings in a study. |
+| n_exposed_findings | Number of exposed findings. |
+| design_classes | Supplied literature-design classification. |
+
+### `data/literature/rule_changes.csv`
+
+| Column | Meaning |
+|---|---|
+| finding_id | Anonymous literature-finding key. |
+| study_id | Anonymous literature-study key. |
+| doi | Published article DOI. |
+| reported_direction | Coded direction of a published finding. |
+
+### `data/literature/studies.csv`
+
+| Column | Meaning |
+|---|---|
+| study_id | Anonymous literature-study key. |
+| n_exposed_findings | Number of exposed findings. |
+| n_assessable_findings | Number with an assessable numerical contrast. |
+
+### `data/paper_numbers.csv`
+
+| Column | Meaning |
+|---|---|
+| id | Occurrence-ledger id. Positions refer to the audited paper; metrics bind to `metrics.csv`. |
+| line | Occurrence-ledger line. Positions refer to the audited paper; metrics bind to `metrics.csv`. |
+| section | Occurrence-ledger section. Positions refer to the audited paper; metrics bind to `metrics.csv`. |
+| kind | Occurrence-ledger kind. Positions refer to the audited paper; metrics bind to `metrics.csv`. |
+| token | Occurrence-ledger token. Positions refer to the audited paper; metrics bind to `metrics.csv`. |
+| expected | Occurrence-ledger expected. Positions refer to the audited paper; metrics bind to `metrics.csv`. |
+| metrics | Occurrence-ledger metrics. Positions refer to the audited paper; metrics bind to `metrics.csv`. |
+| tolerance | Occurrence-ledger tolerance. Positions refer to the audited paper; metrics bind to `metrics.csv`. |
+| scope | Occurrence-ledger scope. Positions refer to the audited paper; metrics bind to `metrics.csv`. |
+| note | Occurrence-ledger note. Positions refer to the audited paper; metrics bind to `metrics.csv`. |
+
+### `data/starts.csv`
+
+| Column | Meaning |
+|---|---|
+| championship | Competition type plus nominal year. |
+| sex | M or W. |
+| event | Event label; distance in meters, H indicates hurdles. |
+| event_type | flat, hurdles, or 200m model stratum. |
+| round | PR, R1, R2, SF, F, or other published round label. |
+| heat | Heat identifier within round. |
+| race_id | Anonymous race/heat or reconstructed historical batch key. |
+| athlete | Existing anonymous athlete identifier; empty when unavailable. |
+| date | Competition race date. |
+| rt | Recorded reaction time in seconds; empty when unreported. |
+| ruling | valid or recorded FS label. |
+| start_id | Anonymous unique normalized start identifier. |
+| lane | Physical lane number. |
+
+### `data/wind/marks.csv`
+
+| Column | Meaning |
+|---|---|
+| mark_id | Anonymous unique result-mark key. |
+| athlete_id | Existing anonymous canonical athlete identifier. |
+| race_id | Anonymous race/heat or reconstructed historical batch key. |
+| comp | Competition type: WCH, OG, or WIC. |
+| year | Nominal championship year. |
+| event | Event label; distance in meters, H indicates hurdles. |
+| sex | M or W. |
+| round | PR, R1, R2, SF, F, or other published round label. |
+| heat | Heat identifier within round. |
+| lane | Physical lane number. |
+| result | Published finishing-time text in seconds or status text. |
+| place | Published finishing place. |
+| wind | Published wind in meters/second, positive for tailwind. |
+| status | Published result/start status. |
+| qual | Q automatic, q time qualifier, or empty. |
+| record | Published record annotation. |
+
+### `data/wind/race_metadata.csv`
+
+| Column | Meaning |
+|---|---|
+| race_id | Anonymous race/heat or reconstructed historical batch key. |
+| comp | Competition type: WCH, OG, or WIC. |
+| year | Nominal championship year. |
+| event | Event label; distance in meters, H indicates hurdles. |
+| sex | M or W. |
+| round | PR, R1, R2, SF, F, or other published round label. |
+| heat | Heat identifier within round. |
+| wind | Published wind in meters/second, positive for tailwind. |
+| pdf_wind | Wind recovered from the published result PDF in meters/second. |
+| date | Competition race date. |
+| timing | Published timing-system category; observational metadata. |
+
+### `data/wind/scoring.csv`
+
+| Column | Meaning |
+|---|---|
+| time_s | Supplied source-schema time s. Historical labels are retained for normalization. |
+| wind_mps | Supplied source-schema wind mps. Historical labels are retained for normalization. |
+| displayed_points | Supplied source-schema displayed points. Historical labels are retained for normalization. |
+
+
+## Prospective replay
+
+The replay requires no new identifying data: it reads the same anonymous start records and freshly regenerated field composition, offsets, reference fits and shared calibration-error draws. No section-folder result table is read at runtime. The initial alarm is evaluated only after a completed race; each race uses one preceding snapshot. Histories come only from championships that ended earlier. The prospective model integrates the same extrapolated reference distribution; successful review is a benchmark.
+
+### `data/external_facts.csv`
+
+`line` is the paper line; `kind` distinguishes citation and historical facts; `token` is the reference identifier or printed number; `reason` explains why original external evidence is outside numerical regeneration. No names or manuscript prose are included.
+
+### Replay outputs and review defaults
+
+`prospective/timeline.csv` records the limit and uncertainty interval in force before each race. `alarms.csv` records the first alarm per line and championship. `day1_frozen_decisions.csv` holds each day-one estimate fixed for later dates; it is not the continuously updated timeline. `table_C.csv` separates history-nine, 12 and 18 championship cohorts. `wrong_flags_zero_review_success` retains the moved point limit within unresolved reviews, following the supplied producer; `wrong_flags_current_fallback` instead retains the original 100 ms decision only inside those review intervals. Both use the same bootstrap limits and freshly fitted distributions. `checks/record_lines.py` independently recounts affected starts and alarms using rounded millisecond data and outward integer uncertainty bands; requested decisions and alarm dates/counts are checked against the primary replay.
+
+## Single-paper ledger and equation checks
+
+`data/paper_numbers.csv` binds each numeric/reference occurrence by paper line, character start/end, expected precision and metric key. It has no variant column. `data/external_facts.csv` lists citation/history tokens outside regeneration; `external_statements.json` supplies documentary scope and sources. `audit_scope.json` quotes only sentences requiring qualification. `figure_map.json` maps the single paper's nine figure numbers to scripts and output stems. `equations.json` stores printed constants checked against executed code. Six equations, the guard calculation and extended wind polynomials receive eight definition checks. The finishing-minus-reaction identity checks algebra, not physical identification.
+
+The framework layout and nine plots follow the accepted release. Displayed values come from fresh models and local anonymous records. Integer recorded limits round half upward; `equations/day_one_rounding.csv` retains the continuous-to-recorded difference.
+
+## Common nine-championship comparison
+
+`comparison/model_scoreboard.csv` aggregates every rule over the identical history-nine population. Fixed-rule model rows read the freshly regenerated field-aware policy integrals; the day-one row reads the online bootstrap replay. All/no-review endpoints use the current 100 ms decision when review cannot settle the case. `prospective/table_C.csv` also retains the moved-limit endpoint as a distinct diagnostic. Early-start passing under an unsettled review uses 100 ms clipped to that review interval, independently checked with uniform-distribution integrals.
+
+`comparison/record_by_policy.csv` and `affected_readings.csv` replay guard, day-one and exact fitted-point-offset calibration on observed starts. There is no observed signal-test replay because no such test was recorded. `alarm_grid.csv` crosses the three minimum-start settings with three minimum-shift settings, retaining the exact median interval and completed-race update rule. `eugene_step_paths.csv` places each cutoff update directly after its completed race and stops at the last observed start on that line; `eugene_decisions.csv` contains anonymous fields read by the enlarged fixes figure. `comparison/figure_values.csv` rounds fresh values to publication precision. The layout comes from the accepted figure release; no frozen comparison or path table is used as a runtime input.
+
+## Calibration uncertainty check
+
+`calibration_check/probabilities.csv` and `gap_comparison.csv` apply the existing calibration probability engine to the same reference distribution and all 18 offsets, first with the original 5,000 shared offset-error draws and then with those errors exactly zero. No fit or figure algorithm changes. The common-reference standardized odds become equal when the offset errors vanish; field counts are a separate quantity.
+
+## Conditional medal replay
+
+`src/medals.py` reads only the existing `data/wind/marks.csv` columns `race_id`, `comp`, `year`, `event`, `sex`, `round`, `lane`, `result`, `place`, and `status`. All required columns are present. The 31 straight finals exclude the appeal-decided final and retain the joint bronze category. Results are treated as rounded upward from `(result - 0.01, result]`, with latent times conditioned on official place order. Unordered joint places are exchangeable. A fixed scrambled Sobol sequence supplies 262,144 draws per final; exact support bounds and two-variable integrals replace sampling where applicable.
+
+`medals/finals.csv` is the anonymous analysis input subset. `per_final.csv` records winner, ordered-medal and medal-set probabilities for three slopes; `summary.csv` sums probabilities and counts finals crossing the 0.5 threshold. The sensitivity count ranges are scenarios, not confidence intervals for expected counts. `facts.json` independently reads the two Olympic lanes, the 200 m winning time and regenerated start-line difference. `sanity_gaps.csv` retains the appeal diagnostic separately: a negative time gap from an appeal is not a comparable bronze-to-next-finisher timing margin. `checks/medals.py` uses standard-library CSV selection, normalized exponential spacings and pairwise category inversions, without importing primary replay helpers. Its 200,000 independent draws per final check all 93 final-by-slope rows; quadrature resolves the exact half-probability case. `medals/independent/validation.json` records the comparison.
+
+## Later-five alarm-grid subset
+
+`comparison/post_eugene_by_line.csv` has all 99 setting-by-championship-by-line cells for the five championships after 2022, including lines without an alarm. It records the first alarm date/race and the observed new legal flags, cleared flags and reviews. `post_eugene_by_championship.csv` aggregates the 45 setting-by-championship cells. Histories still include all championships that ended earlier; only reporting is restricted to the later five. No model or alarm setting is refitted. The existing separate nine-setting check independently reconstructs all 99 line cells.
+
+The report also computes the first-day checkpoint’s index and its calendar-day distance to the hurdles final from `live/table_eugene_detail.csv` and dated `data/starts.csv` records. These verify the repeated opening facts without adding a fit or changing the running-median calculation.
+
+## Added scale, finishing, wind and search data
+
+The finishing and scale analyses use existing files; no finishing-time column was missing. `wind/marks.csv` supplies anonymous athlete/race IDs, event, sex, round, lane, place, result time and qualification; `starts.csv` supplies reaction readings and dates; `wind/race_metadata.csv` supplies winds. Joins use race and lane because athlete identifiers have separate namespaces. One ambiguous finishing identity is excluded from athlete-control analyses and retained in an anonymous exclusion table. `finishing/equation_rows.csv` exports finishing, reaction and their difference in milliseconds. Model-control variance is derived from the fitted fixed-effect design; the all-variation denominator includes it alongside championship, athlete, race and residual variance.
+
+`data/literature/search_flow.csv` has anonymous `record_id` and Boolean `title_screen`, `abstract_screen`, `included` fields. Its 3,135 rows retain the supplied 147-title, 56-abstract and 36-included flow without redistributing author/title metadata. `search_audit.csv` has anonymous study `id`, year, championship count, design classes, exposed/strict/upper/within flags, evidence basis, citation count and supplied `in_original_40` status (`yes`, `likely-match`, `no`). `second_coding.csv` has anonymous `id`, championship count, design, exposure and evidence basis. IDs join the two 36-study tables. `search_queries.csv` records eight supplied query rows and four index names. `SEARCH.md` describes scope; execution does not perform a live search.
+
+`data/literature/protocol-2026-09/audit_protocol.md` is the supplied original protocol, including dated deviations. `audit_screening.csv` preserves all 558 source rows (participant-name mentions in free text are replaced with a neutral omission marker): `decision` selects 40 includes; `stage1`, `reason`, sources, hit count and evidence notes document screening. `audit_studies.csv` is a finding-level table: `study_id` groups findings; `in_primary=yes` gives 40 primary studies, while 12 additional studies belong only to sensitivities. Design, exposure, verification and evidence fields are supplied judgments. Bibliographic author names are publication metadata, not participant identities. The reproduced 558 and 40 are counts, not independent validation of search completeness or prior registration.
+
+`data/wind/figure_final_pairs.csv` stores only display order and anonymous incoming/outgoing mark IDs for the five 100 m final-place comparisons. The figure script verifies these against the freshly regenerated replay and computes all times from local results. `figure_parameters.json` contains layout settings, the stated confidence level and an explicitly external 5 ms photo-finish annotation. This annotation cannot be inferred from rounded hundredths.
+
+`wind_all/` exports round eligibility, per-event counts, changed-place pairs and exact rounding certificates. Time intervals are the preceding 0.01 seconds and winds range 0.05 m/s either side of the published value. `end_of_day/` exports both line and whole-championship calendar-prefix decisions, alarms, record changes and modeled all/no-review endpoints. Its independent check reconstructs medians and binomial intervals from prior dates only. `extension_metrics.csv` binds the new results to the positional ledger.
+
+The main positional ledger audits the final wording. The earlier wording has an archival ledger in the delivery record, not a second paper variant. The exact-offset overview calibration dots are the common reference CDF at 100 ms; uncertainty summaries stay separate.
+
+## Historical data not redistributed
+
+`Data/rxntime.csv` from `github.com/ofiore/Thesis` carries no licence. Following the containing repository's data policy, neither that file nor its source-valued derived tables are shipped here. Third-party material keeps its own terms. The pinned commit is `3cf1db7adebb493f3a5c2e957a1b09cf0986a7cd`; SHA-256 is `5b8d3144a5771e90019ff8283fc4f884ac70577d30193bdcb1047d69f0a607cf`.
+
+Run the parent repository's `python scripts/fetch_third_party.py` from its root, or allow this folder's `python run_all.py` to download the single missing CSV. The first-stage search order is the parent-relative `../data/raw/fiore/rxntime.csv`, then local `data/raw/fiore/rxntime.csv`. `--no-download` stops with instructions if neither exists. Present files are verified before use; an incorrect first-location hash stops rather than falling back.
+
+| Shipped replacement | Columns and meaning |
+|---|---|
+| `data/keys/fiore_rows.csv` | `fiore_row` is the one-based data-row link; `championship`, `event`, `sex`, `round` are our categorical recodes; `race_id`, `athlete_id`, `lane` are our derived keys. No reaction, result, stage, batch, matching diagnostics or names occur. |
+| `data/keys/fiore_starts.csv` | `fiore_row` links the selected source row; `start_id` is our immutable anonymous start identifier. Row order preserves the historical portion of the analysis table. It contains no source measurements or labels. |
+| `data/public/starts.csv` | The 4,813 independently sourced modern rows, in their original byte order. Every row matches the modern official-result table by race, lane and reaction time. No 1999–2013 championship row occurs. |
+| `data/runtime_manifest.json` | Paths, row counts, sizes and SHA-256s for the three absent reconstructed inputs; no readings or source rows. |
+
+`src/rebuild_inputs.py` reads the verified raw file and these own-column keys, restores the legacy numeric formatting and placeholder conventions, and checks the three reconstructed byte streams before writing. The full 2,805-row `data/derived/rt_fiore.csv`, 1,647-row `data/lanes/historical.csv`, and 6,452-row `data/starts.csv` (including 1,639 historical rows) are ignored and not redistributed. Empty readings, zero placeholders and negative recorded times retain the earlier pipeline's exact handling. The reconstructed headers contain source field names because the analysis needs their schema; those schemas are not source values.
+
+All later analyses read the same byte-identical inputs as the previous scientific release. The published parameter-transcription table `fiore2025_params.csv` is a separate literature input, not copied rows from `rxntime.csv`. Other public-result rows and research coding remain independently sourced as documented above. The manifest distinguishes expected runtime files from shipped files; verify the shipped tree without requiring the runtime files to exist.
+
+`data/literature/search_overlap_links.csv` has 32 one-to-one metadata links: anonymous `search_id`, the original primary-study ordinal `original_study_row`, and Boolean `doi_match`, `study_id_match`, `title_year_match` evidence flags. Primary-study ordinals follow first occurrence of each included study in the supplied original table. Title-only links were checked for the same publication year. The command tabulates the exact-link lower bound, rather than promoting supplied likely-match tags to confirmed identities. The paper’s two additional probable identities remain documentary judgment in the external ledger.

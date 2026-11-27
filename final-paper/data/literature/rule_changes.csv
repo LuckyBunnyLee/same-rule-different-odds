@@ -1,0 +1,11 @@
+finding_id,study_id,doi,reported_direction
+Pilianidis2012WCH.F1,Pilianidis2012WCH,10.1080/24748668.2012.11868587,slower
+Haugen2013.F1,Haugen2013,10.1080/02640414.2012.746724,slower
+Brosnan2017.F1,Brosnan2017,10.1080/02640414.2016.1201213,slower_secondary_direction_only
+Mitasik2020a.F1,Mitasik2020a,10.2478/afepuc-2020-0017,mixed_signs_not_significant
+Mitasik2020b.F1,Mitasik2020b,10.7752/jpes.2020.s3302,slower_women_finals_only
+Ntolaptsis2021.F3,Ntolaptsis2021,10.2478/afepuc-2021-0007,none
+Mitasik2021.F1,Mitasik2021,10.2478/afepuc-2021-0017,none
+Mitasik2022.F1,Mitasik2022,10.2478/afepuc-2022-0007,none
+Han2025.F1,Han2025,10.1080/24748668.2025.2579341,faster_coefficient_units_unverified
+Ditroilo2004.F1,Ditroilo2004,,none

@@ -5,6 +5,17 @@
 
 This repository contains the data, code, pre-specified analysis plans, result files and figures behind the paper's abstract (`paper/abstract.md`). Every number below is read from `analysis/numbers.json`, the single generated file that the abstract also draws on. This README is itself rendered from `README.template.md` by `scripts/render_readme.py`.
 
+## Full paper
+
+The data and code behind the full paper are in [`final-paper/`](final-paper/). One command, run from inside that folder, regenerates every number and every figure in the paper:
+
+```sh
+cd final-paper
+python run_all.py
+```
+
+The command first looks for the one third-party file this repository does not redistribute and, if it is absent, fetches it from its pinned commit and checks it; `python scripts/fetch_third_party.py`, run from the repository root, prepares it in advance. `final-paper/README.md` describes the folder, the run time and the checks. Everything else in this repository is the record behind the accepted abstract and is unchanged: the pre-specified analysis plans, the literature search protocol, the result files and the figures.
+
 ## Summary
 
 In sprinting, a reaction time (RT) under 0.100 s is a false start. We analysed 6,408 official RTs from 18 global championships (1999-2025) and found that the championship itself shifts RTs: athlete-adjusted championship offsets span 33.9 ms, more than the gap between the two published men's limit estimates (0.094 s and 0.115 s). Re-analysing the same races as published designs did, pooled over championships, gives a hold-RT correlation of r = 0.22; within championships it is 0.04 (95% CI -0.04 to 0.11). Per-championship "human limit" estimates run from 93.5 to 123.6 ms, on both sides of the rule. A uniform guard band would cut the worst modelled odds of a legitimate start being disqualified but would also clear recorded false starts; only per-championship calibration equalises the odds. Championship-level variation in official RT can manufacture effects as large as published ones and move the human limit; its source is not identified here.

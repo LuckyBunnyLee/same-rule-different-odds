@@ -1,0 +1,30 @@
+{
+  "times_design": {
+    "figure_height_inches": 4.7,
+    "panel_a_shift_ticks_ms": [
+      -40,
+      -20,
+      0,
+      20,
+      40
+    ],
+    "panel_a_wind_ticks_mps": [
+      0.5,
+      0,
+      -0.5
+    ],
+    "panel_c_margin_ticks_ms": [
+      0,
+      5,
+      10
+    ]
+  },
+  "photo_finish": {
+    "year": 2024,
+    "championship": "OG",
+    "event": "100m",
+    "sex": "M",
+    "published_margin_ms": 5
+  },
+  "confidence_level_pct": 95
+}

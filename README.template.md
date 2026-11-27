@@ -9,6 +9,17 @@ Qualitative claims that the numbers could contradict are pinned by asserts; the 
 
 This repository contains the data, code, pre-specified analysis plans, result files and figures behind the paper's abstract (`paper/abstract.md`). Every number below is read from `analysis/numbers.json`, the single generated file that the abstract also draws on. This README is itself rendered from `README.template.md` by `scripts/render_readme.py`.
 
+## Full paper
+
+The data and code behind the full paper are in [`final-paper/`](final-paper/). One command, run from inside that folder, regenerates every number and every figure in the paper:
+
+```sh
+cd final-paper
+python run_all.py
+```
+
+The command first looks for the one third-party file this repository does not redistribute and, if it is absent, fetches it from its pinned commit and checks it; `python scripts/fetch_third_party.py`, run from the repository root, prepares it in advance. `final-paper/README.md` describes the folder, the run time and the checks. Everything else in this repository is the record behind the accepted abstract and is unchanged: the pre-specified analysis plans, the literature search protocol, the result files and the figures.
+
 ## Summary
 
 <!-- assert: [descriptive.meet_effect_range_ms] > (119 - 94) -->

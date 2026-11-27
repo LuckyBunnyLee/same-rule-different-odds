@@ -1,0 +1,5 @@
+# Supplied search record
+
+The search snapshot covers four indexes and citation/reference chasing from eight seed records. Exact query strings and supplied retrieval totals are in `search_queries.csv`; searches are not rerun by this offline repository. `search_flow.csv` records the supplied screening memberships for all deduplicated records, without titles, authors or identifiers that name people. Screening decisions are supplied judgments, not independently re-established facts.
+
+Inclusion: a peer-reviewed article or full conference paper analyzing official start-system reaction times at an international championship. Laboratory-only studies, reviews without original championship data, non-sprint events, theses and abstracts are excluded. Title screening precedes abstract/manual screening. `search_audit.csv` contains the included study coding and citation counts; `second_coding.csv` is the independently supplied blind coding joined by numeric record ID. Person names, free-text headlines/evidence, seat identifiers, machine paths and internal timestamps have been omitted. Index coverage of journals is not inferable from absence in the search results.

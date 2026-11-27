@@ -1,0 +1,56 @@
+[
+  {
+    "number": 1,
+    "script": "src/figure_01.py",
+    "output": "figure_01",
+    "subject": "Overview"
+  },
+  {
+    "number": 2,
+    "script": "src/figure_framework.py",
+    "output": "figure_framework",
+    "subject": "Framework"
+  },
+  {
+    "number": 3,
+    "script": "src/figure_02.py",
+    "output": "figure_02",
+    "subject": "Athletes and timeline"
+  },
+  {
+    "number": 4,
+    "script": "src/figure_03.py",
+    "output": "figure_03",
+    "subject": "Research comparisons"
+  },
+  {
+    "number": 5,
+    "script": "src/figure_04.py",
+    "output": "figure_04",
+    "subject": "False-start record"
+  },
+  {
+    "number": 6,
+    "script": "src/figure_05.py",
+    "output": "figure_05",
+    "subject": "Start lines, lanes and force"
+  },
+  {
+    "number": 7,
+    "script": "src/figure_times.py",
+    "output": "figure_times",
+    "subject": "Finishing times"
+  },
+  {
+    "number": 8,
+    "script": "src/figure_06.py",
+    "output": "figure_06",
+    "subject": "Wind"
+  },
+  {
+    "number": 9,
+    "script": "src/figure_07.py",
+    "output": "figure_07",
+    "subject": "Fixes on the same nine championships"
+  }
+]

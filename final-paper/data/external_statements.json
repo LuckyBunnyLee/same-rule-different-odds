@@ -1,0 +1,62 @@
+[
+  {
+    "reference": "23",
+    "fact": "Gun, timer and start sound at the same instant; speakers in blocks and around the inner track.",
+    "source": "https://www.seiko.co.jp/en/sports/various/"
+  },
+  {
+    "reference": "19",
+    "fact": "Five of nine participants averaged under 100 ms in at least one instrumented-block condition.",
+    "source": "Published study cited in Reference 19."
+  },
+  {
+    "reference": "20;21",
+    "fact": "Published article titles and their interpretation; no numerical result regenerated.",
+    "source": "References 20 and 21."
+  },
+  {
+    "reference": "22",
+    "fact": "Published wind-effect study and model provenance.",
+    "source": "Reference 22."
+  },
+  {
+    "reference": "12",
+    "fact": "Published limits 109 and 121 ms.",
+    "source": "Reference 12."
+  },
+  {
+    "reference": "14",
+    "fact": "Published 2004 Olympic lane 1 mean 160 ms versus 175 ms elsewhere; 138 to 120 ms from 80 to 120 dB.",
+    "source": "Reference 14."
+  },
+  {
+    "reference": "6",
+    "fact": "2024 rule edition; TR 8.4.1, 16.6 to 16.8, 17.8 to 17.13, 19.13, 19.19, TR 20 and CR 31.",
+    "source": "2024 competition and technical rules, cited as Reference 6."
+  },
+  {
+    "reference": "17;18",
+    "fact": "Photo-finish margin 0.005 s and national-record improvement 0.01 s.",
+    "source": "References 17 and 18; rounded result data cannot determine these facts."
+  },
+  {
+    "reference": "stadium",
+    "fact": "Tokyo athletics competitions in 2021 and 2025 used the same rebuilt stadium.",
+    "source": "https://en.wikipedia.org/wiki/2025_World_Athletics_Championships ; https://en.wikipedia.org/wiki/Athletics_at_the_2020_Summer_Olympics"
+  },
+  {
+    "reference": "availability",
+    "fact": "Public repository location and planned containing folder are documentary availability statements.",
+    "source": "Paper availability statement; no network check was made."
+  },
+  {
+    "reference": "protocol",
+    "fact": "The supplied original protocol states that it was written on 30 September 2026 before coding. The document is supplied evidence; execution tabulates decisions, not historical ordering.",
+    "source": "data/literature/protocol-2026-09/audit_protocol.md"
+  },
+  {
+    "reference": "literature identification",
+    "fact": "Two additional probable title matches are a supplied identification judgment; the independently linked lower bound 32 is tabulated in the command.",
+    "source": "Paper wording and bibliographic interpretation; not an independently regenerated exact-link count."
+  }
+]

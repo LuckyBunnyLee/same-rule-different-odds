@@ -1,0 +1,263 @@
+[
+  {
+    "path": "data/audit_scope.json",
+    "bytes": 456,
+    "sha256": "942c6c299f9cc9d8c93232f0113d68c3963d7c6a8edeba5b707630aa34936e1d",
+    "generated": false
+  },
+  {
+    "path": "data/derived/foreperiods.csv",
+    "bytes": 6423,
+    "sha256": "28eb909c8e21dc003b8ec18ab0f5f0f24ba7f2e1e521b01324f1a708e7f10813",
+    "generated": false
+  },
+  {
+    "path": "data/derived/races.csv",
+    "bytes": 40492,
+    "sha256": "bd49d8a8dab5344c6e1576e5e6e2a6efd68405d153cc888a79a92ff47f8a0c0b",
+    "generated": false
+  },
+  {
+    "path": "data/derived/rt_athletes.csv",
+    "bytes": 364356,
+    "sha256": "fadbd83c177b634e709356466b21c4de02e7710fbecdd6b25c70342aae7fa7d9",
+    "generated": false
+  },
+  {
+    "path": "data/derived/rt_fiore.csv",
+    "bytes": 194509,
+    "sha256": "0e464db0b4b27648d4d408fe57f77d2d73b040d6ea275e3f77a6f8e5fa5e60eb",
+    "rows": 2805,
+    "generated": true
+  },
+  {
+    "path": "data/derived/rt_waveform.csv",
+    "bytes": 15241,
+    "sha256": "860bed13adb03e7bc3eac9503847341c06df06c439ca2276cd4fb335d3ac4df3",
+    "generated": false
+  },
+  {
+    "path": "data/equations.json",
+    "bytes": 218,
+    "sha256": "ee7f6e9e60caa167bed86c2f2b73bddc4d4481d7ccdb096ddbfa708b434a2a01",
+    "generated": false
+  },
+  {
+    "path": "data/external_facts.csv",
+    "bytes": 6001,
+    "sha256": "268d2b83c60acd5f01306ebbf60eab56e8ae66b559e83430e45da40fe53f23ce",
+    "generated": false
+  },
+  {
+    "path": "data/external_statements.json",
+    "bytes": 2610,
+    "sha256": "dca223f6029848dc061df24fafec5569eb59f481ba09c20cce5e964c3582330f",
+    "generated": false
+  },
+  {
+    "path": "data/figure_map.json",
+    "bytes": 1183,
+    "sha256": "200fe47ac862ef5da7f46732599fc5ce1329d46438b9d8acc76ec64eda5fd295",
+    "generated": false
+  },
+  {
+    "path": "data/figure_parameters.json",
+    "bytes": 481,
+    "sha256": "179a7eb55a04d680c3c60acddb62a69828141a7b63f9fab3aa718be5f8969e9e",
+    "generated": false
+  },
+  {
+    "path": "data/fiore2025_params.csv",
+    "bytes": 672,
+    "sha256": "ef7c65a24550028d001e354f16e34f0ec84a3087d8d1defe10a82ad5df775413",
+    "generated": false
+  },
+  {
+    "path": "data/haugen_design.csv",
+    "bytes": 823,
+    "sha256": "1c669c8656febf193524d80a4688fbaa783f3fc6a55bbfdcf3876f3999e9069b",
+    "generated": false
+  },
+  {
+    "path": "data/hold_annotations.csv",
+    "bytes": 1791,
+    "sha256": "adfe324c228beaced428bf82e3ec80103f2db39df1dee8cf6f3ceda0639fe042",
+    "generated": false
+  },
+  {
+    "path": "data/keys/fiore_rows.csv",
+    "bytes": 105989,
+    "sha256": "1003f25f5ff54ba7ed767b1ec380d9d2c522f456e42fe526a291261a9a7bbaf8",
+    "generated": false
+  },
+  {
+    "path": "data/keys/fiore_starts.csv",
+    "bytes": 19115,
+    "sha256": "464df3cf4c84ce376693412407113a02d895b3de7cfcaa5caf222df2f92aec2d",
+    "generated": false
+  },
+  {
+    "path": "data/lanes/historical.csv",
+    "bytes": 103697,
+    "sha256": "1c13d0fc7bdbc12cdaa24d8749a02ca032cfa85063656c44e57ca329054fe3d5",
+    "rows": 1647,
+    "generated": true
+  },
+  {
+    "path": "data/lanes/official_results.csv",
+    "bytes": 12085,
+    "sha256": "aed44474d8e1ef261d2b96bd61c3a65dd236ca12b7842810ee7747d2370c9153",
+    "generated": false
+  },
+  {
+    "path": "data/lanes/official_rules.csv",
+    "bytes": 3008,
+    "sha256": "f5c84dc530b69be5bbece39759fa3cf00cc11b8e5663e3dfd08716c723017dc1",
+    "generated": false
+  },
+  {
+    "path": "data/lanes/rt_waveform_lanes.csv",
+    "bytes": 90101,
+    "sha256": "2bd75fc198c8024f4d9408f0c044c7a72a99f00d8d2e7d60f63697ec96f335e0",
+    "generated": false
+  },
+  {
+    "path": "data/literature/SEARCH.md",
+    "bytes": 1172,
+    "sha256": "41b763725317a4890f46699cdf145034d8a70fea78f4effe45990b18908581d2",
+    "generated": false
+  },
+  {
+    "path": "data/literature/classifications.json",
+    "bytes": 2349,
+    "sha256": "2b50aa5a7b43988e61707263f7cb34624a843265f78e4caa53db06f8a7ad93a2",
+    "generated": false
+  },
+  {
+    "path": "data/literature/findings.csv",
+    "bytes": 4960,
+    "sha256": "de9d2a3b435c273d3d74b8a27ca0423a0388ad16e72ca590b73f2c7aa8892475",
+    "generated": false
+  },
+  {
+    "path": "data/literature/inventory.csv",
+    "bytes": 2341,
+    "sha256": "856e666f08b84f760accc76535325d5c33e400f108cdee4e56b3d989618958d2",
+    "generated": false
+  },
+  {
+    "path": "data/literature/protocol-2026-09/audit_protocol.md",
+    "bytes": 17237,
+    "sha256": "ff43182bebc9710cf0b0f680f4022f5fbfa419632fc87450e2002d940837b68a",
+    "generated": false
+  },
+  {
+    "path": "data/literature/protocol-2026-09/audit_screening.csv",
+    "bytes": 187092,
+    "sha256": "656aaaa505ae0df5ce4be77881768e4a74707c6c55ce3a4fe6ca9d6834292cfb",
+    "generated": false
+  },
+  {
+    "path": "data/literature/protocol-2026-09/audit_studies.csv",
+    "bytes": 53370,
+    "sha256": "8b2e32c6ec622f0ada862161338da9fdc448b7f118a9d12786995978eb0d2b6d",
+    "generated": false
+  },
+  {
+    "path": "data/literature/rule_changes.csv",
+    "bytes": 738,
+    "sha256": "3ffb31de87952304f83b9e056c9221dd0be804c44108f8cdeeb762fa05a0fed2",
+    "generated": false
+  },
+  {
+    "path": "data/literature/search_audit.csv",
+    "bytes": 1836,
+    "sha256": "03f556255818a930787a8c9ecaf8724245b7007df8d98058cf36ec5ab0908b73",
+    "generated": false
+  },
+  {
+    "path": "data/literature/search_flow.csv",
+    "bytes": 75049,
+    "sha256": "77299137669667421263f9352528c4299d19f67699281a039b28c9df8f2ab30c",
+    "generated": false
+  },
+  {
+    "path": "data/literature/search_overlap_links.csv",
+    "bytes": 740,
+    "sha256": "39cd84c138b2e541c99cb9c3d645ea0a2f2fa4cd350b75a93410ac718fccb273",
+    "generated": false
+  },
+  {
+    "path": "data/literature/search_queries.csv",
+    "bytes": 705,
+    "sha256": "42fdae789ddf727ba58c5b4729720b3fcf9ac7dec26c825641e3cd012d2857e5",
+    "generated": false
+  },
+  {
+    "path": "data/literature/second_coding.csv",
+    "bytes": 890,
+    "sha256": "cee167242cbee3ed5301401ff54a6fc1e1b151012eabb81f1fbc22ad919aea15",
+    "generated": false
+  },
+  {
+    "path": "data/literature/studies.csv",
+    "bytes": 558,
+    "sha256": "6e198ec037d308d0e200a74ddb4f93ea8b364804110ed160373b747519a7e8a1",
+    "generated": false
+  },
+  {
+    "path": "data/paper_numbers.csv",
+    "bytes": 143483,
+    "sha256": "52bc4802de59fb51ecd5ca9600342351a3fc54c4cbccd5672c358d7f6a12ea2c",
+    "generated": false
+  },
+  {
+    "path": "data/public/starts.csv",
+    "bytes": 435549,
+    "sha256": "67f54f8198c38b36aea03d94fb00134c682f4140c76585461a5db8b3a6246051",
+    "generated": false
+  },
+  {
+    "path": "data/replay_targets.json",
+    "bytes": 9984,
+    "sha256": "b2fcebb202a41abd5cef1ea008ee45db748cfdc2bfed77a881c6658690d65ff4",
+    "generated": false
+  },
+  {
+    "path": "data/runtime_manifest.json",
+    "bytes": 523,
+    "sha256": "134446c750b7cf0b82c0c973502b82dc53cd668de61871a1c071300455fdefbc",
+    "generated": false
+  },
+  {
+    "path": "data/starts.csv",
+    "bytes": 556895,
+    "sha256": "739f6f9dff1ed6b3fdc9f9e701596d592f30ccc0de7a56262c12672425d54b3a",
+    "rows": 6452,
+    "generated": true
+  },
+  {
+    "path": "data/wind/figure_final_pairs.csv",
+    "bytes": 120,
+    "sha256": "1cd7571cc564dbf7c1ecf5b3a48c9ad42f8e2383e470089ec0b81546dea9ed30",
+    "generated": false
+  },
+  {
+    "path": "data/wind/marks.csv",
+    "bytes": 402935,
+    "sha256": "db1a1ff7718a9bf69affe7f2fece41da4f25965df8f5274d505df1299a6cad0d",
+    "generated": false
+  },
+  {
+    "path": "data/wind/race_metadata.csv",
+    "bytes": 40550,
+    "sha256": "c810b9520a3f9aa17db75524c092a44675f9a63b720b70a8056614978809fe31",
+    "generated": false
+  },
+  {
+    "path": "data/wind/scoring.csv",
+    "bytes": 78,
+    "sha256": "2b38c9b7e8b60f9524a136137973ebadad4cf78a2deb489f9d54d2ef4c1c29f9",
+    "generated": false
+  }
+]

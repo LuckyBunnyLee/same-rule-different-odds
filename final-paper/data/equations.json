@@ -1,0 +1,10 @@
+{
+  "limit_quantile": 0.001,
+  "fit_lower_s": 0.1,
+  "fit_upper_s": 0.3,
+  "rule_ms": 100,
+  "guard_multiplier": 1.645,
+  "spread_printed_ms": 9.26,
+  "guard_printed_ms": 15.2,
+  "wind": [-0.0449, 0.009459, -0.0042]
+}

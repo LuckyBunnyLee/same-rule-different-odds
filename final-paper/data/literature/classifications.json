@@ -1,0 +1,15 @@
+{
+  "hold_registered": {"classification": "WEAKENS", "rationale": "Most pooled association disappears; the weak within-championship association is compatible with zero."},
+  "hold_including_WIC2025": {"classification": "WEAKENS", "rationale": "Including the anomalous indoor holds lowers the pooled association, and centering lowers it further to near zero."},
+  "sex_all": {"classification": "SURVIVES", "rationale": "Mean women-minus-men difference remains about 5 ms; small observed correction, not an equivalence conclusion."},
+  "sex_modern": {"classification": "SURVIVES", "rationale": "Mean women-minus-men difference remains about 7 ms; small observed correction, not an equivalence conclusion."},
+  "rt_finish_M": {"classification": "SURVIVES", "rationale": "Positive association remains and modestly increases; official finish time includes RT."},
+  "rt_finish_W": {"classification": "SURVIVES", "rationale": "Positive association becomes stronger; report the increase rather than claiming no adjustment effect."},
+  "round_F_vs_R1": {"classification": "SURVIVES", "rationale": "Final fields remain faster reacting than first-round fields; selection prevents a same-athlete causal interpretation."},
+  "round_SF_vs_R1": {"classification": "SURVIVES", "rationale": "Semifinal fields remain faster reacting than first-round fields; selection prevents a same-athlete causal interpretation."},
+  "lane_outer5to8_vs_inner1to4": {"classification": "SURVIVES", "rationale": "A small, uncertain overall inner/outer difference stays small and uncertain; this does not confirm a published positive effect."},
+  "lane_relative_outerhalf_vs_innerhalf": {"classification": "SURVIVES", "rationale": "Weak overall difference remains exactly unchanged because both halves have equal counts within every race; common meet offsets cancel algebraically."},
+  "lane_200m_outer5to8_vs_inner1to4": {"classification": "SURVIVES", "rationale": "Small, uncertain outer-lane advantage remains; the interval also permits no mean difference."},
+  "event_hurdles_vs_flat": {"classification": "SURVIVES", "rationale": "The check retains little or no clear average association; this does not confirm a published positive event effect."},
+  "event_200m_vs_100m": {"classification": "SURVIVES", "rationale": "The positive roughly 5.4 ms gap stays about the same size."}
+}

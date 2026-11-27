@@ -1,0 +1,20 @@
+[
+  {
+    "path": "data/derived/rt_fiore.csv",
+    "bytes": 194509,
+    "sha256": "0e464db0b4b27648d4d408fe57f77d2d73b040d6ea275e3f77a6f8e5fa5e60eb",
+    "rows": 2805
+  },
+  {
+    "path": "data/lanes/historical.csv",
+    "bytes": 103697,
+    "sha256": "1c13d0fc7bdbc12cdaa24d8749a02ca032cfa85063656c44e57ca329054fe3d5",
+    "rows": 1647
+  },
+  {
+    "path": "data/starts.csv",
+    "bytes": 556895,
+    "sha256": "739f6f9dff1ed6b3fdc9f9e701596d592f30ccc0de7a56262c12672425d54b3a",
+    "rows": 6452
+  }
+]
