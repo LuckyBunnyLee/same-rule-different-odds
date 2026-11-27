@@ -42,13 +42,13 @@ def ferank(factors):
  return int(A+B-connected_components(graph,directed=False,return_labels=False))
 def fit(d,y,x,fes,clusters):
  cols=[y]+list(x);z=absorb(d[cols].to_numpy(float),[d[f] for f in fes]) if fes else d[cols].to_numpy(float)
- Y=z[:,0];X=z[:,1:];inv=np.linalg.pinv(X.T@X,rcond=1e-12);beta=inv@X.T@Y;e=Y-X@beta
+ Y=z[:,0];X=z[:,1:];inv=np.linalg.pinv(X.T @ X,rcond=1e-12);beta=inv @ X.T @ Y;e=Y-X @ beta
  rank=np.linalg.matrix_rank(X,tol=1e-8);K=ferank([d[f] for f in fes])+rank;n=len(d)
  assert rank==len(x),(y,x,'not identified')
  def meat(keys):
   g=code(keys);G=g.max()+1;scores=np.zeros((G,len(x)))
   np.add.at(scores,g,X*e[:,None])
-  return scores.T@scores*G/(G-1)*(n-1)/max(1,n-K),G
+  return scores.T @ scores*G/(G-1)*(n-1)/max(1,n-K),G
  if len(clusters)==1:M,G=meat(d[clusters[0]]);df=G-1
  else:
   # Dyadic race clustering: a first difference touches two races; also
@@ -59,9 +59,9 @@ def fit(d,y,x,fes,clusters):
   # Retain the diagonal counted at both incident races. This positive
   # sandwich exceeds the dyadic covariance by a PSD diagonal-score term,
   # avoiding negative finite-sample variances in sparse line cells.
-  M=(scores.T@scores)*len(names)/(len(names)-1)*(n-1)/max(1,n-K)
+  M=(scores.T @ scores)*len(names)/(len(names)-1)*(n-1)/max(1,n-K)
   df=min(d[clusters[0]].nunique(),d[clusters[1]].nunique())-1;G=len(names)
- cov=inv@M@inv;se=np.sqrt(np.maximum(0,np.diag(cov)));crit=stats.t.ppf(.975,df)
+ cov=inv @ M @ inv;se=np.sqrt(np.maximum(0,np.diag(cov)));crit=stats.t.ppf(.975,df)
  return dict(b=float(beta[0]),se=float(se[0]),lo=float(beta[0]-crit*se[0]),hi=float(beta[0]+crit*se[0]),n=n,clusters=int(G),df=int(df),parameters=int(K),athletes=int(d.athlete_id.nunique()) if 'athlete_id' in d else None),dict(beta=beta,e=e,X=X,Y=Y,inv=inv)
 def main():
  OUT.mkdir(exist_ok=False)
@@ -98,7 +98,7 @@ def main():
  shifts=pd.DataFrame(shifts);save('start_line_shifts',shifts);save('reference_cells',pd.concat(expanded,ignore_index=True))
  target=v[v.championship.eq('WCH2025')&v.line.eq('100m_line')]
  rx=absorb(target[['lane','rt_ms']].to_numpy(),[target.race_id]);slope=float(rx[:,0]@rx[:,1]/(rx[:,0]@rx[:,0]))
- sx=rx[:,0];err=rx[:,1]-slope*sx;g=code(target.race_id);G=len(set(g));scores=np.bincount(g,weights=sx*err);se=np.sqrt((scores@scores)/(sx@sx)**2*G/(G-1)*(len(target)-1)/(len(target)-G-1));crit=stats.t.ppf(.975,G-1)
+ sx=rx[:,0];err=rx[:,1]-slope*sx;g=code(target.race_id);G=len(set(g));scores=np.bincount(g,weights=sx*err);se=np.sqrt((scores @ scores)/(sx @ sx)**2*G/(G-1)*(len(target)-1)/(len(target)-G-1));crit=stats.t.ppf(.975,G-1)
  sanity=[]
  for c,expected in [('WCH2022',[-21,-19,-16]),('WCH2025',[30,24,1.5])]:
   for line,expect in zip(['100m_line','110mH_line','200m_stagger'],expected):
@@ -159,7 +159,7 @@ def main():
  xx=intern['X'];beta=intern['beta'];gg=code(between.championship)
  wild=[]
  for null in [0.,1.]:
-  Yn=intern['Y']-null*xx[:,0];other=xx[:,1:];bn=np.linalg.lstsq(other,Yn,rcond=None)[0];en=Yn-other@bn
+  Yn=intern['Y']-null*xx[:,0];other=xx[:,1:];bn=np.linalg.lstsq(other,Yn,rcond=None)[0];en=Yn-other @ bn
   efficient_x=xx[:,0]-other @ np.linalg.lstsq(other,xx[:,0],rcond=None)[0]
   score=np.bincount(gg,weights=efficient_x*en)
   obs=abs(score.sum());vals=[abs(np.array(sign)@score) for sign in itertools.product([-1,1],repeat=8)]

@@ -1,6 +1,6 @@
 [
   {
-    "line": 314,
+    "line": 330,
     "sentence": "At least 32 of the 36 are among the 40 (three more are probable matches by title), and the rest of the 40 did not appear in those indexes.",
     "interpretation": "The confirmed-link lower bound 32 and three residual supplied provisional flags regenerate independently as counts. The flags do not establish three further identities. Capture-recapture estimates and intervals condition on independent searches, comparable capture probabilities and a closed eligible population.",
     "scope": "supplied coding and conditional inference"

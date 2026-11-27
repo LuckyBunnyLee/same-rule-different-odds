@@ -6,7 +6,7 @@ This folder contains the offline reproduction for the final paper. It is self-co
 python run_all.py
 ```
 
-The historical input is obtained separately as described below. With that verified file present, no network is needed. The command creates a new `outputs/reproduction-NNN/` directory and takes about six to seven minutes in the pinned environment. Allow longer on a slower computer. It runs 46 stages, including all analyses, 600 tail bootstrap fits, nine figures, 15 independent check programs and nine checks covering the nine equations, including the guard calculation and all wind formulas. After rebuilding, runtime reads are restricted to this folder, Python and its dependencies, and system fonts; writes stay in this folder.
+The historical input is obtained separately as described below. With that verified file present, no network is needed. The command creates a new `outputs/reproduction-NNN/` directory and takes about seven to eight minutes in the pinned environment. Allow longer on a slower computer. It runs 57 stages, including all analyses, 600 tail bootstrap fits, nine figures, 16 independent check programs and nine checks covering the nine equations, including the guard calculation and all wind formulas. After rebuilding, runtime reads are restricted to this folder, Python and its dependencies, and system fonts; writes stay in this folder.
 
 `REPORT.md` and `paper_number_report.csv` in the output directory list the single paper's numeric and reference occurrences, regenerated values, precision, PASS/FAIL and evidence. Execution success is separate from agreement with the manuscript. There is one paper ledger and one figure numbering scheme; the earlier two-variant machinery has been removed. Locators, definitions and metadata are labeled separately from empirical estimates. External facts have their own ledger and receive no numerical PASS/FAIL. `data/audit_scope.json` preserves sentences requiring a rounding or source-scope qualification.
 
@@ -39,6 +39,13 @@ The command fits championship effects and three distribution shapes; compares th
 | Start lines, lanes and signal evidence | `src/lanes.py`, `src/live.py`, `src/force.py` | `lanes/`, `live/`, `model/` |
 | Finishing times and comparisons between championships | `src/finishing.py` | `finishing/` |
 | Wind qualifying in four events | `src/wind_all.py` | `wind_all/` |
+| Same-sprinter wind calibration, direct effects and corrected favourable count | `src/wind_pairs.py` | `wind_extended/pairs/` |
+| Scaled wind replays, championship replication and still-air gaps | `src/wind_variants.py`, `src/wind_repetition.py`, `src/wind_stakes.py` | `wind_extended/variants/`, `repetition/`, `stakes/` |
+| Fixed-field wind rules and 10,000 joint simulated truths | `src/wind_rules.py` | `wind_extended/rules/` |
+| Within-championship wind association and crossed-model offset sensitivity | `src/wind_starts.py` | `wind_extended/start_wind/` |
+| Exact observed near-limit shares and conservative risk-ratio intervals | `src/near_limit.py` | `near_limit/` |
+| Select alarm settings through 2022, then lock and replay five later championships | `src/start_split.py`, `src/start_select.py`, `src/start_test.py` | `start_selection/` |
+| Independent raw counts, calibration covariance, policy fields and replay checks | `src/wind_start_checks.py` | `wind_extended/validation.json`, `metrics.csv` |
 | Exact printed medal margins | `src/medal_margins.py` | `medal_margins/` |
 | Outdoor and indoor matched-cell start-line shifts | `src/line_shifts.py` | `line_shifts/` |
 | Independent integer-boundary and rational-shift recount | `checks/new_analyses.py` | `new_analyses/` |
@@ -61,7 +68,7 @@ Nine figures regenerate as PNG, PDF and layout metadata in the output's `figures
 | 5 | False-start record | `src/figure_04.py` | `figure_04` |
 | 6 | Start lines, lanes and force | `src/figure_05.py` | `figure_05` |
 | 7 | Finishing times | `src/figure_times.py` | `figure_times` |
-| 8 | Wind | `src/figure_06.py` | `figure_06` |
+| 8 | Wind: same-sprinter calibration, changed places, sensitivity and ranking | `src/figure_06.py` | `figure_06` |
 | 9 | Fixes on the same nine championships | `src/figure_07.py` | `figure_07` |
 
 The lane analysis groups 100 m and women's 100 m hurdles on one start line; men's 110 m hurdles use a separate line. Start-by-start estimates use only earlier championships and completed races. Race order within a day is assumed because published results do not record time of day. An unsettled review retains the original 100 ms outcome inside the review interval. The end-of-day check reports both settled and unsettled review endpoints, rather than conflating that change with review success.
@@ -85,3 +92,13 @@ The wind guarantee now uses true wind in (printed − 0.10, printed] m/s, shared
 The invented-rule diagnostic uses the same 60,000 random labelings for pooled Welch tests and a two-sided exact randomization test of equal-weight championship means. The reference permutes A/B/unused labels over all 18 championships, so one-versus-one comparisons use the full championship background. The 40/36 search coverage calculation uses the 32 confirmed links and inverts exact hypergeometric tails for the population interval. Independence, a closed eligible population and comparable capture probabilities are assumptions; shared indexes and citation seeds can violate them. The supplied provisional flags are not counted as confirmed overlaps.
 
 Distances at the finish use the anonymous 16-row external transcription in `data/external/finish_splits_2017.csv`, cited in `split_sources.json`. The command checks each row's split sum and published finish against the own marks table, then divides 10 m by the sex-specific mean final split. The plotted men's distance axis uses its explicitly rounded 1.12 cm/ms scale. The older declared 10 m/s scenario metrics are retained with their original labels, and do not supply the current paper's distance claims. Framework equation labels follow the nine-equation numbering; the policy drawing follows the order of the five fixes.
+
+## Wind-rule and chronological-selection details
+
+All new wind and start analyses use the same local observations already documented here. No output table from another analysis is an input. Figure 8 is redrawn as four panels by `src/figure_06.py`: eight equal-count means of the freshly regenerated 100 m pairs with descriptive pair-level t intervals; the existing five semifinal comparisons; changed final places across five wind scales with a separate own-estimate level; and the unchanged ranking-score example. Its plotted slope and interval come from the freshly fitted athlete-clustered regression, not a fit to the eight means. Values, source-row bin membership and display receipts are saved beside the figure.
+
+The wind simulation seed is **20261127058**. Each of 10,000 joint draws uses one uniform effect multiplier from 0.5 to 1.5 across all rounds, or independent normal coefficients for the three fitted event families shared across each family's rounds. Both truth models use the same latent time and heat-wind draws. Each heat shares a normal wind error with SD 0.2 m/s conditioned to the preceding tenth [-0.1,0]; each run has a uniform time in its preceding hundredth. The fitted coefficient signs are not truncated. The rule fields are chosen on the printed record and held fixed while scoring each simulated truth. Joint total means, Monte Carlo standard errors and 90% draw ranges are saved; these are model scenarios rather than confidence intervals about real lost places.
+
+The loss is the number of the best k eligible non-automatic candidates absent from the selected field, equivalently the minimum replacements needed to restore that top k. It is not the literal number of all selected athletes slower than any excluded one; that separate diagnostic is exported. A margin rule exchanges the slowest adjusted selected time qualifier for the fastest adjusted excluded candidate only when their improvement strictly exceeds the margin. The ceiling can replace automatic qualifiers and is not an implementable time-place-only rule. A shared heat wind is used for rounding certificates; a certificate establishes the swap's improvement, not unique optimal membership in every latent truth.
+
+The alarm selection is a retrospective chronological check. The splitter inspects only championship identifiers and excludes later records before the selector loads outcome fields. It chooses among nine settings by zero legal flags, most Eugene readings cleared, largest threshold, then most starts, and locks the choice before the test stage loads the five later meets. Earlier completed test meets can contribute histories for later meets. The published record had already been examined in earlier analysis, so this separation does not make it a previously untouched prospective test. The separate replay implementation is checked against every default-control decision.
