@@ -69,7 +69,7 @@ def main():
     add('wind_all.case.sprint_gap_s',z.adjusted_gap_ms/1000,'wind_all/changed_place_pairs.csv#2023/M/100m/SF/adjusted_gap_ms')
     for event,coeff in [('200m',.090),('100mH',.093),('110mH',.093)]:
         add('wind_all.coefficient.'+event,coeff,'src/wind_all.py#correction');add('wind_all.quadratic.'+event,.010,'src/wind_all.py#correction')
-    add('wind_all.rounding_wind',.05,'src/wind_all.py#bounds');add('wind_all.rounding_time',.01,'src/wind_all.py#bounds')
+    add('wind_all.rounding_wind',.10,'src/wind_all.py#bounds; preceding tenth, upper endpoint printed');add('wind_all.rounding_time',.01,'src/wind_all.py#bounds')
     a=csv('lanes/finish_adjustments.csv');z=a[a.model.eq('source')&a.event.eq('100mH')&a.sex.eq('W')&a['round'].eq('F')&a.lane.isin([2,9])]
     assert len(z)==2 and z.finish_s.nunique()==1
     add('finish_hurdles_time',z.finish_s.iloc[0],'lanes/finish_adjustments.csv#source/W/100mH/F/lanes-2-9')

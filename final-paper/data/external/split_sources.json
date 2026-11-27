@@ -1,0 +1,22 @@
+[
+  {
+    "sex": "M",
+    "reference": 25,
+    "citation": "Bissas A, Walker J, Tucker C, Paradisis G. Biomechanical report for the IAAF World Championships London 2017: 100 m men's. IAAF and Leeds Beckett University; 2018.",
+    "report_sha256": "9eacec1460556b14aeab0e24e6806b2324a4e39843342ac8ba60329f38f5fdc2",
+    "physical_pdf_page": 17,
+    "table": "2.1",
+    "rows": 8,
+    "scope": "Supplied external numeric transcription; original identifying reports are not redistributed. RT is already in the first split."
+  },
+  {
+    "sex": "W",
+    "reference": 26,
+    "citation": "Bissas A, Walker J, Tucker C, Paradisis G. Biomechanical report for the IAAF World Championships London 2017: 100 m women's. IAAF and Leeds Beckett University; 2018.",
+    "report_sha256": "e344020af99d2eb09c9d321e86d950e058b8e864e690aa77420f3a708dbefeeb",
+    "physical_pdf_page": 17,
+    "table": "2.1",
+    "rows": 8,
+    "scope": "Supplied external numeric transcription; original identifying reports are not redistributed. RT is already in the first split."
+  }
+]

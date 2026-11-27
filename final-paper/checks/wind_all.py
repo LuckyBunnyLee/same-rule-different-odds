@@ -18,7 +18,7 @@ def limit(event,t,w):
  values=[]
  for tt in [t-D('.01'),t]:
   a=-D('.0449')+D('.009459')*tt if event=='100m' else D('.09' if event=='200m' else '.093');b=D('.0042' if event=='100m' else '.01')
-  low=w-D('.05');high=w+D('.05');vertex=a/(2*b)
+  low=w-D('.10');high=w;vertex=a/(2*b)
   for ww in [low,high]+([vertex] if low<=vertex<=high else []):values.append(adjusted(event,tt,ww))
  return min(values),max(values)
 marks=read(BASE/'data/wind/marks.csv');meta={r['race_id']:r for r in read(BASE/'data/wind/race_metadata.csv')};groups={}

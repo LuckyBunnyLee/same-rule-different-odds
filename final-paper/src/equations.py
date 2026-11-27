@@ -59,7 +59,7 @@ def main():
     multiplier=number(g.left);metric('guard_multiplier',multiplier,'src/impact.py#g')
     metric('guard_product_printed_sd_ms',multiplier*spec['spread_printed_ms'],'src/impact.py#g; data/equations.json#printed-spread')
     guard=json.loads((OUT/'impact/summary.json').read_text())['guard_ms']
-    check(3,'Guard is 1.645 times companion spread, rounding to 15.2 ms',multiplier==spec['guard_multiplier'] and abs(guard-multiplier*model['u'])<1e-12 and round(model['u'],2)==spec['spread_printed_ms'] and round(guard,1)==spec['guard_printed_ms'],
+    check(4,'Guard is 1.645 times companion spread, rounding to 15.2 ms',multiplier==spec['guard_multiplier'] and abs(guard-multiplier*model['u'])<1e-12 and round(model['u'],2)==spec['spread_printed_ms'] and round(guard,1)==spec['guard_printed_ms'],
           f"Companion spread {model['u']:.12g} ms; actual guard {guard:.12g} ms. Multiplying the printed 9.26 by 1.645 gives {multiplier*spec['spread_printed_ms']:.12g} ms; both round to 15.2.")
     tl=pd.read_csv(OUT/'prospective/timeline.csv');line=tl[tl.version.eq('L')]
     differences=[];rounding=[]
@@ -74,7 +74,7 @@ def main():
             history.extend(race.difference_ms.dropna().tolist())
     pd.DataFrame(rounding).to_csv(dest/'day_one_rounding.csv',index=False,lineterminator='\n')
     prior=json.loads((OUT/'checks/prospective/validation.json').read_text())
-    check(4,'Running per-line median uses only completed races and earlier-championship athlete means',max(differences)<1e-9 and prior['passed'] and prior['future_perturbation_start_by_start_passed'],
+    check(5,'Running per-line median uses only completed races and earlier-championship athlete means',max(differences)<1e-9 and prior['passed'] and prior['future_perturbation_start_by_start_passed'],
           'The independent reader already checks all prefix histories and decisions. The equation gives the continuous center; executed recorded limits round 100 + D to nearest integer ms (half upward), with at most 0.5 ms quantization. Only legal identified calibration starts contribute to means/medians; every recorded start is judged.')
     # Recover the signed polynomial coefficients from the executed wind function.
     plus=wind.correction(0.,1.);minus=wind.correction(0.,-1.)
@@ -87,18 +87,29 @@ def main():
     metric('wind_linear_abs',abs(a),'src/wind.py#correction');metric('wind_interaction',b,'src/wind.py#correction');metric('wind_quadratic_abs',abs(c),'src/wind.py#correction');metric('wind_power',2,'src/wind.py#quadratic-wind-term')
     grid=[(t,w) for t in np.linspace(9,15,13) for w in np.linspace(-5,5,21)]
     error=max(abs(wind.t0(t,w)-(t+spec['wind'][0]*w+spec['wind'][1]*t*w+spec['wind'][2]*w*w)) for t,w in grid)
-    check(5,'Still-air wind polynomial signs, coefficients, units and quadratic power',np.allclose([a,b,c],spec['wind'],rtol=0,atol=1e-14) and powers and error<1e-12,
+    check(6,'Still-air wind polynomial signs, coefficients, units and quadratic power',np.allclose([a,b,c],spec['wind'],rtol=0,atol=1e-14) and powers and error<1e-12,
           f'Executed t0 agrees at {len(grid)} time/wind combinations. Times are seconds, wind m/s; positive tailwind increases still-air time.')
     finishing=pd.read_csv(OUT/'finishing/equation_rows.csv')
     net=next(n.value for n in ast.walk(source('finishing.py')) if isinstance(n,ast.Assign) and any(isinstance(t,ast.Subscript) and isinstance(t.slice,ast.Constant) and t.slice.value=='net_ms' for t in n.targets))
     identity_error=float(np.max(np.abs(finishing.finish_ms-finishing.rt_ms-finishing.net_ms)))
-    check(6,'A shared signal delay enters reaction and finishing time and cancels in finishing minus reaction',isinstance(net,ast.BinOp) and isinstance(net.op,ast.Sub) and identity_error<1e-7,
+    check(9,'A shared signal delay enters reaction and finishing time and cancels in finishing minus reaction',isinstance(net,ast.BinOp) and isinstance(net.op,ast.Sub) and identity_error<1e-7,
           f'Executed net time is finishing minus reaction at {len(finishing)} joined readings. This checks the algebra and executed subtraction; it does not identify a physical shared delay or separate it from reaction and running components.')
     import wind_all
     extended_error=0.
     for event,linear in [('200m',.090),('100mH',.093),('110mH',.093)]:
         for t,w in grid:extended_error=max(extended_error,abs(wind_all.correction(event,t,w)-(linear*w-.010*w*w)))
-    check(5,'Appendix 200 m and sprint-hurdles wind polynomials',extended_error<1e-12,'The executed all-event correction agrees for 819 event/time/wind combinations; seconds and m/s. Coefficients are 0.090 or 0.093, with negative 0.010 quadratic term.')
+    for eq,event,linear in [(7,'200m',.090),(8,'100mH',.093)]:
+        error=max(abs(wind_all.correction(event,t,w)-(linear*w-.010*w*w))for t,w in grid)
+        if eq==8:error=max(error,max(abs(wind_all.correction('110mH',t,w)-wind_all.correction('100mH',t,w))for t,w in grid))
+        check(eq,'Wind polynomial for '+('200 m'if eq==7 else'both sprint hurdles'),error<1e-12,'Executed seconds/m/s equation; linear '+str(linear)+', negative .010 quadratic. 273 time/wind combinations per event.')
+    # Exact-offset calibration moves the threshold by the same offset as the CDF.
+    calibrated=R.cdf('exgauss',reference,(100+offsets.offset_ms.to_numpy()-offsets.offset_ms.to_numpy())/1000)
+    assert np.ptp(calibrated)<1e-14
+    checks[3]['definition']='Guard threshold 100 minus 1.645 spread; calibration threshold 100 plus the offset'
+    checks[3]['details']+=' Exact-offset calibration evaluates the same reference quantile at every championship.'
+    framework=(ROOT/'src/figure_framework.py').read_text(encoding='utf-8')
+    assert all(x in framework for x in ['offsets (Eq. 1)','Human limit (Eq. 2)','(Eq. 3)','(Eq. 4)','replayed (Eq. 5)','qualifying (Eq. 6 to 8)','and medals (Eq. 9)'])
+    assert {int(r['equation'])for r in checks}==set(range(1,10))
     pd.DataFrame(metrics).to_csv(dest/'metrics.csv',index=False,lineterminator='\n')
     pd.DataFrame(checks).to_csv(dest/'definition_checks.csv',index=False,lineterminator='\n')
     result=dict(passed=all(r['status']=='PASS' for r in checks),checks=checks,quantile_rechecks=quantile_count,integer_limit_rounding_max_ms=max(abs(r['rounding_ms']) for r in rounding),probability_max_error=err,wind_grid_max_error=error)

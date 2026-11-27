@@ -37,10 +37,11 @@ def draw(medals,shifts,pairs,coeff,cases,photo):
         a.plot(r.shift_ms,row+offset,marker=marker,ms=size,mfc=color,mec='white',mew=.15,ls='',zorder=3)
         if r.championship in ['WCH2022','WCH2025']and r.line=='100m_line':
             a.annotate(f'{r.shift_ms:+.0f}',(r.shift_ms,row+offset),xytext=(-3 if r.shift_ms<0 else 3,0),textcoords='offset points',ha='right'if r.shift_ms<0 else'left',va='center',fontsize=8,color=color)
-    top=a.secondary_xaxis('top',functions=(lambda x:x,lambda x:x))
+    axis_scale=round(js('finishing_speeds/summary.json')['M']['speed_mps']*.1,2)
+    top=a.secondary_xaxis('top',functions=(lambda x:axis_scale*x,lambda x:x/axis_scale))
     top.set_xticks([-30,-20,-10,0,10,20,30],['30','20','10','0','10','20','30'])
     top.tick_params(length=0,pad=2,labelsize=8)
-    text(120,79,'Centimetres at the finish',fontsize=8.2)
+    text(120,79,"cm at the finish, men's 100 m",fontsize=8.2)
     text(16.38,69,'20 ms: a medal was decided by this\nor less in 20 of 31 finals.',linespacing=1.05)
     text(173,58,'within 5 ms',color=GRAY,bbox={'fc':LIGHT,'ec':'none','pad':.8})
     for marker,xp,label,tx in [('o',22,'100 m',28),('^',78,'110 m hurdles',84),('s',165,'200 m',171)]:
@@ -54,7 +55,7 @@ def draw(medals,shifts,pairs,coeff,cases,photo):
     text(333,69,'Start shift removed')
     for sex,first,top_y,rows_y,bottom,limits,ticks,header,gap in [
         ('W','OG2020',84,[104,125],130,(10.5755,10.6235),[10.58,10.61,10.62],'Women 100 m finals · same Tokyo stadium','0.04 s, about 40 cm'),
-        ('M','WCH2019',162,[182,203],208,(9.735,9.78),[9.74,9.76,9.77],'Men 100 m finals','Order reverses: 0.02 s, about 20 cm')]:
+        ('M','WCH2019',162,[182,203],208,(9.735,9.78),[9.74,9.76,9.77],'Men 100 m finals','Order reverses: 0.02 s, about 22 cm')]:
         text(248,top_y,header,fontweight='bold')
         row=pairs[(pairs.event=='100m')&(pairs.sex==sex)&(pairs.kind=='final_winner')&(pairs.championship_i==first)&(pairs.championship_j=='WCH2025')].iloc[0]
         expected=[10.61,10.61,10.62,10.58]if sex=='W'else[9.76,9.77,9.76,9.74]

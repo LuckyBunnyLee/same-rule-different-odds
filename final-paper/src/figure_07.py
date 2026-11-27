@@ -5,10 +5,11 @@ import hashlib
 def main():
     scoreboard=csv('comparison/model_scoreboard.csv').set_index('policy')
     rows=[]
-    for policy in ['current','guard','day_one','installation','calibration']:
+    for policy in ['current','day_one','guard','installation','calibration']:
         r=scoreboard.loc[policy]
         row=dict(policy=policy,wrong=round(r.wrong_all_reviews,2),early=round(r.early_all_reviews_pct),reviews=round(r.reviews,1))
         if policy=='day_one':row.update(wrong_upper=round(r.wrong_no_reviews,2),early_upper=round(r.early_no_reviews_pct))
+        if policy=='installation':row.update(wrong_unsettled=round(r.wrong_no_reviews,2))
         rows.append(row)
     assert len(rows)==5 and scoreboard.championships.eq(9).all()
     paths=pd.read_csv(OUT/'comparison/eugene_step_paths.csv')
@@ -22,14 +23,18 @@ def main():
     fig.text(.035,.935,'Same nine championships with athlete histories, 2017\u20132025',va='top',fontsize=8,color=GRAY)
     policy=fig.add_axes([.035,.55,.28,.24]);policy.axis('off');policy.set_ylim(4.5,-.5)
     policy.set_title('Rule',loc='left',fontsize=9.4,pad=6)
-    labels=['Current rule','15 ms guard band','Day-one rule\n(replayed start by start)',
-            'Signal test at the blocks,\nwith review','Ceiling: every offset known\nin advance (not a rule)']
-    colors=[BLUE,ORANGE,'#CC79A7',PURPLE,TEAL]
-    for i,label in enumerate(labels):policy.text(0,i,label,va='center',fontsize=8,linespacing=1.0)
+    labels=['Current rule','1  Day-one rule\n(replayed start by start)',
+            '2  Guard band\n(flag only under 85 ms)',
+            '3  Signal test at the blocks,\nwith review',
+            'Ceiling: every offset known\nin advance (not a rule)']
+    colors=[BLUE,'#CC79A7',ORANGE,PURPLE,TEAL]
+    for i,label in enumerate(labels):
+        rows[i]['label']=label.replace('\n',' ')
+        policy.text(0,i,label,va='center',fontsize=8,linespacing=1.0)
     wrong=fig.add_axes([.34,.55,.26,.24]);early=fig.add_axes([.66,.55,.15,.24])
     for ax,key,title,lim in [(wrong,'wrong','Wrong flags\nper championship',1.2),(early,'early','Early starts\npassing (%)',80)]:
         for i,row in enumerate(rows):
-            value=row[key];ax.plot(value,i,'D'if i==2 else 'o',color=colors[i],ms=3.5,zorder=3)
+            value=row[key];ax.plot(value,i,'D'if i==1 else 'o',color=colors[i],ms=3.5,zorder=3)
             text=f'{value:.2f}'if key=='wrong'else f'{value:.0f}'
             upper=row.get(key+'_upper')
             if upper is not None:

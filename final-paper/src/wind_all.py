@@ -26,7 +26,7 @@ def exact(event,t,w):
  b=F('.0042' if event=='100m' else '.010')
  return t+a*w-b*w*w
 def bounds(event,t,w):
- t=F(str(t));w=F(str(w));loww=w-F('.05');highw=w+F('.05');values=[]
+ t=F(str(t));w=F(str(w));loww=w-F('.10');highw=w;values=[]
  for tt in [t-F('.01'),t]:
   a=(-F('.0449')+F('.009459')*tt) if event=='100m' else F('.090' if event=='200m' else '.093')
   b=F('.0042' if event=='100m' else '.010');vertex=a/(2*b)
@@ -144,6 +144,6 @@ def main():
  oldchanges=pd.read_csv(reference/'qualification-changes-b.csv');newchanges=changes[changes.event.eq('100m')];assert set(zip(oldchanges.mark_id,oldchanges.change))==set(zip(newchanges.mark_id,newchanges.change))
  js('input_hashes',HASHES)
  for path,digest in HASHES.items():assert hashlib.sha256((BASE/path).read_bytes()).hexdigest()==digest
- valid=dict(passed=True,seconds=time.monotonic()-started,source_100m_run_unchanged=True,whole_100m_round_table_and_changed_ids_match=True,exact_fraction_all_retained_selections=True,formula_sign_and_two_brief_examples_pass=True,time_rounding_interval='(printed - 0.01, printed]; closed superset used for conservative bounds',wind_rounding_interval='[printed - 0.05, printed + 0.05] m/s',wind_shared_by_heat='Actual heat wind is common; marginal rank bounds relax dependence, conservatively.',source_hashes_unchanged=True,all_written_under_task_folder=True,rounds_found=len(cohorts),rounds_retained=int(cohorts.verified_replay.sum()),changed_places=len(cases),changed_final_places=int(cases['round'].eq('SF').sum()))
+ valid=dict(passed=True,seconds=time.monotonic()-started,source_100m_run_unchanged=True,whole_100m_round_table_and_changed_ids_match=True,exact_fraction_all_retained_selections=True,formula_sign_and_two_brief_examples_pass=True,time_rounding_interval='(printed - 0.01, printed]; closed superset used for conservative bounds',wind_rounding_interval='(printed - 0.10, printed] m/s; closed superset for conservative bounds',wind_shared_by_heat='Actual heat wind is common; marginal rank bounds relax dependence, conservatively.',source_hashes_unchanged=True,all_written_under_task_folder=True,rounds_found=len(cohorts),rounds_retained=int(cohorts.verified_replay.sum()),changed_places=len(cases),changed_final_places=int(cases['round'].eq('SF').sum()))
  js('validation',valid);print(summary.to_json(orient='records'),flush=True);print(json.dumps(valid,indent=2),flush=True)
 if __name__=='__main__':main()

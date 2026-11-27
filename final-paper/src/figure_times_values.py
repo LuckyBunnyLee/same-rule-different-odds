@@ -32,7 +32,7 @@ def export(shifts,pairs,cases,photo,finish,reaction,confidence):
     for sex,first,label in [('W','OG2020','women'),('M','WCH2019','men')]:
         z=pairs[pairs.event.eq('100m')&pairs.sex.eq(sex)&pairs.kind.eq('final_winner')&pairs.championship_i.eq(first)&pairs.championship_j.eq('WCH2025')].iloc[0]
         gap=round(abs(z.adjusted_i_ms-z.adjusted_j_ms)/1000,2)
-        for entity,v,unit in [(label+' shift-removed gap',gap,'s'),(label+' distance equivalent',gap*10*100,'cm')]:add('B','brief_annotation',entity,v,f'{v:g}',unit,'finishing/championship_time_replay_pairs.csv','adjusted_i_ms;adjusted_j_ms','sex='+sex+';championship_i='+first+';championship_j=WCH2025','difference rounded to .01 s; convert at declared 10 m/s')
+        for entity,v,unit in [(label+' shift-removed gap',gap,'s'),(label+' distance equivalent',gap*js('finishing_speeds/summary.json')[sex]['speed_mps']*100,'cm')]:add('B','brief_annotation',entity,v,f'{round(v):g}'if unit=='cm'else f'{v:g}',unit,'finishing/championship_time_replay_pairs.csv','adjusted_i_ms;adjusted_j_ms','sex='+sex+';championship_i='+first+';championship_j=WCH2025','difference rounded to .01 s; convert at declared 10 m/s')
     add('C','brief_annotation','rounded lane delay',round(float(cases.delay_difference_ms.iloc[0])),str(round(float(cases.delay_difference_ms.iloc[0]))),'ms','data/wind/marks.csv','lane',calc='rounded lane difference times the 3.8 ms/lane scenario')
     add('C','brief_annotation','finals whose winner can change',len(cases),'three','count','medals/per_final.csv','det_winner','g_ms=3.8','count deterministic winner changes')
     for entity,ticks in [('women',[10.58,10.61,10.62]),('men',[9.74,9.76,9.77])]:
@@ -45,10 +45,13 @@ def export(shifts,pairs,cases,photo,finish,reaction,confidence):
     for q,v in [('outdoor_lines',len(shifts)),('strict_count_gt_5',sum(shifts.shift_ms.abs()>5)),('strict_count_gt_10',sum(shifts.shift_ms.abs()>10))]:add('A',q,q,int(v),str(v),'count',source,'shift_ms','strict absolute point threshold before rounding')
     for v in [-30,-20,-10,0,10,20,30]:
         add('A','signed_axis_tick',str(v)+' ms',v,str(v),'ms','src/figure_times.py','signed_axis_ticks')
-        add('A','distance_axis_tick',str(v)+' ms',abs(v),str(abs(v)),'cm','src/figure_times.py','distance_axis_ticks',calc='abs(ms) equals cm at 10 m/s')
+        add('A','distance_axis_tick',str(v)+' cm',abs(v),str(abs(v)),'cm','src/figure_times.py','distance_axis_ticks',calc='signed centimetre tick at cm / plotted cm-per-ms scale')
     for q,values,shown in [('axis_bound',[-32,32],''),('neutral_band_edge',[-5,5],'within 5 ms'),('medal_reference_line',[-20,20],'20 ms'),('strict_count_threshold',[5,10],None)]:
         for v in values:add('A',q,str(v),v,str(v)if shown is None else shown,'ms','src/figure_times.py',q)
     medals=csv('medal_margins/finals.csv');count=int(sum(medals.minimum_medal_margin_ms<=20))
     for entity,v in [('finals',len(medals)),('finals with a medal margin <=20 ms',count)]:add('A','medal_annotation',entity,v,str(v),'count','medal_margins/finals.csv','minimum_medal_margin_ms')
-    assert len(rows)==116
+    speed=js('finishing_speeds/summary.json');men=round(speed['M']['speed_mps'],2);women=round(speed['W']['speed_mps'],2);scale=round(men*.1,2)
+    for panel,q,value,unit in [('B','speed_men_last10_mps',men,'m/s'),('B','speed_women_last10_mps',women,'m/s'),('A','cm_per_ms_men',men*.1,'cm/ms'),('B','cm_per_ms_women',women*.1,'cm/ms'),('A','cm_per_ms_axis_men',scale,'cm/ms')]:add(panel,q,q,value,f'{value:g}',unit,'finishing_speeds/summary.json','speed_mps','M or W','published split arithmetic, with explicit axis rounding')
+    for cm in [-30,-20,-10,0,10,20,30]:add('A','distance_axis_position_ms',str(cm)+' cm',cm/scale,f'{cm/scale:.2f}','ms','finishing_speeds/summary.json','speed_mps','M','signed centimetre tick divided by plotted cm/ms')
+    assert len(rows)==128
     pd.DataFrame(rows).to_csv(output_root()/'figure_times_values.csv',index=False,lineterminator='\n')
