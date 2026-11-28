@@ -222,6 +222,7 @@ def main():
     for path in ['wind_rounding','research_randomization','capture_recapture','finishing_speeds','wind_extended','derived_statements','shape_evidence','band_evidence','count_evidence','split_evidence','timetable','wording_checks','af_attribution','checks/af_attribution','af_alarm','af_statistics','af_wind_held_out','af_lane_validation']:
         rows.extend(csv(path+'/metrics.csv').to_dict('records'))
     rows.extend(csv('limit_bootstrap/metrics.csv').to_dict('records'))
+    rows.extend(csv('operating_range/metrics.csv').to_dict('records'))
     for folder in ['af_attribution','af_alarm']:rows.extend(csv(folder+'/af3_metrics.csv').to_dict('records'))
     pd.DataFrame(rows).to_csv(OUT/'metrics.csv',index=False,lineterminator='\n')
     print(f'{len(rows)} traceable numeric metrics generated.',flush=True)

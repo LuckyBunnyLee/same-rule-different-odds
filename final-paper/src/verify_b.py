@@ -18,6 +18,8 @@ def main():
     independent_review=json.loads((OUT/'checks/af_attribution/work/independent-validation.json').read_text())
     assert independent_review['passed']
     paper_evidence=json.loads((OUT/'paper_evidence/validation.json').read_text());assert paper_evidence['passed']
+    operating=json.loads((OUT/'operating_range/validation.json').read_text());assert operating['passed']and not operating['required_failures']
+    operating_independent=json.loads((OUT/'operating_range/independent_validation.json').read_text());assert operating_independent['passed']
     metrics=pd.concat([pd.read_csv(OUT/'metrics.csv',low_memory=False),pd.read_csv(OUT/'paper_evidence/metrics.csv')],ignore_index=True).set_index('metric')
     ledger=pd.read_csv(ROOT/'data/paper_numbers.csv',keep_default_na=False)
     ledger['document']='paper';supplement_ledger=pd.read_csv(ROOT/'data/supplement_numbers.csv',keep_default_na=False);supplement_ledger['document']='supplement'
@@ -79,8 +81,8 @@ def main():
             if keys:
                 expected=float(r['expected']);metric=min(keys,key=lambda key:abs(float(metrics.loc[key,'value'])-expected))
                 actual=float(metrics.loc[metric,'value']);source=str(metrics.loc[metric,'source'])
-                # Legacy candidate lists retain their closest semantic binding;
-                # the explicit two-shape span claim must agree with both shapes.
+                # A binding can require more than one source metric;
+                # the two-shape span must agree with both shapes.
                 deviations=[abs(float(metrics.loc[key,'value'])-expected) for key in keys]
                 agrees=min(float(metrics.loc[key,'value'])for key in keys)>=expected if r.get('comparison')=='at_least'else max(float(metrics.loc[key,'value'])for key in keys)<=expected if r.get('comparison')=='at_most'else max(deviations)<=float(r['tolerance'])+1e-10
                 status='PASS'if agrees else'FAIL'
@@ -99,9 +101,9 @@ def main():
     assert len(list((OUT/'figures').glob('figure_*.png')))==10
     for row in mapping:assert (OUT/'figures'/(row['output']+'.png')).is_file() and (OUT/'figures'/(row['output']+'.pdf')).is_file()
     failed=report[report.status.eq('FAIL')];empirical=report[report.scope.eq('estimate')]
-    summary=dict(rows=len(report),pass_rows=int(report.status.eq('PASS').sum()),fail_rows=len(failed),empirical_rows=len(empirical),empirical_pass=int(empirical.status.eq('PASS').sum()),external_occurrences=len(external),figures=10,independent_check_programs=len(checks)+5+len(additional)+1,equation_definition_checks=len(equations['checks'])+len(paper_evidence['checks']),equation_definition_failures=0,calibration_zero_error_gap=calibration_check['zero_error_odds_gap'],calibration_with_offset_uncertainty_gap=calibration_check['with_offset_uncertainty_odds_gap'],prospective_targets=len(target_rows),prospective_target_failures=sum(r['status']=='FAIL' for r in target_rows),complete_paper_match=failed.empty,execution_completed=True,single_paper=True)
+    summary=dict(rows=len(report),pass_rows=int(report.status.eq('PASS').sum()),fail_rows=len(failed),empirical_rows=len(empirical),empirical_pass=int(empirical.status.eq('PASS').sum()),external_occurrences=len(external),figures=10,independent_check_programs=len(checks)+5+len(additional)+2,equation_definition_checks=len(equations['checks'])+len(paper_evidence['checks']),equation_definition_failures=0,calibration_zero_error_gap=calibration_check['zero_error_odds_gap'],calibration_with_offset_uncertainty_gap=calibration_check['with_offset_uncertainty_odds_gap'],prospective_targets=len(target_rows),prospective_target_failures=sum(r['status']=='FAIL' for r in target_rows),complete_paper_match=failed.empty,execution_completed=True,single_paper=True)
     summary.update(supplement_rows=len(supplement_report),supplement_pass=int(supplement_report.status.eq('PASS').sum()),supplement_fail=int(supplement_report.status.eq('FAIL').sum()),supplement_empirical=int(supplement_report.scope.eq('estimate').sum()),supplement_external_occurrences=len(pd.read_csv(ROOT/'data/supplement_external_facts.csv')),complete_supplement_match=bool(supplement_report.status.eq('PASS').all()),complete_all_documents_match=bool(all_documents.status.eq('PASS').all()),compact_document_checks=compact_documents)
-    summary.update(limit_bootstrap=limit_bootstrap,final_short_checks=final_short,added_independent_check_programs=1)
+    summary.update(limit_bootstrap=limit_bootstrap,final_short_checks=final_short,added_independent_check_programs=2,operating_range=operating,operating_range_independent=operating_independent)
     summary['paper_sha256']=json.loads((ROOT/'data/methods_scope.json').read_text())['paper_sha256']
     summary['paper_evidence_metrics']=paper_evidence['metrics']
     summary['step3_comparisons']=af3_extra

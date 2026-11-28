@@ -13,7 +13,7 @@
   },
   {
     "line": 181,
-    "sentence": "The traces are timed from the start system's own reference.",
+    "sentence": "The traces are timed from the start system's own reference, so they cannot show whether that reference was itself early or late.",
     "interpretation": "No independent lane synchronization or physical clock identity is established by the supplied reference values.",
     "scope": "hardware documentation and identification limit"
   }

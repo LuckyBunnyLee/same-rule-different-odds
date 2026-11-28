@@ -1,8 +1,8 @@
 {
   "passed": true,
   "long_paper_sha256": "7d0fdf14ef24f406fbb5bb3469ff6e0e9d5311fda5d09b81df78549f028e7404",
-  "short_paper_sha256": "bad2a3ba2bc8e5a3d84813b6b38199b41641e83d5c1090ccef622e9588ceed7e",
-  "supplement_sha256": "f2562e0d07a8306842985402132b92556c4664eda67328c677541bf46be9164f",
+  "short_paper_sha256": "fc161cf6388d5fd9ba8c4a82dd99f053fae14655beea6f0493f368e9637314be",
+  "supplement_sha256": "a96965312684b3d6fc0af5323553b7ecd59948355e59a933933ad3642d6b7594",
   "appendix_first_line": 5,
   "appendix_last_line": 54,
   "appendix_source_first_line": 360,
@@ -10,11 +10,11 @@
   "appendix_sha256": "1fbff271d65ef604522fec44cc3c22982be5bb932e812584b58871b45cf467a8",
   "appendix_verbatim": true,
   "removed_numeric_sentences_or_rows": 103,
-  "rows": 1184,
-  "empirical": 660,
-  "documentary": 524,
+  "rows": 1296,
+  "empirical": 755,
+  "documentary": 541,
   "external": 11,
-  "coverage_occurrences": 1195,
+  "coverage_occurrences": 1307,
   "removed_units": [
     {
       "source_line": 10,
@@ -840,5 +840,11 @@
       "sha256": "5c3ad6c82071a31b5ef184f1a67d5aa355f8d5d13e1118701de09a9414b8cd9d",
       "numeric_occurrences": 1
     }
-  ]
+  ],
+  "operating_range_addition": {
+    "first_line": 290,
+    "last_line": 334,
+    "source": "operating_range/values.csv and witnesses.csv",
+    "added_rows": 112
+  }
 }

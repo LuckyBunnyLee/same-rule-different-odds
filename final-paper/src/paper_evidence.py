@@ -88,6 +88,8 @@ def main():
   a=frame('attribution','robust_over_all_dials.csv');r=a[a.scope.eq('nine')&a.rule.eq(rule)];assert len(r)==1;rows.append(dict(metric='af2.'+label,value=float(r.maximum_E_over_all_dials.iloc[0]),source=FOLDERS['attribution']+'/robust_over_all_dials.csv#nine/'+rule+'/maximum_E_over_all_dials',scope='executed worst-case total, not regret'))
  from af3_paper import metrics_from_recipes
  rows.extend(metrics_from_recipes(metrics))
+ from af4e_paper import run as operating_text_metrics
+ rows.extend(operating_text_metrics())
  pd.DataFrame(rows).to_csv(dest/'metrics.csv',index=False,lineterminator='\n')
  (dest/'validation.json').write_text(json.dumps(dict(passed=True,metrics=len(rows),checks=checks),indent=2)+'\n');print(len(rows),'final-text evidence metrics; Equation 10 PASS')
 if __name__=='__main__':main()

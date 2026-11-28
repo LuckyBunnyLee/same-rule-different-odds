@@ -287,3 +287,48 @@ Table 5 follows a championship from the installation of the start to the publica
 
 | After competition | Publish the start records with their force traces, the block-test results and each line's estimate | Records the timing provider already holds | World Athletics | Every championship | | No |
 
+
+## Operating ranges of the start fixes
+
+The grid crosses four patterns of early start, five frequencies, four test errors, five shares of reviews settled and three shares of those settled wrongly. These give 240 combinations before frequency and 1,200 with it. Results are unweighted means across nine championships with athlete histories.
+
+| Dial | Values |
+|---|---|
+| Early-start pattern | Uniform over the twenty milliseconds below the right limit; uniform over the last ten milliseconds; a density rising linearly toward the right limit over twenty milliseconds; and an exponential deficit with a five-millisecond scale, truncated at twenty milliseconds. |
+| Early starts per championship | 0.05, 0.2, 0.5, 1, 2 |
+| Test-error standard deviation, ms | 1, 2, 3, 5 |
+| Share of reviews settled | 0, 0.5, 0.75, 0.9, 1 |
+| Share of settled reviews that are wrong | 0, 0.1, 0.25 |
+
+Two alarm settings are kept separate: 15 starts and 15 ms, chosen using championships up to Eugene, and 25 starts and 10 ms, replayed in Section 11. Every comparison below uses the whole offset to be corrected. Total errors are legitimate starts flagged plus the early-start frequency times the share of early starts passed.
+
+At the setting replayed in Section 11, the moved limit, review alone and the alarm followed by a test make more total errors than the current rule in none of the 1,200 combinations. The alarm followed by a test passes slightly more early starts in three of the 240 combinations of the other dials. Wrong flags fall in each of those cases; total errors still fall at every frequency. The cases are:
+
+| Early-start pattern | Test SD, ms | Share settled | Share wrongly settled | Increase in early starts passed, percentage points |
+|---|---:|---:|---:|---:|
+| Uniform over the last ten milliseconds | 5 | 0.9 | 0.25 | 0.058702 |
+| Uniform over the last ten milliseconds | 5 | 1 | 0.25 | 0.141490 |
+| Exponential deficit with five-millisecond scale, truncated at twenty milliseconds | 5 | 1 | 0.25 | 0.017861 |
+
+The largest increase is 0.141490 percentage points. At the setting chosen up to Eugene there is no increase in either kind of error in any of the 240 dial combinations.
+
+For the cost comparison, the cost of an early start that passes is k times the cost of a wrongful flag. Each row gives the crossing above which the rule costs less than the guard band. The fitted guard band is the one in the start-rules table, displayed as 85 ms; the literal fixed 85 ms comparator is also shown. Alarm-dependent rules use 15 starts and 15 ms. The remaining dials have their base-case values.
+
+| Early starts per championship | Rule | k against the table guard band | k against a literal fixed limit |
+|---:|---|---:|---:|
+| 0.05 | Test before competition | 0.517809 | 0.464314 |
+| 0.05 | Review alone | 11.504046 | 11.609855 |
+| 0.05 | Moved limit | 12.936016 | 13.064560 |
+| 0.05 | Alarm followed by a test | 15.940170 | 16.120117 |
+| 0.5 | Test before competition | 0.051781 | 0.046431 |
+| 0.5 | Review alone | 1.150405 | 1.160985 |
+| 0.5 | Moved limit | 1.293602 | 1.306456 |
+| 0.5 | Alarm followed by a test | 1.594017 | 1.612012 |
+| 2 | Test before competition | 0.012945 | 0.011608 |
+| 2 | Review alone | 0.287601 | 0.290246 |
+| 2 | Moved limit | 0.323400 | 0.326614 |
+| 2 | Alarm followed by a test | 0.398504 | 0.403003 |
+
+At the base frequency, 0.5 early starts per championship, both guard definitions give the paper's rounded approximate k values: 0.05 for a test before competition, 1.2 for review, 1.3 for a moved limit and 1.6 for the alarm followed by a test. At 0.05 early starts per championship each crossing is ten times its base value; at 2 it is a quarter as large. The two guard definitions have small numerical differences, as the table shows; the rounded-value equivalence refers to the paper's base-frequency approximations.
+
+The numerical source rows, selectors and arithmetic are in `operating_range/values.csv`; individual attaining and counterexample rows are in `operating_range/witnesses.csv`. The descriptive pattern names correspond in order to uniform20, uniform10, rising20 and exponential5_cut20 in the regenerated scenario manifest.
