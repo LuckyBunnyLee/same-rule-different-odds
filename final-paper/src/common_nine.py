@@ -52,7 +52,7 @@ def main():
     # races at a different line. Do not postpone the step to that line's next race.
     timeline=pd.read_csv(OUT/'prospective/timeline.csv')
     eugene=timeline[timeline.version.eq('L')&timeline.championship.eq('WCH2022')]
-    eugene[['start_id','date','race_order','start_order','line','ruling','rt_ms','limit_ms','outcome']].to_csv(dest/'eugene_decisions.csv',index=False,lineterminator='\n')
+    eugene[['start_id','race_id','sched_start_local','timetable_no','date','race_order','start_order','line','ruling','rt_ms','limit_ms','outcome']].to_csv(dest/'eugene_decisions.csv',index=False,lineterminator='\n')
     spreads=pd.read_csv(OUT/'prospective/prefix_spread.csv')
     spreads=spreads[spreads.version.eq('L')&spreads.championship.eq('WCH2022')]
     alarms=pd.read_csv(OUT/'prospective/alarms.csv');paths=[]
@@ -60,7 +60,7 @@ def main():
         alarm=alarms[alarms.version.eq('L')&alarms.championship.eq('WCH2022')&alarms.scope.eq(scope)].iloc[0]
         cut=100.;paths.append(dict(line=scope,start_boundary=0.,limit_ms=cut))
         last_start=float(eugene[eugene.line.eq(scope)].start_order.max())
-        for row in spreads[spreads.scope.eq(scope)].sort_values('race_order').itertuples():
+        for row in spreads[spreads.scope.eq(scope)].sort_values('timetable_no').itertuples():
             boundary=float(eugene[eugene.race_order.eq(row.race_order)].start_order.max())+.5
             if boundary>last_start:continue
             value=float(np.floor(100+row.estimate_ms+.5)) if row.race_order>=alarm.alarm_race_order else 100.

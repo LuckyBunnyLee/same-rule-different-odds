@@ -1,11 +1,16 @@
 """Independent calendar-prefix medians, exact-binomial intervals and decisions."""
 from pathlib import Path
 from math import comb,floor
-import os,json
+import os,json,csv
+from datetime import time
 import numpy as np
 import pandas as pd
 OUT=Path(os.environ['REPRO_OUTPUT_DIR'])
+ROOT=Path(__file__).resolve().parents[1]
+clock={r['race_id']:(r['date'],time.fromisoformat(r['sched_start_local']),int(r['heat']),r['race_id'])for r in csv.DictReader((ROOT/'data/derived/races.csv').open(encoding='utf-8'))}
 t=pd.read_csv(OUT/'end_of_day/timeline.csv');checked=0
+for (_,champ),z in t.groupby(['version','championship']):
+    ids=z.drop_duplicates('race_id').race_id.tolist();assert ids==sorted(ids,key=lambda rid:clock[rid])
 for (version,champ,scope),g in t.groupby(['version','championship','scope']):
     history=[];active=False
     for date,z in g.groupby('date',sort=True):

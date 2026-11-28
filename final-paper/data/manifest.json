@@ -2,7 +2,7 @@
   {
     "path": "data/audit_scope.json",
     "bytes": 1480,
-    "sha256": "e248654986ba9b7412232f5788a2a74f6aae2e5d1d8e0d3d8f10194c4fa4b2f3",
+    "sha256": "8aa409f20853cb64be2bc891ed8324a981f892010cc8d3b03370cae3b297527b",
     "generated": false
   },
   {
@@ -63,13 +63,13 @@
   {
     "path": "data/external_facts.csv",
     "bytes": 6486,
-    "sha256": "b0518e447330112b3ec19375bb9dfa507175cca52b96a13b7a20302737b9d645",
+    "sha256": "f6d24eb04ea66c28615a3567a8d0b3bb040b4078372037cf8bc4e47d90711620",
     "generated": false
   },
   {
     "path": "data/external_statements.json",
-    "bytes": 3497,
-    "sha256": "d7c0f55bc598a775a48d8ffb45425851624cb809a445dfbeb6a519fa72cdd416",
+    "bytes": 3813,
+    "sha256": "216c39b0ee94a46ba2c4d34727a4ea0bc5188f24d236dceabd24e1f94bcbdd72",
     "generated": false
   },
   {
@@ -226,13 +226,13 @@
   {
     "path": "data/methods_scope.json",
     "generated": false,
-    "bytes": 1388,
-    "sha256": "537b69a15710f0db4830ae0403bb63f24b136f12ace9797636e00d29d71a2c60"
+    "bytes": 1490,
+    "sha256": "6618ac040124dbe775a5d379dafc67b4e4c5b344e8eb1ef5c733bb4d9a33ab0b"
   },
   {
     "path": "data/paper_numbers.csv",
-    "bytes": 203018,
-    "sha256": "a0e4926327f8d009af3eaf0c40d364df705c139b40b402bfe8ab4ecdb8d702ae",
+    "bytes": 211041,
+    "sha256": "1d26c36553deb0b3e9e18c0c7f34078b9e2657413c6e9f64d1d0584bb803b515",
     "generated": false
   },
   {
@@ -244,7 +244,7 @@
   {
     "path": "data/replay_targets.json",
     "bytes": 9984,
-    "sha256": "b2fcebb202a41abd5cef1ea008ee45db748cfdc2bfed77a881c6658690d65ff4",
+    "sha256": "115a778cde494f51f02df7267df399aa82596ab099754c970470fcf37d3c72e4",
     "generated": false
   },
   {

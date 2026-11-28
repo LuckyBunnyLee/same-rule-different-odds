@@ -8,13 +8,13 @@
   [
     "Per-line, all reviews resolved",
     "prospective_history_9_L_wrong_flags_per_championship",
-    0.38,
+    0.39,
     0.005
   ],
   [
     "Per-line, no resolution, current-rule default",
     "prospective_history_9_L_wrong_flags_current_fallback",
-    0.46,
+    0.47,
     0.005
   ],
   [
@@ -56,7 +56,7 @@
   [
     "Record: reviews across nine",
     "record_L_reviews",
-    2,
+    1,
     0
   ],
   [
@@ -194,7 +194,7 @@
   [
     "Tokyo per-line day-one reviews",
     "prospective_L_Tokyo_reviews",
-    2,
+    1,
     0
   ],
   [
@@ -218,13 +218,13 @@
   [
     "Nine: day-one correct-review wrong flags",
     "nine_day_one_wrong_all_reviews",
-    0.38,
+    0.39,
     0.005
   ],
   [
     "Nine: day-one unsettled-review wrong flags",
     "nine_day_one_wrong_no_reviews",
-    0.46,
+    0.47,
     0.005
   ],
   [

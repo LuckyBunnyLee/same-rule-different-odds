@@ -437,3 +437,5 @@ All four stages read the same runtime-rebuilt `data/starts.csv` and anonymous id
 `data/evidence_targets.json` contains aggregate reference values for executed comparison checks. The calculations read the repository's own observations and generated model outputs; reference values are used by the check after calculation. New per-start tables and all reconstructed historical measurements are generated inside the ignored output tree.
 
 The Table A1 larger-than check compares the freshly fitted shifted-lognormal and shifted-Wald probability ratios to the printed reference 48, using strict inequalities. `derived_statements/validation.json` records both unrounded values and `metrics.csv` exports the two gaps and comparison reference.
+
+Replay order is date, scheduled local time from `data/derived/races.csv`, numeric heat and race ID. Primary code and independent readers load that schedule separately. The named round-and-heat control retains the earlier order for executed comparisons. Timetable numbering includes the scheduled Olympic heat without start rows; that heat supplies no invented readings.

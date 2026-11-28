@@ -11,6 +11,15 @@ TARGET=['WCH2017','WCH2019','OG2020','WCH2022','WCH2023','WIC2024','OG2024','WIC
 LINE={'100m':'straight100','100mH':'straight100','110mH':'straight110H','200m':'bend200','60m':'indoor60','60mH':'indoor60'}
 ORDER={'PR':0,'R1':1,'RP':2,'SF':3,'F':4}
 
+def read_schedule():
+    rows=list(csv.DictReader((ROOT/'data/derived/races.csv').open(encoding='utf-8',newline='')))
+    result={}
+    for r in rows:
+        pieces=[int(x)for x in r['sched_start_local'].split(':')];pieces+=[0]*(3-len(pieces));hour,minute,second=pieces;assert 0<=hour<24 and 0<=minute<60 and 0<=second<60
+        assert r['race_id']not in result;result[r['race_id']]=(r['date'],3600*hour+60*minute+second,int(r['heat']),r['race_id'])
+    return result
+
+
 def read(path):
     with path.open(encoding='utf-8',newline='') as f:return list(csv.DictReader(f))
 
@@ -29,7 +38,7 @@ def snapshot(values):
     return n,m,x[a],x[b]
 
 def replay(rows,per_line=False,end_of_day=False,min_starts=25,min_shift=10):
-    spans={}
+    clock=read_schedule();spans={}
     for r in rows:
         if r['date']:
             c=r['championship'];lo,hi=spans.get(c,(r['date'],r['date']));spans[c]=min(lo,r['date']),max(hi,r['date'])
@@ -44,7 +53,7 @@ def replay(rows,per_line=False,end_of_day=False,min_starts=25,min_shift=10):
         races=defaultdict(list)
         for r in rows:
             if r['championship']==c:races[r['race_id']].append(r)
-        races=sorted(races.values(),key=lambda a:(a[0]['date'],ORDER[a[0]['round']],int(a[0]['heat']),a[0]['race_id']))
+        races=sorted(races.values(),key=lambda a:clock[a[0]['race_id']])
         state={};counter=0
         for j,race in enumerate(races):
             first=race[0];scope=LINE[first['event']] if per_line else 'whole'

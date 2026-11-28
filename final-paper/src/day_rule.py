@@ -1,3 +1,5 @@
+import csv
+from pathlib import Path
 """Chronological implementation of the paper's race-atomic recorded replay.
 
 No data are read at import. The caller explicitly supplies permitted records.
@@ -10,6 +12,15 @@ from scipy import stats
 
 ROUNDS={'PR':0,'R1':1,'RP':2,'SF':3,'F':4}
 LINES={'100m':'straight100','100mH':'straight100','110mH':'straight110H','200m':'bend200','60m':'indoor60','60mH':'indoor60'}
+
+def read_schedule():
+    rows=list(csv.DictReader((Path(__file__).resolve().parents[1]/'data/derived/races.csv').open(encoding='utf-8',newline='')))
+    result={}
+    for r in rows:
+        pieces=[int(x)for x in r['sched_start_local'].split(':')];pieces+=[0]*(3-len(pieces));hour,minute,second=pieces;assert 0<=hour<24 and 0<=minute<60 and 0<=second<60
+        assert r['race_id']not in result;result[r['race_id']]=(r['date'],3600*hour+60*minute+second,int(r['heat']),r['race_id'])
+    return result
+
 
 def number(s):
     try:return float(s)
@@ -57,11 +68,14 @@ def summary(values):
     return dict(n=n,median=median,lower=v[ranks[0]] if ranks else -math.inf,upper=v[ranks[1]] if ranks else math.inf)
 
 def replay(by_champ,targets,min_starts,threshold):
-    timeline=[];alarms=[]
+    timeline=[];alarms=[];clock=read_schedule()
+    counts={};ordinals={};clock_times={rid:'%02d:%02d'%(v[1]//3600,(v[1]%3600)//60)for rid,v in clock.items()}
+    for rid in sorted(clock,key=lambda rid:(rid.split('-')[0],clock[rid])):
+        c=rid.split('-')[0];counts[c]=counts.get(c,0)+1;ordinals[rid]=counts[c]
     for champ in targets:
         races=defaultdict(list)
         for r in by_champ[champ]:races[r['race_id']].append(r)
-        ordered=sorted(races.values(),key=lambda rs:(rs[0]['date'],ROUNDS[rs[0]['round']],int(rs[0]['heat']),rs[0]['race_id']))
+        ordered=sorted(races.values(),key=lambda rs:clock[rs[0]['race_id']])
         states={line:dict(values=[],active=False,stats=summary([])) for line in set(r['line'] for r in by_champ[champ])}
         for race_index,rs in enumerate(ordered,1):
             first=rs[0];state=states[first['line']];snap=state['stats']
@@ -82,7 +96,7 @@ def replay(by_champ,targets,min_starts,threshold):
             if not state['active'] and s['n']>=min_starts and abs(s['median'])>threshold and (s['lower']>0 or s['upper']<0):
                 state['active']=True
                 alarms.append(dict(championship=champ,line=first['line'],alarm_date=first['date'],alarm_race=first['race_id'],
-                    race_order=race_index,returning_starts=s['n'],median_ms=s['median'],ci_low_ms=s['lower'],ci_high_ms=s['upper']))
+                    race_order=race_index,alarm_timetable_no=ordinals[first['race_id']],alarm_local_time=clock_times[first['race_id']],returning_starts=s['n'],median_ms=s['median'],ci_low_ms=s['lower'],ci_high_ms=s['upper']))
     return timeline,alarms
 
 def metrics(timeline):

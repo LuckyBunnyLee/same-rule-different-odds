@@ -31,6 +31,10 @@ def main():
     check(1,'Fixed championship/sex/event-type/round terms; crossed athlete and race effects; maximum likelihood',
           random==['race_id','athlete_id2'] and all(x in FX_NOCHAMP for x in ['sex','round','event_type']) and 'Sum' in ast.unparse(fit.args[0]) and abs(offsets.offset_ms.sum())<1e-8 and model['ML_converged'],
           'Executed fit uses sum-coded championship offsets and treatment-coded male/first-round/flat baseline. The separate spread model uses REML and includes a championship random effect.')
+    spread_fit=next(n for n in calls if any(k.arg=='method'and isinstance(k.value,ast.Constant)and k.value.value=='REML'for k in n.keywords))
+    spread_random=ast.literal_eval(spread_fit.args[3]);spread_sd=np.sqrt(model['var_comp']['comp_year'])
+    spread_definition=dict(passed=spread_random==['comp_year','race_id','athlete_id2']and ast.unparse(spread_fit.args[0])=='S.FX_NOCHAMP'and abs(model['u']-spread_sd)<1e-12 and model['REML_converged'],definition='Equation 1 companion fit treats championship, athlete and race as random effects, with the same sex/event/round fixed effects; model.u is the championship standard deviation in ms.',method='REML',regenerated_sd_ms=model['u'],variance_component_ms2=model['var_comp']['comp_year'])
+    assert spread_definition['passed'];(dest/'random_championship_spread.json').write_text(json.dumps(spread_definition,indent=2)+'\n',encoding='utf-8')
     qcall=next(n for n in ast.walk(tree) if isinstance(n,ast.Call) and isinstance(n.func,ast.Attribute) and n.func.attr=='quantile' and len(n.args)==3)
     q=number(qcall.args[2]);metric('limit_quantile',q,'src/championships.py#R.quantile')
     metric('quantile_reciprocal',1/q,'src/championships.py#R.quantile')
@@ -62,10 +66,13 @@ def main():
     check(4,'Guard is 1.645 times companion spread, rounding to 15.2 ms',multiplier==spec['guard_multiplier'] and abs(guard-multiplier*model['u'])<1e-12 and round(model['u'],2)==spec['spread_printed_ms'] and round(guard,1)==spec['guard_printed_ms'],
           f"Companion spread {model['u']:.12g} ms; actual guard {guard:.12g} ms. Multiplying the printed 9.26 by 1.645 gives {multiplier*spec['spread_printed_ms']:.12g} ms; both round to 15.2.")
     tl=pd.read_csv(OUT/'prospective/timeline.csv');line=tl[tl.version.eq('L')]
+    dates=pd.read_csv(ROOT/'data/derived/races.csv').set_index('race_id')
     differences=[];rounding=[]
     for (_,scope),z in line.groupby(['championship','scope']):
+        z=z.copy();z['_schedule_date']=z.race_id.map(dates.date);z['_schedule_time']=z.race_id.map(dates.sched_start_local).map(lambda x:sum(int(v)*scale for v,scale in zip(x.split(':'),[3600,60,1])));z['_schedule_heat']=z.race_id.map(dates.heat)
         history=[]
-        for order,race in z.sort_values('race_order').groupby('race_order',sort=False):
+        for race_id,race in z.sort_values(['_schedule_date','_schedule_time','_schedule_heat','race_id','start_id']).groupby('race_id',sort=False):
+            order=int(race.race_order.iloc[0])
             first=race.iloc[0]
             if history:differences.append(abs(float(np.median(history))-first.estimate_ms))
             if first.active:
@@ -112,7 +119,7 @@ def main():
     assert {int(r['equation'])for r in checks}==set(range(1,10))
     pd.DataFrame(metrics).to_csv(dest/'metrics.csv',index=False,lineterminator='\n')
     pd.DataFrame(checks).to_csv(dest/'definition_checks.csv',index=False,lineterminator='\n')
-    result=dict(passed=all(r['status']=='PASS' for r in checks),checks=checks,quantile_rechecks=quantile_count,integer_limit_rounding_max_ms=max(abs(r['rounding_ms']) for r in rounding),probability_max_error=err,wind_grid_max_error=error)
+    result=dict(random_championship_spread_check=spread_definition,passed=all(r['status']=='PASS' for r in checks),checks=checks,quantile_rechecks=quantile_count,integer_limit_rounding_max_ms=max(abs(r['rounding_ms']) for r in rounding),probability_max_error=err,wind_grid_max_error=error)
     (dest/'validation.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(dict(passed=result['passed'],definition_checks=len(checks),metrics=len(metrics))),flush=True)
 if __name__=='__main__':main()

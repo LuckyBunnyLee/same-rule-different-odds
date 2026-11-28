@@ -34,7 +34,7 @@ def main():
     lock=dict(selection_locked=True,selected=selected,stage_survivors=dict(initial=9,no_legal_flags=len(a),max_Eugene_clearance=len(b),largest_threshold=len(c),largest_minimum=len(d)),
         best_Eugene_cleared=most,selection_championships=target,history=hist,training_input_sha256=protocol['input_sha256'],
         helper_sha256=hashlib.sha256(HELPER.read_bytes()).hexdigest(),protocol_sha256=hashlib.sha256((OUT/'selection-protocol-f.json').read_bytes()).hexdigest(),
-        later_data_read_by_selector=False,selector_data_files=['selection-input-f.csv','selection-protocol-f.json'])
+        later_data_read_by_selector=False,selector_data_files=['selection-input-f.csv','selection-protocol-f.json','data/derived/races.csv (schedule metadata)'])
     text=json.dumps(lock,indent=2)
     with (OUT/'selection-lock-f.json').open('x',encoding='utf-8') as f:f.write(text+'\n')
     with (OUT/'select-a-f.out').open('x',encoding='utf-8') as f:f.write(text+'\n')

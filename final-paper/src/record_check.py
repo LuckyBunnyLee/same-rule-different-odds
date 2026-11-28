@@ -12,7 +12,7 @@ def main():
     independent=dict(zip(['cleared','new_legal_flags','reviews'],map(int,total.groups())))
     with (OUT/'prospective/timeline.csv').open(encoding='utf-8') as f:timeline=[r for r in csv.DictReader(f) if r['version']=='L']
     primary=dict(cleared=sum(r['ruling']=='FS' and r['rt_ms']!='' and float(r['rt_ms'])<100 and r['outcome']=='no timing flag' for r in timeline),new_legal_flags=sum(r['ruling']=='valid' and r['rt_ms']!='' and float(r['rt_ms'])>=100 and r['outcome']=='timing flag' for r in timeline),reviews=sum(r['review']=='True' for r in timeline))
-    assert independent==primary==dict(cleared=3,new_legal_flags=0,reviews=2)
+    assert independent==primary==dict(cleared=3,new_legal_flags=0,reviews=1)
     decisions=[]
     for line in p.stdout.splitlines():
         match=re.search(r'\s*(WCH\d+|OG\d+|WIC\d+) (\d{4}-\d{2}-\d{2}) (\S+) (\S+) reading (\d+).*?limit (\d+).*?-> (.*)',line)
@@ -33,6 +33,6 @@ def main():
             c,scope,date,n=match.groups();row=next(r for r in alarms if r['championship']==c and r['version']=='L' and r['scope']==line_map[scope])
             assert row['alarm_fired']=='True' and row['alarm_date']==date and int(float(row['alarm_n']))==int(n);count+=1
     assert count==sum(r['version']=='L' and r['alarm_fired']=='True' for r in alarms)
-    (dest/'validation.json').write_text(json.dumps(dict(passed=True,independent=independent,primary=primary,affected_readings=len(decisions),alarm_dates_and_counts_checked=count,rounding_scope='The independent reader uses rounded millisecond readings and outward integer review bands; the requested affected readings and alarm dates/counts agree.'),indent=2)+'\n',encoding='utf-8')
-    print('Independent line-record recount agrees: 3 cleared, 0 new legal flags, 2 reviews.',flush=True)
+    (dest/'validation.json').write_text(json.dumps(dict(passed=True,independent=independent,primary=primary,affected_readings=len(decisions),alarm_dates_and_counts_checked=count,rounding_scope='The independent reader uses its own schedule reader, exact floating readings and the continuous review intervals around the rounded limit; the requested affected readings and alarm dates/counts agree.'),indent=2)+'\n',encoding='utf-8')
+    print('Independent line-record recount agrees: 3 cleared, 0 new legal flags, 1 review.',flush=True)
 if __name__=='__main__':main()

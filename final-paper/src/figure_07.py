@@ -1,4 +1,4 @@
-"""Figure 8: compare the same nine championships; enlarge the saved Eugene paths."""
+"""Figure 9: compare the same nine championships; enlarge the saved Eugene paths."""
 from figure_style import *
 import hashlib
 
@@ -15,6 +15,7 @@ def main():
     paths=pd.read_csv(OUT/'comparison/eugene_step_paths.csv')
     decisions=pd.read_csv(OUT/'comparison/eugene_decisions.csv')
     alarms=pd.read_csv(OUT/'prospective/alarms.csv')
+    ordered=decisions.drop_duplicates('race_id').timetable_no.to_numpy();assert np.all(np.diff(ordered)>0)
     cases=decisions[decisions.ruling=='FS'].sort_values('start_order')
     assert cases.rt_ms.tolist()==[96,95,93,99] and cases.limit_ms.tolist()==[100,81,81,85]
     assert cases.outcome.tolist()==['timing flag']+['no timing flag']*3
@@ -64,7 +65,7 @@ def main():
         assert alarm.alarm_date==('2022-07-15'if line=='straight100'else '2022-07-16')
         live.axvline(boundary,color=col,lw=.6,ls=':',alpha=.6)
         live.plot(boundary,84 if line=='straight100'else 88,'s',ms=3,color=col)
-        live.text(boundary,104,date+' alarm',ha='center',fontsize=9,color=col,bbox={'facecolor':'white','edgecolor':'none','pad':.25})
+        live.text(boundary,104,date+' alarm',ha='right'if line=='straight100'else'left',fontsize=9,color=col,bbox={'facecolor':'white','edgecolor':'none','pad':.25})
         live.annotate(name,(float(g.start_boundary.iloc[-1]),float(g.limit_ms.iloc[-1])),xytext=text_xy,fontsize=9,color=col,arrowprops={'arrowstyle':'-','color':col,'lw':.6})
     for row,offset in zip(cases.itertuples(),[(-7,-13),(-3,8),(-10,-15),(5,4)]):
         flagged=row.outcome=='timing flag';col=ORANGE if flagged else(BLUE if row.line=='straight100'else PURPLE)
@@ -73,7 +74,7 @@ def main():
     live.text(.98,.90,'17 July: three not flagged',transform=live.transAxes,ha='right',fontsize=9,color=INK)
     live.text(.98,.78,'15 July: 96 flagged',transform=live.transAxes,ha='right',fontsize=9,color=ORANGE)
     live.set_xlim(0,600);live.set_ylim(78,108);live.set_xticks([0,100,200,300,400,500]);live.set_yticks([80,90,100])
-    live.set_xlabel('Eugene starts in order');live.set_ylabel('Limit or reading (ms)');clean(live,'y')
+    live.set_xlabel('Eugene starts in timetable order');live.set_ylabel('Limit or reading (ms)');clean(live,'y')
     live.set_title('Eugene 2022: limits in force, start by start',loc='left',fontsize=9.4,pad=6)
     pd.DataFrame(rows).to_csv(OUT/'comparison/figure_values.csv',index=False,lineterminator='\n')
     save(fig,'figure_07')

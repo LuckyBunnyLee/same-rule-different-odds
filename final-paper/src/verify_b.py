@@ -15,6 +15,8 @@ def main():
     equations=json.loads((OUT/'equations/validation.json').read_text())
     common=json.loads((OUT/'checks/common_nine/validation.json').read_text())
     assert common['post_eugene_line_rows_checked']==99
+    timetable=json.loads((OUT/'timetable/validation.json').read_text());assert timetable['passed']
+    assert equations['random_championship_spread_check']['passed']
     post=pd.read_csv(OUT/'comparison/post_eugene_by_line.csv')
     scoreboard=pd.read_csv(OUT/'comparison/model_scoreboard.csv')
     record_table=pd.read_csv(OUT/'comparison/record_by_policy.csv')
@@ -63,7 +65,7 @@ def main():
                 # Legacy candidate lists retain their closest semantic binding;
                 # the explicit two-shape span claim must agree with both shapes.
                 deviations=[abs(float(metrics.loc[key,'value'])-expected) for key in keys]
-                agrees=min(float(metrics.loc[key,'value'])for key in keys)>=expected if r.get('comparison')=='at_least'else max(deviations)<=float(r['tolerance'])+1e-10
+                agrees=min(float(metrics.loc[key,'value'])for key in keys)>=expected if r.get('comparison')=='at_least'else max(float(metrics.loc[key,'value'])for key in keys)<=expected if r.get('comparison')=='at_most'else max(deviations)<=float(r['tolerance'])+1e-10
                 status='PASS'if agrees else'FAIL'
                 if len(keys)>1:actual='; '.join(format(float(metrics.loc[key,'value']),'.12g') for key in keys)
                 note=note or ('Agrees at stated precision.' if status=='PASS' else 'Disagrees at stated precision.')
@@ -81,6 +83,8 @@ def main():
     failed=report[report.status.eq('FAIL')];empirical=report[report.scope.eq('estimate')]
     summary=dict(rows=len(report),pass_rows=int(report.status.eq('PASS').sum()),fail_rows=len(failed),empirical_rows=len(empirical),empirical_pass=int(empirical.status.eq('PASS').sum()),external_occurrences=len(external),figures=9,independent_check_programs=len(checks)+4+len(additional),equation_definition_checks=len(equations['checks']),equation_definition_failures=0,calibration_zero_error_gap=calibration_check['zero_error_odds_gap'],calibration_with_offset_uncertainty_gap=calibration_check['with_offset_uncertainty_odds_gap'],prospective_targets=len(target_rows),prospective_target_failures=sum(r['status']=='FAIL' for r in target_rows),complete_paper_match=failed.empty,execution_completed=True,single_paper=True)
     summary['evidence_source_reference_stage_checks']=4
+    summary['timetable_control_checks']=len(timetable['checks'])
+    summary['random_championship_spread_definition_passed']=equations['random_championship_spread_check']['passed']
     summary['unverified_external_identification_judgments']=int(external.kind.str.startswith('unverified').sum())
     (OUT/'verification.json').write_text(json.dumps(summary,indent=2)+'\n',encoding='utf-8')
     notes=json.loads((ROOT/'data/audit_scope.json').read_text());outside=json.loads((ROOT/'data/external_statements.json').read_text())

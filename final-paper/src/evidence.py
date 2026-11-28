@@ -219,7 +219,7 @@ def main():
     z=csv('lanes/finish_summary.csv');z=z[z.model.eq('source')].iloc[0]
     add('lanes.tokyo_changed_time_qualifiers',z.qualification_entries,'lanes/finish_summary.csv#source/qualification_entries')
     add('lanes.tokyo_changed_medals',z.medal_order_changes,'lanes/finish_summary.csv#source/medal_order_changes')
-    for path in ['wind_rounding','research_randomization','capture_recapture','finishing_speeds','wind_extended','derived_statements','shape_evidence','band_evidence','count_evidence','split_evidence']:
+    for path in ['wind_rounding','research_randomization','capture_recapture','finishing_speeds','wind_extended','derived_statements','shape_evidence','band_evidence','count_evidence','split_evidence','timetable']:
         rows.extend(csv(path+'/metrics.csv').to_dict('records'))
     pd.DataFrame(rows).to_csv(OUT/'metrics.csv',index=False,lineterminator='\n')
     print(f'{len(rows)} traceable numeric metrics generated.',flush=True)

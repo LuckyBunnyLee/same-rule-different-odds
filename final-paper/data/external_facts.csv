@@ -15,44 +15,44 @@ line,kind,token,reason
 132,external fact,one,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
 132,external fact,100,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
 132,external fact,one,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
-148,external fact,109,Published sex-specific limits [12]; external source evidence.
-148,external fact,121,Published sex-specific limits [12]; external source evidence.
-170,external fact,1996,Published starting-sound interpretation [21]; external source evidence.
-170,external fact,15,Published lane and sound-intensity findings [14]; external source evidence.
-170,external fact,2004,Published lane and sound-intensity findings [14]; external source evidence.
-170,external fact,18,Published lane and sound-intensity findings [14]; external source evidence.
-170,external fact,80,Published lane and sound-intensity findings [14]; external source evidence.
-170,external fact,120,Published lane and sound-intensity findings [14]; external source evidence.
-178,external fact,0.1,Rule-book wind reporting/record limit [6]; external regulatory fact.
-178,external fact,2.0,Rule-book wind reporting/record limit [6]; external regulatory fact.
-180,published photo-finish margin,0.005,"The 0.005 s margin is a published sporting-history fact in reference 17, not regenerated from rounded hundredths."
-182,external fact,0.01,Published national-record improvement [18].
-258,external fact,16.6,External rule identifier [6]; token 8.4 denotes the complete TR 8.4.1.
-258,external fact,8.4,External rule identifier [6]; token 8.4 denotes the complete TR 8.4.1.
-260,external regulatory fact,0.001,Published finish timing resolution and clock test [6]; not regenerated from start/results data.
-268,bibliographic,Reference 1,Published citation metadata and source interpretation are outside numerical regeneration.
-270,bibliographic,Reference 2,Published citation metadata and source interpretation are outside numerical regeneration.
-272,bibliographic,Reference 3,Published citation metadata and source interpretation are outside numerical regeneration.
-274,bibliographic,Reference 4,Published citation metadata and source interpretation are outside numerical regeneration.
-276,bibliographic,Reference 5,Published citation metadata and source interpretation are outside numerical regeneration.
-278,bibliographic,Reference 6,Published citation metadata and source interpretation are outside numerical regeneration.
-280,bibliographic,Reference 7,Published citation metadata and source interpretation are outside numerical regeneration.
-282,bibliographic,Reference 8,Published citation metadata and source interpretation are outside numerical regeneration.
-284,bibliographic,Reference 9,Published citation metadata and source interpretation are outside numerical regeneration.
-286,bibliographic,Reference 10,Published citation metadata and source interpretation are outside numerical regeneration.
-288,bibliographic,Reference 11,Published citation metadata and source interpretation are outside numerical regeneration.
-290,bibliographic,Reference 12,Published citation metadata and source interpretation are outside numerical regeneration.
-292,bibliographic,Reference 13,Published citation metadata and source interpretation are outside numerical regeneration.
-294,bibliographic,Reference 14,Published citation metadata and source interpretation are outside numerical regeneration.
-296,bibliographic,Reference 15,Published citation metadata and source interpretation are outside numerical regeneration.
-298,bibliographic,Reference 16,Published citation metadata and source interpretation are outside numerical regeneration.
-300,bibliographic,Reference 17,Published citation metadata and source interpretation are outside numerical regeneration.
-302,bibliographic,Reference 18,Published citation metadata and source interpretation are outside numerical regeneration.
-304,bibliographic,Reference 19,Published citation metadata and source interpretation are outside numerical regeneration.
-306,bibliographic,Reference 20,Published citation metadata and source interpretation are outside numerical regeneration.
-308,bibliographic,Reference 21,Published citation metadata and source interpretation are outside numerical regeneration.
-310,bibliographic,Reference 22,Published citation metadata and source interpretation are outside numerical regeneration.
-312,bibliographic,Reference 23,Published citation metadata and source interpretation are outside numerical regeneration.
-314,bibliographic,Reference 24,Published citation metadata and source interpretation are outside numerical regeneration.
-316,bibliographic,Reference 25,Published citation metadata and source interpretation are outside numerical regeneration.
-318,bibliographic,Reference 26,Published citation metadata and source interpretation are outside numerical regeneration.
+150,external fact,109,Published sex-specific limits [12]; external source evidence.
+150,external fact,121,Published sex-specific limits [12]; external source evidence.
+172,external fact,1996,Published starting-sound interpretation [21]; external source evidence.
+172,external fact,15,Published lane and sound-intensity findings [14]; external source evidence.
+172,external fact,2004,Published lane and sound-intensity findings [14]; external source evidence.
+172,external fact,18,Published lane and sound-intensity findings [14]; external source evidence.
+172,external fact,80,Published lane and sound-intensity findings [14]; external source evidence.
+172,external fact,120,Published lane and sound-intensity findings [14]; external source evidence.
+180,external fact,0.1,Rule-book wind reporting/record limit [6]; external regulatory fact.
+180,external fact,2.0,Rule-book wind reporting/record limit [6]; external regulatory fact.
+182,published photo-finish margin,0.005,"The 0.005 s margin is a published sporting-history fact in reference 17, not regenerated from rounded hundredths."
+184,external fact,0.01,Published national-record improvement [18].
+260,external fact,16.6,External rule identifier [6]; token 8.4 denotes the complete TR 8.4.1.
+260,external fact,8.4,External rule identifier [6]; token 8.4 denotes the complete TR 8.4.1.
+262,external regulatory fact,0.001,Published finish timing resolution and clock test [6]; not regenerated from start/results data.
+270,bibliographic,Reference 1,Published citation metadata and source interpretation are outside numerical regeneration.
+272,bibliographic,Reference 2,Published citation metadata and source interpretation are outside numerical regeneration.
+274,bibliographic,Reference 3,Published citation metadata and source interpretation are outside numerical regeneration.
+276,bibliographic,Reference 4,Published citation metadata and source interpretation are outside numerical regeneration.
+278,bibliographic,Reference 5,Published citation metadata and source interpretation are outside numerical regeneration.
+280,bibliographic,Reference 6,Published citation metadata and source interpretation are outside numerical regeneration.
+282,bibliographic,Reference 7,Published citation metadata and source interpretation are outside numerical regeneration.
+284,bibliographic,Reference 8,Published citation metadata and source interpretation are outside numerical regeneration.
+286,bibliographic,Reference 9,Published citation metadata and source interpretation are outside numerical regeneration.
+288,bibliographic,Reference 10,Published citation metadata and source interpretation are outside numerical regeneration.
+290,bibliographic,Reference 11,Published citation metadata and source interpretation are outside numerical regeneration.
+292,bibliographic,Reference 12,Published citation metadata and source interpretation are outside numerical regeneration.
+294,bibliographic,Reference 13,Published citation metadata and source interpretation are outside numerical regeneration.
+296,bibliographic,Reference 14,Published citation metadata and source interpretation are outside numerical regeneration.
+298,bibliographic,Reference 15,Published citation metadata and source interpretation are outside numerical regeneration.
+300,bibliographic,Reference 16,Published citation metadata and source interpretation are outside numerical regeneration.
+302,bibliographic,Reference 17,Published citation metadata and source interpretation are outside numerical regeneration.
+304,bibliographic,Reference 18,Published citation metadata and source interpretation are outside numerical regeneration.
+306,bibliographic,Reference 19,Published citation metadata and source interpretation are outside numerical regeneration.
+308,bibliographic,Reference 20,Published citation metadata and source interpretation are outside numerical regeneration.
+310,bibliographic,Reference 21,Published citation metadata and source interpretation are outside numerical regeneration.
+312,bibliographic,Reference 22,Published citation metadata and source interpretation are outside numerical regeneration.
+314,bibliographic,Reference 23,Published citation metadata and source interpretation are outside numerical regeneration.
+316,bibliographic,Reference 24,Published citation metadata and source interpretation are outside numerical regeneration.
+318,bibliographic,Reference 25,Published citation metadata and source interpretation are outside numerical regeneration.
+320,bibliographic,Reference 26,Published citation metadata and source interpretation are outside numerical regeneration.

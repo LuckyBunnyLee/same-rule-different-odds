@@ -11,6 +11,7 @@ for key in ('OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS', 'OMP_NUM_THREADS'):
 sys.dont_write_bytecode = True
 import argparse, hashlib, json, math, platform, time
 from functools import lru_cache
+from replay_clock import schedule
 import numpy as np
 import pandas as pd
 from scipy import stats
@@ -76,25 +77,27 @@ def load():
             if key in h:
                 raw.loc[i, 'difference_ms'] = r.rt_ms - h.loc[key]
         history_rows.append(dict(championship=c, begin=spans.loc[c, 'min'], end=spans.loc[c, 'max'], prior_championships=';'.join(prior), prior_valid_starts=int((raw.championship.isin(prior) & raw.valid_cal).sum()), returning_starts=int(raw[raw.championship.eq(c)].difference_ms.notna().sum())))
+    clock=schedule()
+    target=raw.championship.isin(TARGET)
+    assert all(r.race_id in clock and r.date==clock[r.race_id]['date'] for r in raw[target].itertuples())
+    raw['sched_start_local']=raw.race_id.map({k:v['sched_start_local']for k,v in clock.items()}).fillna('')
+    raw['timetable_no']=raw.race_id.map({k:v['timetable_no']for k,v in clock.items()})
     return (raw, history_rows)
 
-def races_for(g, ordering='main', rng=None):
+def races_for(g, ordering='timetable', rng=None):
     races = []
     for rid, cell in g.groupby('race_id', sort=False):
         r = cell.iloc[0]
         assert cell.date.nunique() == 1 and cell.line.nunique() == 1
         races.append(dict(id=rid, date=r.date, rnd=r['round'], rr=int(r.round_rank), heat=int(r.heat), line=r.line, event=r.event, sex=r.sex, first=int(cell.source_index.min()), indices=cell.index.to_numpy(), diffs=cell.difference_ms.dropna().to_numpy(), athletes=cell.loc[cell.difference_ms.notna(), 'athlete'].tolist()))
-    if ordering == 'main':
-        races.sort(key=lambda r: (r['date'], r['rr'], r['heat'], r['id']))
-    elif ordering == 'source':
-        races.sort(key=lambda r: (r['date'], r['first']))
-    elif ordering == 'blocks':
-        keys = list(dict.fromkeys(((r['date'], r['event'], r['sex']) for r in races)))
-        ranks = {k: float(rng.random()) for k in keys}
-        races.sort(key=lambda r: (r['date'], ranks[r['date'], r['event'], r['sex']], r['rr'], r['heat']))
+    if ordering=='timetable':
+        clock=schedule();races.sort(key=lambda r:(r['date'],clock[r['id']]['seconds'],r['heat'],r['id']))
+    elif ordering=='round_heat_control':
+        races.sort(key=lambda r:(r['date'],r['rr'],r['heat'],r['id']))
+    else:raise ValueError('Unknown replay ordering: '+ordering)
     return races
 
-def replay(raw, version, ordering='main', lag='race', ci='exact', rng=None):
+def replay(raw, version, ordering='timetable', lag='race', ci='exact', rng=None):
     timeline = []
     alarms_out = []
     freezes = []
@@ -123,7 +126,7 @@ def replay(raw, version, ordering='main', lag='race', ci='exact', rng=None):
                 outcome = 'review' if review else ('timing flag' if rt < cut else 'no timing flag') if np.isfinite(rt) else 'no published reading'
                 if x.ruling == 'FS' and np.isfinite(rt) and (rt >= 100) and (not review):
                     outcome = 'label-only FS retained'
-                c_rows.append(dict(championship=c, version=version, scope=s, start_id=x.start_id, athlete=x.athlete, race_id=race['id'], race_order=j + 1, start_order=cumstarts + 1, date=x.date, round=x['round'], event=x.event, line=x.line, rt_ms=rt, ruling=x.ruling, prior_n=snap['n'], estimate_ms=snap['estimate'], ci_low_ms=snap['lo'], ci_high_ms=snap['hi'], active=st['active'], limit_ms=cut, review_low_ms=low, review_high_ms=high, review=review, point_change=point_change, outcome=outcome, difference_ms=x.difference_ms))
+                c_rows.append(dict(championship=c, version=version, scope=s, start_id=x.start_id, athlete=x.athlete, race_id=race['id'], race_order=j + 1, start_order=cumstarts + 1, date=x.date, sched_start_local=x.sched_start_local, timetable_no=x.timetable_no, round=x['round'], event=x.event, line=x.line, rt_ms=rt, ruling=x.ruling, prior_n=snap['n'], estimate_ms=snap['estimate'], ci_low_ms=snap['lo'], ci_high_ms=snap['hi'], active=st['active'], limit_ms=cut, review_low_ms=low, review_high_ms=high, review=review, point_change=point_change, outcome=outcome, difference_ms=x.difference_ms))
                 cumstarts += 1
             st['vals'].extend(race['diffs'])
             st['athletes'].extend(race['athletes'])
@@ -133,10 +136,10 @@ def replay(raw, version, ordering='main', lag='race', ci='exact', rng=None):
                 cur = state[ss]
                 cur['stats'] = summary(cur['vals'], ci)
                 q = cur['stats']
-                spreads.append(dict(championship=c, version=version, scope=ss, date=race['date'], race_id=race['id'], race_order=j + 1, n=q['n'], estimate_ms=q['estimate'], lo_ms=q['lo'], hi_ms=q['hi'], sd_ms=q['sd'], iqr_ms=q['iqr'], mad_ms=q['mad'], distinct_athletes=len(set(cur['athletes']))))
+                spreads.append(dict(championship=c, version=version, scope=ss, date=race['date'], race_id=race['id'], race_order=j + 1, sched_start_local=schedule()[race['id']]['sched_start_local'], timetable_no=schedule()[race['id']]['timetable_no'], n=q['n'], estimate_ms=q['estimate'], lo_ms=q['lo'], hi_ms=q['hi'], sd_ms=q['sd'], iqr_ms=q['iqr'], mad_ms=q['mad'], distinct_athletes=len(set(cur['athletes']))))
                 if not cur['active'] and alarms(q):
                     cur['active'] = True
-                    cur['alarm'] = dict(championship=c, version=version, scope=ss, alarm_date=race['date'], alarm_round=race['rnd'], alarm_race=race['id'], alarm_race_order=j + 1, starts_processed=cumstarts, alarm_n=q['n'], alarm_estimate_ms=q['estimate'], alarm_lo_ms=q['lo'], alarm_hi_ms=q['hi'], alarm_sd_ms=q['sd'], alarm_iqr_ms=q['iqr'])
+                    cur['alarm'] = dict(championship=c, version=version, scope=ss, alarm_date=race['date'], alarm_round=race['rnd'], alarm_race=race['id'], alarm_race_order=j + 1, alarm_scheduled_start_local=schedule()[race['id']]['sched_start_local'], alarm_timetable_no=schedule()[race['id']]['timetable_no'], starts_processed=cumstarts, alarm_n=q['n'], alarm_estimate_ms=q['estimate'], alarm_lo_ms=q['lo'], alarm_hi_ms=q['hi'], alarm_sd_ms=q['sd'], alarm_iqr_ms=q['iqr'])
             if isdayend and race['date'] == day1:
                 first_day_snap = {ss: (summary(state[ss]['vals'], ci), j + 1) for ss in scopes}
         t = pd.DataFrame(c_rows)
@@ -390,6 +393,6 @@ def main():
     for _,row in alarm[alarm.alarm_fired].iterrows():
         before=timeline[timeline.version.eq(row.version)&timeline.championship.eq(row.championship)&timeline.scope.eq(row.scope)&timeline.race_order.le(row.alarm_race_order)]
         assert not before.active.any()
-    write_json(out,'validation.json',dict(passed=True,no_same_race_update=True,earlier_championship_history_only=True,history_championships=len(TARGET),bootstrap_draws=5000,seed=20261126,eugene_cases_match=True,source_baseline_checks=24,main_order='date, round, heat, race identifier; race times unavailable',review='effective-resolution benchmark, with unresolved and half-resolution sensitivities'))
+    write_json(out,'validation.json',dict(passed=True,no_same_race_update=True,earlier_championship_history_only=True,history_championships=len(TARGET),bootstrap_draws=5000,seed=20261126,eugene_cases_match=True,source_baseline_checks=24,main_order='date, scheduled local time, numeric heat, race identifier; full timetable numbers include scheduled races without start readings',review='effective-resolution benchmark, with unresolved and half-resolution sensitivities'))
     print('Prospective replay complete: race-atomic decisions, nine-championship comparison and end-of-day variant.',flush=True)
 if __name__=='__main__':main()

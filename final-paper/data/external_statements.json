@@ -68,5 +68,10 @@
     "reference": "26",
     "fact": "Eight published final split rows are supplied external measurements; speeds and distances are recomputed from them.",
     "source": "Bissas A, Walker J, Tucker C, Paradisis G. Biomechanical report for the IAAF World Championships London 2017: 100 m women's. IAAF and Leeds Beckett University; 2018. Table 2.1, physical PDF page 17; SHA-256 e344020af99d2eb09c9d321e86d950e058b8e864e690aa77420f3a708dbefeeb"
+  },
+  {
+    "reference": "External physical propagation statement",
+    "fact": "An electrical signal crosses a lane in a few billionths of a second.",
+    "source": "Manuscript-supplied physical statement; not estimated from the championship data, with no wiring-propagation model among the analysis inputs."
   }
 ]

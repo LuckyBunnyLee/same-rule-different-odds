@@ -1,6 +1,7 @@
 import csv, math, os, sys
 import numpy as np
 os.environ['PYTHONDONTWRITEBYTECODE'] = '1'
+from replay_clock import key as scheduled_key
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -25,7 +26,7 @@ def champ_rank(c):
     return CHAMP_ORDER.index(c)
 
 def sort_key(r):
-    return (r['date'] or '9999-99-99', ROUND_ORDER.get(r['round'], 99), int(r['heat']) if r['heat'].isdigit() else 99, r['start_id'])
+    return (*scheduled_key(r['race_id']),r['start_id'])
 
 def median_ci_nonparam(vals):
     n = len(vals)
@@ -83,7 +84,7 @@ def process_championship(target, all_rows, athlete_db):
         diffs.append(diff)
         med, ci_lo, ci_hi = median_ci_nonparam(np.array(diffs))
         n = len(diffs)
-        entry = {'n': n, 'date': date, 'round': rnd, 'event': r['event'], 'sex': r['sex'], 'diff': diff, 'median': med, 'ci_lo': ci_lo, 'ci_hi': ci_hi}
+        entry = {'n': n, 'date': date, 'round': rnd, 'event': r['event'], 'sex': r['sex'], 'race_id': r['race_id'], 'time_seconds': scheduled_key(r['race_id'])[1], 'diff': diff, 'median': med, 'ci_lo': ci_lo, 'ci_hi': ci_hi}
         timeline.append(entry)
         for cp in MILESTONE_NS:
             if n == cp and f'n{cp}' not in checkpoints:
@@ -99,10 +100,10 @@ def process_championship(target, all_rows, athlete_db):
     flag = first_flag(timeline)
     fs_dates = sorted({r['date'] for r in starts if r['ruling'] == 'FS' and r['date']})
     if target == 'WCH2022':
-        before_f_jul17 = [t for t in timeline if t['date'] < '2022-07-17' or (t['date'] == '2022-07-17' and ROUND_ORDER.get(t['round'], 99) < ROUND_ORDER['F'])]
+        before_f_jul17 = [t for t in timeline if t['date'] < '2022-07-17' or (t['date'] == '2022-07-17' and t['time_seconds'] < scheduled_key('WCH2022-110mH-M-F-H1')[1])]
         if before_f_jul17:
             snapshot('before_110mH_F_jul17', before_f_jul17[-1])
-        before_sf_jul17 = [t for t in timeline if t['date'] < '2022-07-17' or (t['date'] == '2022-07-17' and ROUND_ORDER.get(t['round'], 99) < ROUND_ORDER['SF'])]
+        before_sf_jul17 = [t for t in timeline if t['date'] < '2022-07-17' or (t['date'] == '2022-07-17' and t['time_seconds'] < scheduled_key('WCH2022-100m-W-SF-H1')[1])]
         if before_sf_jul17:
             snapshot('before_SF_jul17', before_sf_jul17[-1])
     if target == 'WCH2025':

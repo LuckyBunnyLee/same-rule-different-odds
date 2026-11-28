@@ -1,3 +1,4 @@
+from pathlib import Path
 import csv, sys, statistics as st
 from collections import defaultdict, Counter
 rows = []
@@ -13,6 +14,15 @@ outdoor = [c for c in champs if not c.startswith('WIC')]
 cell = defaultdict(list)
 for c, e, s, rd, a, rt in rows:
     cell[c, e, s, rd].append(rt)
+
+def read_schedule():
+    rows=list(csv.DictReader((Path(__file__).resolve().parents[1]/'data/derived/races.csv').open(encoding='utf-8',newline='')))
+    result={}
+    for r in rows:
+        pieces=[int(x)for x in r['sched_start_local'].split(':')];pieces+=[0]*(3-len(pieces));hour,minute,second=pieces;assert 0<=hour<24 and 0<=minute<60 and 0<=second<60
+        assert r['race_id']not in result;result[r['race_id']]=(r['date'],3600*hour+60*minute+second,int(r['heat']),r['race_id'])
+    return result
+
 
 def excess(target, events):
     num = 0.0
@@ -68,9 +78,10 @@ for r in srows:
     if r['championship'] in order:
         bych[r['championship']].append(r)
 hist = defaultdict(list)
+clock=read_schedule()
 print('B. Live estimate (returning athletes against their own earlier championships), by day')
 for c in order:
-    cur = sorted(bych[c], key=lambda r: r['date'])
+    cur = sorted(bych[c], key=lambda r: (*clock[r['race_id']],r['start_id']))
     diffs = []
     for r in cur:
         rt = valid(r)
