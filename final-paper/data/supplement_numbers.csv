@@ -129,7 +129,7 @@ S0127,13,Appendix: Further detail,number,31,31.0,af2.preview.842,0.5,estimate,,5
 S0128,13,Appendix: Further detail,number,eight,8,af2.preview.843,0.5,estimate,,588,593,absolute,N1598,368,588,593
 S0129,13,Appendix: Further detail,number,2015,2015.0,,0.5,metadata,Championship year or competition date.,622,626,absolute,N1599,368,622,626
 S0130,13,Appendix: Further detail,number,one,1,af2.preview.845,0.5,estimate,,640,643,absolute,N1600,368,640,643
-S0131,13,Appendix: Further detail,number,0.01,0.01,af2.preview.846,0.005,estimate,,740,744,absolute,N1601,368,740,744
+S0131,13,Appendix: Further detail,number,0.01,,,0.005,definition,Declared rounding interval for the medal replay.,740,744,absolute,N1601,368,740,744
 S0132,13,Appendix: Further detail,number,2.3,2.3,af2.preview.847,0.05,estimate,,799,802,absolute,N1602,368,799,802
 S0133,13,Appendix: Further detail,number,4.1,4.1,af2.preview.848,0.05,estimate,,834,837,absolute,N1603,368,834,837
 S0134,13,Appendix: Further detail,number,three,3,af2.preview.849,0.5,estimate,,839,844,absolute,N1604,368,839,844
@@ -270,7 +270,7 @@ S0268,15,Appendix: Further detail,number,110,110.0,,0.5,metadata,Event distance 
 S0269,15,Appendix: Further detail,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,1133,1136,,N1739,370,1133,1136
 S0270,15,Appendix: Further detail,number,eight,8,count_outdoor_champs,0.5,estimate,,1153,1158,absolute,N1740,370,1153,1158
 S0271,17,Appendix: Further detail,number,40,40.0,af2.preview.953,0.5,estimate,,27,29,absolute,N1741,372,27,29
-S0272,17,Appendix: Further detail,number,30,30.0,af2.preview.954,0.5,estimate,,103,105,absolute,N1742,372,103,105
+S0272,17,Appendix: Further detail,number,30,,,0.5,metadata,"Calendar day or year of the described record/protocol, not an estimated count.",103,105,absolute,N1742,372,103,105
 S0273,17,Appendix: Further detail,number,2026,2026.0,,0.5,metadata,Championship year or competition date.,116,120,absolute,N1743,372,116,120
 S0274,17,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",123,126,absolute,N1744,372,123,126
 S0275,17,Appendix: Further detail,number,1990,1990.0,,0.5,metadata,Declared start year of the supplied original search protocol.,258,262,absolute,N1745,372,258,262
@@ -437,8 +437,8 @@ S0435,21,Appendix: Further detail,number,110,110.0,,0.5,metadata,Event distance 
 S0436,21,Appendix: Further detail,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,1037,1040,absolute,N1906,376,1037,1040
 S0437,21,Appendix: Further detail,number,60,60.0,,0.5,metadata,Event distance or start-line identifier.,1064,1066,absolute,N1907,376,1064,1066
 S0438,21,Appendix: Further detail,number,11,11.0,,0.5,locator,Document identifier or cross-reference.,1111,1113,,N1908,376,1111,1113
-S0439,21,Appendix: Further detail,number,25,25.0,af2.preview.1119,0.5,estimate,,1115,1117,absolute,N1909,376,1115,1117
-S0440,21,Appendix: Further detail,number,10,10.0,af2.preview.1120,0.5,estimate,,1126,1128,absolute,N1910,376,1126,1128
+S0439,21,Appendix: Further detail,number,25,,,0.5,definition,Declared printed minimum-start alarm setting.,1115,1117,absolute,N1909,376,1115,1117
+S0440,21,Appendix: Further detail,number,10,,,0.5,definition,Declared printed minimum-shift alarm setting.,1126,1128,absolute,N1910,376,1126,1128
 S0441,21,Appendix: Further detail,number,nine,9,af2.preview.1121,0.5,estimate,,1155,1159,absolute,N1911,376,1155,1159
 S0442,21,Appendix: Further detail,number,15,15.0,,0.5,definition,"Declared scenario, unit, count or notation.",1167,1169,,N1912,376,1167,1169
 S0443,21,Appendix: Further detail,number,25,25.0,,0.5,definition,,1171,1173,,N1913,376,1171,1173
@@ -764,7 +764,7 @@ S0762,60,Abstract,number,100,100.0,,0.5,metadata,Event distance or start-line id
 S0763,60,Abstract,number,30,30.0,line_WCH2025_100m_line,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,25,27,absolute,N0031,10,313,315
 S0764,60,Abstract,number,0.080,0.08,,0.0005,definition,Illustrative 80 ms input on the reference scale.,53,58,absolute,N0032,10,341,346
 S0765,60,Abstract,number,0.110,0.11,af3.paper.24,0.0005,estimate,Executed semantic binding; same scenario and units as the printed claim.,77,82,absolute,N0033,10,365,370
-S0766,62,Abstract,number,0.02,0.02,af2.preview.40,0.005,estimate,Executed derived arithmetic; absolute comparison at stated precision.,4,8,absolute,N0041,12,552,556
+S0766,62,Abstract,number,0.02,,,0.005,definition,Declared 20 ms medal-margin threshold.,4,8,absolute,N0041,12,552,556
 S0767,62,Abstract,number,20,20.0,af2.preview.41,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,38,40,absolute,N0042,12,586,588
 S0768,62,Abstract,number,31,31.0,af2.preview.42,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,48,50,absolute,N0043,12,596,598
 S0769,62,Abstract,number,eight,8,af2.preview.43,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,70,75,absolute,N0044,12,618,623
@@ -811,7 +811,7 @@ S0809,86,1. One evening in Eugene,number,93,93.0,limit_min,0.5,estimate,,134,136
 S0810,86,1. One evening in Eugene,number,124,124.0,limit_max,0.5,estimate,,140,143,absolute,N0170,38,140,143
 S0811,86,1. One evening in Eugene,number,18,18.0,evidence.count.all.per1000,0.5,estimate,,166,168,absolute,N0171,38,166,168
 S0812,86,1. One evening in Eugene,number,"1,000",1000.0,,0.5,definition,Per-thousand probability scale.,172,177,,N0172,38,172,177
-S0813,86,1. One evening in Eugene,number,0.100,0.1,equation_fit_lower_s,0,estimate,"The current 100 ms acceptance threshold, expressed in seconds; executed Equation 2/legal fit-cut check.",217,222,absolute,N0173,38,217,222
+S0813,86,1. One evening in Eugene,number,0.100,,,0,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",217,222,absolute,N0173,38,217,222
 S0814,86,1. One evening in Eugene,number,14,14.0,evidence.count.all.model_donor_mix_per1000,0.5,estimate,,242,244,absolute,N0174,38,242,244
 S0815,86,1. One evening in Eugene,number,48,48.0,shape_exgauss_probability_ratio,1,estimate,"Reference-curve Eugene/typical ratio, as explicitly defined in Section 4: 13.8326525939 / 0.288029424903 = 48.02513701. Counted all-legal mix comparison rounds to model 14 per 1,000; population definitions retained.",246,248,absolute,N0175,38,246,248
 S0816,86,1. One evening in Eugene,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,281,284,,N0176,38,281,284
@@ -857,7 +857,7 @@ S0855,96,1. One evening in Eugene,number,two,2,,0.5,definition,"Figure identifie
 S0856,96,1. One evening in Eugene,number,one,1,,0.5,definition,"Figure identifier, four displayed results, or the declared two-championship comparison.",166,169,absolute,N0221,45,166,169
 S0857,98,2. Data and methods,number,2,2.0,,0.5,locator,Document identifier or cross-reference.,3,4,absolute,N0223,47,3,4
 S0858,100,2. Data and methods,number,15.2,15.2,guard_width,0.05,estimate,,12,16,absolute,N0273,77,12,16
-S0859,100,2. Data and methods,number,1.645,1.645,equation_guard_multiplier,0.0005,estimate,,30,35,absolute,N0274,77,30,35
+S0859,100,2. Data and methods,number,1.645,,,0.0005,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",30,35,absolute,N0274,77,30,35
 S0860,100,2. Data and methods,number,9.26,9.26,model.u,0.005,estimate,"Championship random-effect SD from Equation 1 refitted by restricted maximum likelihood; equations/random_championship_spread.json checks method, random terms, convergence and sqrt(model.var_comp.comp_year).",84,88,absolute,N0275,77,84,88
 S0861,100,2. Data and methods,number,1,1.0,,0.5,locator,Document identifier or cross-reference.,155,156,,N0276,77,155,156
 S0862,100,2. Data and methods,number,85,85.0,nine_guard_cut_ms,0.5,estimate,Actual continuous guard cut 84.77018 ms rounds to 85; on integer-ms readings the strict rule flags only readings below 85.,252,254,absolute,N0277,77,252,254

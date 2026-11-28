@@ -135,7 +135,7 @@ def main():
     for r in report.itertuples():
         evidence=(r.source+'; ' if r.source else '')+(r.metric+'; ' if r.metric else '')+r.note
         lines.append('| '+' | '.join(str(x).replace('|','/').replace('\n',' ') for x in [r.id,f'{r.line}:{r.start}',r.paper_number,r.regenerated,r.status,r.scope,evidence])+' |')
-    lines+=['','## Supplement occurrence ledger','',f"{summary['supplement_pass']} PASS of {summary['supplement_rows']}; {summary['supplement_fail']} FAIL. Original long-text bindings, with their source IDs and positions, are retained in data/supplement_numbers.csv. Externally sourced supplement occurrences are separate.",'', '| ID | Supplement position | Printed | Regenerated | Status | Original ID | Source |','|---|---|---|---|---|---|---|']
+    lines+=['','## Supplement occurrence ledger','',f"{summary['supplement_pass']} PASS of {summary['supplement_rows']}; {summary['supplement_fail']} FAIL. Original source IDs and positions are retained in data/supplement_numbers.csv; dates and fixed definitions have audited documentary scopes. Externally sourced supplement occurrences are separate.",'', '| ID | Supplement position | Printed | Regenerated | Status | Original ID | Source |','|---|---|---|---|---|---|---|']
     for r in supplement_report.itertuples():lines.append('| '+' | '.join(str(x).replace('|','/') for x in [r.id,str(r.line)+':'+str(r.start),r.paper_number,r.regenerated,r.status,r.source_id,r.source+'; '+r.metric])+' |')
     lines+=['','## External occurrence ledger','','| Line | Kind | Token | Reason |','|---:|---|---|---|']
     for r in external.itertuples():lines.append('| '+' | '.join(str(getattr(r,k)).replace('|','/') for k in ['line','kind','token','reason'])+' |')

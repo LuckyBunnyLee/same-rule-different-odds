@@ -39,7 +39,7 @@ N0037,12,Abstract,number,19,19.0,line_WCH2022_110mH_line,0.5,estimate,Executed s
 N0038,12,Abstract,number,seven,7,af3.paper.19,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,335,340,absolute
 N0039,12,Abstract,number,19,19.0,line_WCH2022_110mH_line,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,371,373,absolute
 N0040,12,Abstract,number,half,0.5,,0.5,language,"Narrative quantifier, count or ordinal.",501,505,
-N0041,12,Abstract,number,0.02,0.02,af2.preview.40,0.005,estimate,Executed derived arithmetic; absolute comparison at stated precision.,552,556,absolute
+N0041,12,Abstract,number,0.02,,,0.005,definition,Declared 20 ms medal-margin threshold.,552,556,absolute
 N0042,12,Abstract,number,20,20.0,af2.preview.41,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,586,588,absolute
 N0043,12,Abstract,number,31,31.0,af2.preview.42,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,592,594,absolute
 N0044,12,Abstract,number,eight,8,af2.preview.43,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,614,619,absolute
@@ -55,9 +55,9 @@ N0053,14,Abstract,number,10,10.0,,0.5,definition,Declared scenario/identifier; n
 N0054,14,Abstract,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",354,359,
 N0055,14,Abstract,number,0.5,0.5,af3.paper.3,0.05,estimate,Explicit semantic binding for the compact text; same units and executed scenario.,379,382,absolute
 N0056,14,Abstract,number,3.4%,3.4,af3.paper.4,0.05,estimate,Explicit semantic binding for the compact text; same units and executed scenario.,386,390,absolute
-N0057,14,Abstract,number,two,2,,0.5,language,"Narrative quantifier, count or ordinal.",503,506,
+N0057,14,Abstract,number,two,2,af2.preview.112,0.5,estimate,Count from the frozen-setting replay on later championships: alarmed off-target start lines / all later start lines.,503,506,absolute
 N0058,14,Abstract,number,10,10.0,,0.5,definition,Declared scenario/identifier; numerical claims use separate executed fields.,529,531,
-N0059,14,Abstract,number,eleven,11,,0.5,language,,543,549,absolute
+N0059,14,Abstract,number,eleven,11,af2.preview.113,0.5,estimate,Count from the frozen-setting replay on later championships: alarmed off-target start lines / all later start lines.,543,549,absolute
 N0060,14,Abstract,number,no,0,af4b.frozen_unexpected_alarms,0.5,estimate,Frozen-setting alarms at later start lines that did not have a shift over 10 ms: zero.,558,560,absolute
 N0061,14,Abstract,number,0.3,0.3,af3.paper.1,0.05,estimate,"Final text semantic selector on independently executed outputs, in printed units.",568,571,absolute
 N0062,14,Abstract,number,0.6%,0.6,af3.paper.2,0.05,estimate,"Final text semantic selector on independently executed outputs, in printed units.",575,579,absolute
@@ -172,7 +172,7 @@ N0170,38,1. One evening in Eugene,number,93,93.0,limit_min,0.5,estimate,,134,136
 N0171,38,1. One evening in Eugene,number,124,124.0,limit_max,0.5,estimate,,140,143,absolute
 N0172,38,1. One evening in Eugene,number,18,18.0,evidence.count.all.per1000,0.5,estimate,,166,168,absolute
 N0173,38,1. One evening in Eugene,number,"1,000",1000.0,,0.5,definition,Per-thousand probability scale.,172,177,
-N0174,38,1. One evening in Eugene,number,0.100,0.1,equation_fit_lower_s,0,estimate,"The current 100 ms acceptance threshold, expressed in seconds; executed Equation 2/legal fit-cut check.",217,222,absolute
+N0174,38,1. One evening in Eugene,number,0.100,,,0,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",217,222,absolute
 N0175,38,1. One evening in Eugene,number,14,14.0,evidence.count.all.model_donor_mix_per1000,0.5,estimate,,242,244,absolute
 N0176,38,1. One evening in Eugene,number,48,48.0,shape_exgauss_probability_ratio,1,estimate,"Reference-curve Eugene/typical ratio, as explicitly defined in Section 4: 13.8326525939 / 0.288029424903 = 48.02513701. Counted all-legal mix comparison rounds to model 14 per 1,000; population definitions retained.",246,248,absolute
 N0177,38,1. One evening in Eugene,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,281,284,
@@ -221,8 +221,8 @@ N0219,45,1. One evening in Eugene,number,Three,3,,0.5,definition,"Three declared
 N0220,47,2. Data and methods,number,2,,,0.5,locator,Renumbered document identifier or cross-reference.,3,4,absolute
 N0221,49,2. Data and methods,number,2.1,2.1,,0.05,locator,Numbered methods subsection identifier.,4,7,
 N0222,51,2. Data and methods,number,"6,408",6408.0,valid,0.5,estimate,,7,12,absolute
-N0223,51,2. Data and methods,number,0.100,0.1,equation_fit_lower_s,0.0005,estimate,,35,40,absolute
-N0224,51,2. Data and methods,number,0.300,0.3,equation_fit_upper_s,0.0005,estimate,,44,49,absolute
+N0223,51,2. Data and methods,number,0.100,,,0.0005,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",35,40,absolute
+N0224,51,2. Data and methods,number,0.300,,,0.0005,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",44,49,absolute
 N0225,51,2. Data and methods,number,18,18.0,championships,0.5,estimate,,82,84,absolute
 N0226,51,2. Data and methods,number,1999,1999.0,,0.5,metadata,Championship year or competition date.,114,118,absolute
 N0227,51,2. Data and methods,number,2025,2025.0,,0.5,metadata,Championship year or competition date.,123,127,absolute
@@ -248,28 +248,28 @@ N0246,59,2. Data and methods,number,two,2,,0.5,language,"Narrative quantifier, c
 N0247,59,2. Data and methods,number,one,1,,0.5,definition,One summary per athlete; empirical pair counts are tested separately.,101,104,absolute
 N0248,61,2. Data and methods,number,2.3,2.3,,0.05,locator,Numbered methods subsection identifier.,4,7,
 N0249,63,2. Data and methods,number,No,0,,0.5,language,"Narrative quantifier, count or ordinal.",0,2,absolute
-N0250,63,2. Data and methods,number,0.100,0.1,equation_fit_lower_s,0.0005,estimate,,33,38,absolute
-N0251,63,2. Data and methods,number,0.100,0.1,equation_fit_lower_s,0.0005,estimate,,318,323,absolute
-N0252,63,2. Data and methods,number,0.300,0.3,equation_fit_upper_s,0.0005,estimate,,335,340,absolute
+N0250,63,2. Data and methods,number,0.100,,,0.0005,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",33,38,absolute
+N0251,63,2. Data and methods,number,0.100,,,0.0005,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",318,323,absolute
+N0252,63,2. Data and methods,number,0.300,,,0.0005,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",335,340,absolute
 N0253,63,2. Data and methods,number,once,,,0.5,definition,Once in a thousand defines the target quantile.,422,426,absolute
-N0254,63,2. Data and methods,number,thousand,1000,equation_quantile_reciprocal,0.5,estimate,,432,440,absolute
+N0254,63,2. Data and methods,number,thousand,,,0.5,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",432,440,absolute
 N0255,65,2. Data and methods,number,2,2.0,,0.5,locator,Document identifier or cross-reference.,4,5,absolute
 N0256,65,2. Data and methods,number,1,1.0,,0.5,definition,Inverse-CDF exponent; algebraic notation.,24,25,absolute
-N0257,65,2. Data and methods,number,0.001,0.001,equation_limit_quantile,0.0005,estimate,,27,32,absolute
+N0257,65,2. Data and methods,number,0.001,,,0.0005,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",27,32,absolute
 N0258,67,2. Data and methods,number,one,1,,0.5,definition,"Single reference distribution; baseline sex, round and event are checked by the equation module.",22,25,absolute
 N0259,67,2. Data and methods,number,single,,,0.5,definition,"Single reference distribution; baseline sex, round and event are checked by the equation module.",41,47,absolute
 N0260,67,2. Data and methods,number,0,0.0,,0.5,definition,Reference-distribution subscript.,74,75,absolute
 N0261,67,2. Data and methods,number,first,,,0.5,definition,"Single reference distribution; baseline sex, round and event are checked by the equation module.",83,88,absolute
 N0262,69,2. Data and methods,number,3,3.0,,0.5,locator,Document identifier or cross-reference.,4,5,absolute
 N0263,69,2. Data and methods,number,0,0.0,,0.5,definition,Reference-distribution subscript.,19,20,absolute
-N0264,69,2. Data and methods,number,100,100.0,equation_rule_ms,0.5,estimate,,22,25,absolute
+N0264,69,2. Data and methods,number,100,,,0.5,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",22,25,absolute
 N0265,71,2. Data and methods,number,2.4,2.4,,0.05,locator,Numbered methods subsection identifier.,4,7,
 N0266,73,2. Data and methods,number,two,2,,0.5,language,"Narrative quantifier, count or ordinal.",249,252,
 N0267,75,2. Data and methods,number,4,4.0,,0.5,locator,Document identifier or cross-reference.,4,5,
-N0268,75,2. Data and methods,number,100,100.0,equation_rule_ms,0.5,estimate,,12,15,absolute
-N0269,75,2. Data and methods,number,100,100.0,equation_rule_ms,0.5,estimate,,40,43,absolute
+N0268,75,2. Data and methods,number,100,,,0.5,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",12,15,absolute
+N0269,75,2. Data and methods,number,100,,,0.5,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",40,43,absolute
 N0270,77,2. Data and methods,number,15.2,15.2,guard_width,0.05,estimate,,12,16,absolute
-N0271,77,2. Data and methods,number,1.645,1.645,equation_guard_multiplier,0.0005,estimate,,30,35,absolute
+N0271,77,2. Data and methods,number,1.645,,,0.0005,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",30,35,absolute
 N0272,77,2. Data and methods,number,9.26,9.26,model.u,0.005,estimate,"Championship random-effect SD from Equation 1 refitted by restricted maximum likelihood; equations/random_championship_spread.json checks method, random terms, convergence and sqrt(model.var_comp.comp_year).",84,88,absolute
 N0273,77,2. Data and methods,number,1,,,,locator,Final document cross-reference.,107,108,
 N0274,77,2. Data and methods,number,85,85.0,nine_guard_cut_ms,0.5,estimate,Actual continuous guard cut 84.77018 ms rounds to 85; on integer-ms readings the strict rule flags only readings below 85.,201,203,absolute
@@ -278,7 +278,7 @@ N0276,79,2. Data and methods,number,one,1,,0.5,locator,Numbered methods subsecti
 N0277,81,2. Data and methods,number,once,,,0.5,language,"Narrative quantifier, count or ordinal.",362,366,absolute
 N0278,81,2. Data and methods,number,11,,,0.5,locator,Final document cross-reference.,388,390,
 N0279,83,2. Data and methods,number,5,5.0,,0.5,locator,Document identifier or cross-reference.,4,5,
-N0280,83,2. Data and methods,number,100,100.0,equation_rule_ms,0.5,estimate,,80,83,absolute
+N0280,83,2. Data and methods,number,100,,,0.5,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",80,83,absolute
 N0281,85,2. Data and methods,number,2.6,2.6,,0.05,locator,Numbered methods subsection identifier.,4,7,
 N0282,87,2. Data and methods,number,One,1,,0.5,language,"Narrative quantifier, count or ordinal.",91,94,absolute
 N0283,87,2. Data and methods,number,6,,,0.5,locator,Final document cross-reference.,151,152,absolute
@@ -287,21 +287,21 @@ N0285,87,2. Data and methods,number,16,,,0.5,locator,Final document cross-refere
 N0286,87,2. Data and methods,number,second,,,0.5,metadata,Event distance or equation reference.,296,302,absolute
 N0287,89,2. Data and methods,number,6,6.0,,0.5,locator,Document identifier or cross-reference.,4,5,
 N0288,89,2. Data and methods,number,0,0.0,,0.5,definition,Still-air time subscript; algebraic notation.,11,12,absolute
-N0289,89,2. Data and methods,number,0.0449,0.0449,equation_wind_linear_abs,5e-05,estimate,,20,26,absolute
-N0290,89,2. Data and methods,number,0.009459,0.009459,equation_wind_interaction,5e-07,estimate,,31,39,absolute
-N0291,89,2. Data and methods,number,0.0042,0.0042,equation_wind_quadratic_abs,5e-05,estimate,,46,52,absolute
-N0292,89,2. Data and methods,number,2,2.0,equation_wind_power,0.5,estimate,,56,57,absolute
+N0289,89,2. Data and methods,number,0.0449,,,5e-05,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",20,26,absolute
+N0290,89,2. Data and methods,number,0.009459,,,5e-07,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",31,39,absolute
+N0291,89,2. Data and methods,number,0.0042,,,5e-05,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",46,52,absolute
+N0292,89,2. Data and methods,number,2,,,0.5,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",56,57,absolute
 N0293,91,2. Data and methods,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,44,47,absolute
 N0294,93,2. Data and methods,number,7,7.0,,0.5,locator,Document identifier or cross-reference.,4,5,
 N0295,93,2. Data and methods,number,0,0.0,,0.5,definition,Still-air time subscript; algebraic notation.,11,12,absolute
-N0296,93,2. Data and methods,number,0.090,0.09,wind_all.coefficient.200m,0.0005,estimate,,20,25,absolute
-N0297,93,2. Data and methods,number,0.010,0.01,wind_all.quadratic.200m,0.0005,estimate,,30,35,absolute
-N0298,93,2. Data and methods,number,2,2.0,equation_wind_power,0.5,estimate,,39,40,absolute
+N0296,93,2. Data and methods,number,0.090,,,0.0005,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",20,25,absolute
+N0297,93,2. Data and methods,number,0.010,,,0.0005,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",30,35,absolute
+N0298,93,2. Data and methods,number,2,,,0.5,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",39,40,absolute
 N0299,95,2. Data and methods,number,8,8.0,,0.5,locator,Document identifier or cross-reference.,4,5,
 N0300,95,2. Data and methods,number,0,0.0,,0.5,definition,Still-air time subscript; algebraic notation.,11,12,absolute
-N0301,95,2. Data and methods,number,0.093,0.093,wind_all.coefficient.100mH,0.0005,estimate,,20,25,absolute
-N0302,95,2. Data and methods,number,0.010,0.01,wind_all.quadratic.100mH,0.0005,estimate,,30,35,absolute
-N0303,95,2. Data and methods,number,2,2.0,equation_wind_power,0.5,estimate,,39,40,absolute
+N0301,95,2. Data and methods,number,0.093,,,0.0005,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",20,25,absolute
+N0302,95,2. Data and methods,number,0.010,,,0.0005,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",30,35,absolute
+N0303,95,2. Data and methods,number,2,,,0.5,definition,"Specified rule, support cut, quantile, equation coefficient or exponent; definition checked by the separate equation/source checks, not an empirical estimate.",39,40,absolute
 N0304,97,2. Data and methods,number,0,0.0,,0.5,definition,Still-air time subscript.,51,52,
 N0305,97,2. Data and methods,number,two,2,,0.5,definition,Pair design: the same event in two different rounds of a single championship; comparator is one excluded eligible athlete.,168,171,
 N0306,97,2. Data and methods,number,one,1,,0.5,definition,Pair design: the same event in two different rounds of a single championship; comparator is one excluded eligible athlete.,182,185,
@@ -311,7 +311,7 @@ N0309,99,2. Data and methods,number,2.7,2.7,,0.05,locator,Numbered methods subse
 N0310,101,2. Data and methods,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",219,224,absolute
 N0311,101,2. Data and methods,number,both,,,0.5,language,"Narrative quantifier, count or ordinal.",295,299,
 N0312,103,2. Data and methods,number,9,9.0,,0.5,locator,Document identifier or cross-reference.,4,5,
-N0313,105,2. Data and methods,number,0.01,0.01,medals_rounding_seconds,0.005,estimate,,135,139,absolute
+N0313,105,2. Data and methods,number,0.01,,,0.005,definition,Declared rounding interval for the medal replay.,135,139,absolute
 N0314,107,2. Data and methods,number,2.8,2.8,,0.05,locator,Numbered methods subsection identifier.,4,7,
 N0315,109,2. Data and methods,number,second,,,0.5,language,"Description of analysis or independent recount, not a new effect estimate.",220,226,absolute
 N0316,111,"3. The same sprinters, different readings",number,3,,,0.5,locator,Renumbered document identifier or cross-reference.,3,4,absolute
@@ -779,7 +779,7 @@ N0777,185,8. The same gun starts the clock,number,one,1,,0.5,language,,599,602,a
 N0778,185,8. The same gun starts the clock,number,half,0.5,,0.5,language,,603,607,absolute
 N0779,185,8. The same gun starts the clock,number,No,0,,0.5,language,"Narrative quantifier, count or ordinal.",609,611,
 N0780,185,8. The same gun starts the clock,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",760,763,
-N0781,185,8. The same gun starts the clock,number,0.01,0.01,af2.preview.374,0.005,estimate,,853,857,absolute
+N0781,185,8. The same gun starts the clock,number,0.01,,,0.005,definition,"Supplied publication resolution, used as the rounding definition.",853,857,absolute
 N0782,185,8. The same gun starts the clock,number,one,1,af2.preview.375,0.5,estimate,,880,883,absolute
 N0783,185,8. The same gun starts the clock,number,2024,2024.0,,0.5,metadata,Championship year or competition date.,926,930,
 N0784,185,8. The same gun starts the clock,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,945,948,
@@ -1017,7 +1017,7 @@ N1015,219,"11. Five fixes, and the first would have rung on day one in Eugene",n
 N1016,219,"11. Five fixes, and the first would have rung on day one in Eugene",number,first,,,0.5,locator,Document identifier or cross-reference.,27,32,absolute
 N1017,219,"11. Five fixes, and the first would have rung on day one in Eugene",number,one,1,,0.5,locator,Document identifier or cross-reference.,56,59,absolute
 N1018,221,"11. Five fixes, and the first would have rung on day one in Eugene",number,one,1,,0.5,language,"Narrative quantifier, design count, or ordinal; not a separately estimated result.",188,191,absolute
-N1019,221,"11. Five fixes, and the first would have rung on day one in Eugene",number,15,15.0,,0.5,definition,"Stated design, rule, unit, illustrative, or supplied literature constant; not newly estimated.",203,205,absolute
+N1019,221,"11. Five fixes, and the first would have rung on day one in Eugene",number,15,,,0.5,metadata,"Calendar day or year of the described record/protocol, not an estimated count.",203,205,absolute
 N1020,221,"11. Five fixes, and the first would have rung on day one in Eugene",number,2022,2022.0,,0.5,metadata,Championship year or competition date.,211,215,absolute
 N1021,221,"11. Five fixes, and the first would have rung on day one in Eugene",number,50,50.0,live_Eugene_day1_n,0.5,estimate,,217,219,absolute
 N1022,221,"11. Five fixes, and the first would have rung on day one in Eugene",number,17.8,17.8,live_Eugene_day1,0.05,estimate,,245,249,absolute
@@ -1052,7 +1052,7 @@ N1050,225,"11. Five fixes, and the first would have rung on day one in Eugene",n
 N1051,227,"11. Five fixes, and the first would have rung on day one in Eugene",number,nine,9,af2.preview.534,0.5,estimate,,21,25,absolute
 N1052,227,"11. Five fixes, and the first would have rung on day one in Eugene",number,three,3,af2.preview.535,0.5,estimate,,81,86,absolute
 N1053,227,"11. Five fixes, and the first would have rung on day one in Eugene",number,three,3,af2.preview.536,0.5,estimate,,102,107,absolute
-N1054,227,"11. Five fixes, and the first would have rung on day one in Eugene",number,17,17.0,af3.alarm.report-001.record-summary.1.under10_lines,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,125,127,absolute
+N1054,227,"11. Five fixes, and the first would have rung on day one in Eugene",number,17,,,0.5,metadata,"Calendar day or year of the described record/protocol, not an estimated count.",125,127,absolute
 N1055,227,"11. Five fixes, and the first would have rung on day one in Eugene",number,0.095,0.095,af2.preview.538,0.0005,estimate,,150,155,absolute
 N1056,227,"11. Five fixes, and the first would have rung on day one in Eugene",number,0.093,0.093,af2.preview.539,0.0005,estimate,,160,165,absolute
 N1057,227,"11. Five fixes, and the first would have rung on day one in Eugene",number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,183,186,absolute
@@ -1509,7 +1509,7 @@ N1507,362,Appendix: Further detail,number,110,110.0,,0.5,metadata,Event distance
 N1508,362,Appendix: Further detail,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,664,667,
 N1509,362,Appendix: Further detail,number,eight,8,count_outdoor_champs,0.5,estimate,,684,689,absolute
 N1510,364,Appendix: Further detail,number,40,40,af4.literature_n,0.5,estimate,Explicit semantic binding for the compact text; same units and executed scenario.,27,29,absolute
-N1511,364,Appendix: Further detail,number,30,30.0,af2.preview.954,0.5,estimate,,103,105,absolute
+N1511,364,Appendix: Further detail,number,30,,,0.5,metadata,"Calendar day or year of the described record/protocol, not an estimated count.",103,105,absolute
 N1512,364,Appendix: Further detail,number,2026,2026.0,,0.5,metadata,Championship year or competition date.,116,120,absolute
 N1513,364,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",123,126,absolute
 N1514,364,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",191,194,absolute
@@ -1594,8 +1594,8 @@ N1592,368,Appendix: Further detail,number,110,110.0,,0.5,metadata,Event distance
 N1593,368,Appendix: Further detail,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,340,343,absolute
 N1594,368,Appendix: Further detail,number,60,60.0,,0.5,metadata,Event distance or start-line identifier.,367,369,absolute
 N1595,368,Appendix: Further detail,number,11,,,0.5,locator,Final document cross-reference.,414,416,
-N1596,368,Appendix: Further detail,number,25,25.0,af2.preview.1119,0.5,estimate,,418,420,absolute
-N1597,368,Appendix: Further detail,number,10,10.0,af2.preview.1120,0.5,estimate,,429,431,absolute
+N1596,368,Appendix: Further detail,number,25,,,0.5,definition,"Declared printed minimum-start alarm setting, not the setting selected on training data.",418,420,absolute
+N1597,368,Appendix: Further detail,number,10,,,0.5,definition,"Declared printed minimum-shift alarm setting, not the setting selected on training data.",429,431,absolute
 N1598,368,Appendix: Further detail,number,nine,9,af2.preview.1121,0.5,estimate,,458,462,absolute
 N1599,368,Appendix: Further detail,number,15,15.0,,0.5,definition,"Declared scenario, unit, count or notation.",470,472,
 N1600,368,Appendix: Further detail,number,25,25.0,,0.5,definition,,474,476,

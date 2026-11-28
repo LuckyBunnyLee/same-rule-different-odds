@@ -15,10 +15,11 @@ The data and code behind the full paper are in [`final-paper/`](final-paper/). O
 
 ```sh
 cd final-paper
+python -m pip install -r requirements.txt
 python run_all.py
 ```
 
-The command first looks for the one third-party file this repository does not redistribute and, if it is absent, fetches it from its pinned commit and checks it; `python scripts/fetch_third_party.py`, run from the repository root, prepares it in advance. `final-paper/README.md` describes the folder, the run time and the checks. Everything else in this repository is the record behind the accepted abstract and is unchanged: the pre-specified analysis plans, the literature search protocol, the result files and the figures.
+The folder has its own `requirements.txt`; the one at the repository root belongs to the earlier pipeline behind the abstract. The command first looks for the one third-party file this repository does not redistribute and, if it is absent, fetches it from its pinned commit and checks it; `python scripts/fetch_third_party.py`, run from the repository root, prepares it in advance. `final-paper/README.md` describes the folder, the run time and the checks. Everything else in this repository is the record behind the accepted abstract and is unchanged: the pre-specified analysis plans, the literature search protocol, the result files and the figures.
 
 ## Summary
 

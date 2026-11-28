@@ -231,8 +231,8 @@
   },
   {
     "path": "data/paper_numbers.csv",
-    "bytes": 265390,
-    "sha256": "5c7ce8ee5e48cbb0ba0d54cdd3616a1267f4306d249eea4dae5b223c1dbfdbba",
+    "bytes": 268813,
+    "sha256": "d65a68ea49d29e3ae212e2f59cd709eaba540d9e592364db865ebb5199889361",
     "generated": false
   },
   {
@@ -371,8 +371,8 @@
   },
   {
     "path": "data/supplement_numbers.csv",
-    "bytes": 187389,
-    "sha256": "46bc232b6dec88f617571ac58bd226acd01c6dae5378bd22d7f480ef282e5f68"
+    "bytes": 187654,
+    "sha256": "317cb735b3be4749d9f91f39761e6b12866f25abe10f7c16df614876f0f22232"
   },
   {
     "path": "data/supplement_external_facts.csv",
@@ -391,8 +391,8 @@
   },
   {
     "path": "data/supplement_provenance.json",
-    "bytes": 29648,
-    "sha256": "3389de7903d554966fe133f4b58fab950a75d9f84d950e7db068596b9498fc17"
+    "bytes": 28804,
+    "sha256": "8bdbc76b0788b167d6877bbac8b8bb4a673e50cf46f151e46cd447961c1efc28"
   },
   {
     "path": "SUPPLEMENT.md",
