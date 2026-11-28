@@ -1,0 +1,48 @@
+{
+  "analysis": "independent_attribution",
+  "quantities": 830,
+  "passed": 830,
+  "failed": 0,
+  "tables": [
+    {
+      "file": "item1_thresholds.csv",
+      "seat_rows": 4,
+      "stage_rows": 4
+    },
+    {
+      "file": "item2_counts.csv",
+      "seat_rows": 35,
+      "stage_rows": 35
+    },
+    {
+      "file": "item3_model.csv",
+      "seat_rows": 5,
+      "stage_rows": 5
+    },
+    {
+      "file": "item3_offset_baselines.csv",
+      "seat_rows": 18,
+      "stage_rows": 18
+    },
+    {
+      "file": "item4_half_probability.csv",
+      "seat_rows": 3,
+      "stage_rows": 3
+    },
+    {
+      "file": "item4_per_final.csv",
+      "seat_rows": 124,
+      "stage_rows": 124
+    },
+    {
+      "file": "item4_replay_totals.csv",
+      "seat_rows": 4,
+      "stage_rows": 4
+    },
+    {
+      "file": "item5_shift_counts.csv",
+      "seat_rows": 2,
+      "stage_rows": 2
+    }
+  ]
+}

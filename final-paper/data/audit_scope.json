@@ -1,20 +1,20 @@
 [
   {
-    "line": 334,
-    "sentence": "At least 32 of the 36 are among the 40 (three more are probable matches by title), and the rest of the 40 did not appear in those indexes.",
-    "interpretation": "The confirmed-link lower bound 32 and three residual supplied provisional flags regenerate independently as counts. The flags do not establish three further identities. Capture-recapture estimates and intervals condition on independent searches, comparable capture probabilities and a closed eligible population.",
+    "line": 364,
+    "sentence": "The second search, with wider terms, returned 3,135 records and 36 included studies, at least 32 of them among the 40.",
+    "interpretation": "32 exact metadata links regenerate; provisional identification and historical index coverage remain supplied evidence.",
     "scope": "supplied coding and conditional inference"
   },
   {
-    "line": 118,
+    "line": 119,
     "sentence": "Nor is it guessing by the sprinters.",
-    "interpretation": "The regenerated shape and matched-subgroup evidence supports a broad location shift. It does not identify its physical or behavioral cause, or exclude guessing in the censored lower tail.",
+    "interpretation": "Broad location-shift evidence does not identify the physical or behavioral cause. Shape non-rejection is not an equivalence test.",
     "scope": "interpretation beyond numeric regeneration"
   },
   {
-    "line": 118,
-    "sentence": "Guessing would add fast starts at one end of the distribution; a signal or a clock that runs early moves every start alike, and that is what the record shows.",
-    "interpretation": "Similar subgroup averages and a common-support permutation p-value of 0.953 do not establish an identical shift for every start. Non-rejection is not an equivalence test. These are interpretation limits, not failed numerical occurrences.",
-    "scope": "interpretation beyond numeric regeneration"
+    "line": 181,
+    "sentence": "The traces are timed from the start system's own reference.",
+    "interpretation": "No independent lane synchronization or physical clock identity is established by the supplied reference values.",
+    "scope": "hardware documentation and identification limit"
   }
 ]

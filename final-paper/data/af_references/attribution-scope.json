@@ -1,0 +1,143 @@
+{
+  "analysis": "attribution",
+  "quantities": 118363,
+  "passed": 118105,
+  "failed": 258,
+  "tables": [
+    {
+      "file": "attribution_calls_base-b.csv",
+      "seat_rows": 3075,
+      "stage_rows": 3075
+    },
+    {
+      "file": "automatic_crossings-b.csv",
+      "seat_rows": 7200,
+      "stage_rows": 7200
+    },
+    {
+      "file": "between_championship_distance.csv",
+      "seat_rows": 21,
+      "stage_rows": 21
+    },
+    {
+      "file": "CHECK-base.csv",
+      "seat_rows": 25,
+      "stage_rows": 25
+    },
+    {
+      "file": "CHECK-evaluator-base-b.csv",
+      "seat_rows": 25,
+      "stage_rows": 25
+    },
+    {
+      "file": "CHECK-validation-b.csv",
+      "seat_rows": 7,
+      "stage_rows": 7
+    },
+    {
+      "file": "crossings_base.csv",
+      "seat_rows": 30,
+      "stage_rows": 30
+    },
+    {
+      "file": "eugene_rho_thresholds.csv",
+      "seat_rows": 4,
+      "stage_rows": 4
+    },
+    {
+      "file": "frontier_base-b.csv",
+      "seat_rows": 75,
+      "stage_rows": 75
+    },
+    {
+      "file": "frontier_membership_summary-b.csv",
+      "seat_rows": 75,
+      "stage_rows": 75
+    },
+    {
+      "file": "half_shift_outdoor24.csv",
+      "seat_rows": 24,
+      "stage_rows": 24
+    },
+    {
+      "file": "half_shift_summary-b.csv",
+      "seat_rows": 1,
+      "stage_rows": 1
+    },
+    {
+      "file": "medal_base_check.csv",
+      "seat_rows": 186,
+      "stage_rows": 186
+    },
+    {
+      "file": "medal_share_per_final.csv",
+      "seat_rows": 1953,
+      "stage_rows": 1953
+    },
+    {
+      "file": "medal_share_summary.csv",
+      "seat_rows": 63,
+      "stage_rows": 63
+    },
+    {
+      "file": "minimax_sensitivity_summary.csv",
+      "seat_rows": 6,
+      "stage_rows": 6
+    },
+    {
+      "file": "published_thousandths_thresholds.csv",
+      "seat_rows": 3,
+      "stage_rows": 3
+    },
+    {
+      "file": "purpose_test_summary-b.csv",
+      "seat_rows": 12,
+      "stage_rows": 12
+    },
+    {
+      "file": "record_totals_summary.csv",
+      "seat_rows": 10,
+      "stage_rows": 10
+    },
+    {
+      "file": "regret_base.csv",
+      "seat_rows": 375,
+      "stage_rows": 375
+    },
+    {
+      "file": "robust_over_all_dials.csv",
+      "seat_rows": 75,
+      "stage_rows": 75
+    },
+    {
+      "file": "rule_order_changes-b.csv",
+      "seat_rows": 116,
+      "stage_rows": 116
+    },
+    {
+      "file": "slow_line_counts-b.csv",
+      "seat_rows": 65,
+      "stage_rows": 65
+    },
+    {
+      "file": "slow_line_totals.csv",
+      "seat_rows": 5,
+      "stage_rows": 5
+    },
+    {
+      "file": "targeted_review_invariant.csv",
+      "seat_rows": 1,
+      "stage_rows": 1
+    },
+    {
+      "file": "verified_threshold_summary-b.csv",
+      "seat_rows": 2400,
+      "stage_rows": 2400
+    },
+    {
+      "file": "winner_share_thresholds-c.csv",
+      "seat_rows": 9,
+      "stage_rows": 9
+    }
+  ]
+}

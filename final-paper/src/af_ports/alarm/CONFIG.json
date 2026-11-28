@@ -1,0 +1,74 @@
+{
+  "row_id": "CFG001",
+  "replications": 20000,
+  "seed": 20261128,
+  "rng": "PCG64DXSM; SeedSequence([seed, scheme_index, line_index])",
+  "numba_threads": 8,
+  "minimum_starts": [
+    15,
+    25,
+    40,
+    60
+  ],
+  "thresholds_ms": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "confidence_levels": [
+    0.95,
+    0.99
+  ],
+  "shifts_ms": [
+    0,
+    -2.5,
+    2.5,
+    -5,
+    5,
+    -7.5,
+    7.5,
+    -10,
+    10,
+    -15,
+    15,
+    -20,
+    20,
+    -30,
+    30
+  ],
+  "championships": [
+    "WCH2017",
+    "WCH2019",
+    "OG2020",
+    "WCH2022",
+    "WCH2023",
+    "WIC2024",
+    "OG2024",
+    "WIC2025",
+    "WCH2025"
+  ],
+  "training": [
+    "WCH2017",
+    "WCH2019",
+    "OG2020",
+    "WCH2022"
+  ],
+  "test": [
+    "WCH2023",
+    "WIC2024",
+    "OG2024",
+    "WIC2025",
+    "WCH2025"
+  ],
+  "schemes": [
+    "own_permutation",
+    "pooled_whole_race"
+  ],
+  "family_alpha": 0.05,
+  "monte_carlo_interval": 0.95,
+  "pooled_design": "Sample donor whole-race blocks with replacement, matching exactly the target returning-start count. Center every donor line at its full-meet median first. Recenter the target-design mixture by its weighted median if matching alters its median; record the centering constant. No truncation or invented returning starts.",
+  "calibrated_criterion": "Every championship under both schemes has a 95% exact binomial upper bound <= 0.05. Also publish weaker point-estimate eligibility and mean-only eligibility.",
+  "best_criterion": "Among conservatively eligible settings maximize the minimum of four championship-equal day-one detection averages for shifts -15,+15,-20,+20 over both schemes; tie: smaller worst null upper bound, then larger N, larger T, higher confidence.",
+  "selection_criterion": "Training-only error calibration, then no newly flagged legal starts, most Eugene clearances, largest T, largest N, higher confidence; also evaluate separate fixed-confidence families. The calibration generators still use all nine lines as required, so pooled generator provenance is disclosed and is not claimed to be a pristine prospective validation."
+}

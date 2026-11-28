@@ -1,0 +1,10 @@
+import os
+from pathlib import Path
+from attrib_core_a import *
+r=read(ROOT/'worst_case_regret-b.csv');rows=[]
+for (scope,rule),g in r.groupby(['scope','rule'],sort=False):
+ z=g.loc[g.worst_regret_operational.idxmax()];u=g.loc[g.worst_E.idxmax()]
+ rows.append(dict(scope=scope,rule=rule,actionable=bool(z.actionable),maximum_regret_over_all_dials=float(z.worst_regret_operational),source_regret_row=z.row_id,regret_early=z.early,regret_sd=z.sd,regret_a=z.a,regret_w=z.w,regret_kappa=z.kappa,regret_rho=z.rho_worst_regret,maximum_E_over_all_dials=float(u.worst_E),source_E_row=u.row_id))
+df=pd.DataFrame(rows);minimum=df[df.actionable].groupby('scope').maximum_regret_over_all_dials.min().rename('minimum_operational_worst_regret');df=df.join(minimum,on='scope');df['minimax_over_all_dials']=df.actionable&(df.maximum_regret_over_all_dials<=df.minimum_operational_worst_regret+1e-10);df.insert(0,'row_id',[f'Z{i+1:04d}' for i in range(len(df))]);save('robust_over_all_dials.csv',df)
+js('scenario_manifest.json',dict(base=dict(standard='P or L as labelled',early='uniform20',early_deficit_ms=[0,20],accuracy_sd_ms=2,review_settlement_a=1,wrong_settled_fraction_w=0,kappa=.5),current_limit_ms=100,rho_min=-.5,rho_max=1.5,rho_step=.05,rho_robust_interval=[0,1],record_only_line_count=26,outdoor_line_count=24,model_championships=9,record_championships=18,medal_straight_finals=31,medal_draws_per_final=262144,bootstrap_replays=5000,random_seed=20261126,test_review_band_SD=2,normal_quadrature_order=32,normal_integration_range_SD=[-10,10],threshold_h_grid_ms=.25,early_shapes=['uniform20','uniform10','rising20','exponential5_cut20'],a=[0,.5,.75,.9,1],w=[0,.1,.25],test_sd_ms=[1,2,3,5],kappa=[.05,.2,.5,1,2],E='W+MR+kappa*M',review_cost='V reported separately, not priced into E',no_opposition='rho>=0, eps>=0, rho+eps<=1',normal_range_missing_probability_upper_bound=1.6e-23))
+progress('robust-choice','Separated uncertainty about rho alone from uncertainty about all scenario assumptions: computed worst regret over every tested early, accuracy, review and prevalence setting, retaining the exact worst scenario and source row for every rule.')

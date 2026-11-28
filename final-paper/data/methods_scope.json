@@ -1,8 +1,8 @@
 {
-  "paper_sha256": "a7c86440c88fe7624f524106e2e1395878ebb335d2b10305c8b21b517a84fdcc",
+  "paper_sha256": "bad2a3ba2bc8e5a3d84813b6b38199b41641e83d5c1090ccef622e9588ceed7e",
   "section_2_8_sentence": "The tests of the hold effect, the limits, the guard band and the literature audit were written down before they were run.",
   "table_a1_larger": {
-    "row_text": "| Gap between worst and typical championship, current rule | 48-fold | 27 to 74 | larger | | | |",
+    "row_text": "| Gap between worst and typical championship, current rule | 48-fold | 27 to 74 | larger | | |",
     "column_header": "Other distribution shapes (lognormal, Wald)",
     "cell_text": "larger",
     "printed_reference": 48,
@@ -19,5 +19,14 @@
     "scope": "Manuscript enumeration and executed-output correspondence; not independent proof of protocol timing.",
     "audit_role": "Archived documentary statement check retained with its saved manuscript hash."
   },
-  "paper_role": "Final text with exact wording and sentence splits; all numeric/reference positions pinned to this manuscript hash."
+  "paper_role": "Final short text PAPER-V5-L1-bd-e.md; six exact wording replacements against the cold-tested text.",
+  "supplement_sha256": "f2562e0d07a8306842985402132b92556c4664eda67328c677541bf46be9164f",
+  "supplement_source": "PAPER-V5-L1-bc-g.md",
+  "table_renumbering": {
+    "old_2": "removed to supplement",
+    "old_3": "2",
+    "old_4": "3",
+    "old_5": "4",
+    "A1": "SUPPLEMENT.md only"
+  }
 }

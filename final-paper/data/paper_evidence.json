@@ -1,0 +1,4802 @@
+{
+  "af2.preview.4": {
+    "metric": "reading_seconds_99",
+    "formula": "identity",
+    "source": "starts.csv#recorded-near-limit",
+    "stage": "baseline",
+    "token": "0.099"
+  },
+  "af2.preview.5": {
+    "metric": "valid",
+    "formula": "identity",
+    "source": "starts.csv#ruling=valid",
+    "stage": "baseline",
+    "token": "6,408"
+  },
+  "af2.preview.6": {
+    "metric": "championships",
+    "formula": "identity",
+    "source": "starts.csv",
+    "stage": "baseline",
+    "token": "18"
+  },
+  "af2.preview.7": {
+    "metric": "model.offset_range_ms",
+    "formula": "identity",
+    "source": "model.json#model.offset_range_ms",
+    "stage": "baseline",
+    "token": "34"
+  },
+  "af2.preview.9": {
+    "metric": "extreme_pair_n_athletes",
+    "formula": "identity",
+    "source": "pair_summary_sorted_b.csv#largest-offset-pair",
+    "stage": "baseline",
+    "token": "87"
+  },
+  "af2.preview.10": {
+    "metric": "athletes.histogram.median_fast",
+    "formula": "identity",
+    "source": "summary_c.json#athletes.histogram.median_fast",
+    "stage": "baseline",
+    "token": "137"
+  },
+  "af2.preview.12": {
+    "metric": "athletes.histogram.median_slow",
+    "formula": "identity",
+    "source": "summary_c.json#athletes.histogram.median_slow",
+    "stage": "baseline",
+    "token": "171"
+  },
+  "af2.preview.14": {
+    "metric": "pairs.pairs_majority_faster",
+    "formula": "identity",
+    "source": "headline_b.json#pairs.pairs_majority_faster",
+    "stage": "baseline",
+    "token": "26"
+  },
+  "af2.preview.15": {
+    "metric": "pairs.n_pairs",
+    "formula": "identity",
+    "source": "headline_b.json#pairs.n_pairs",
+    "stage": "baseline",
+    "token": "29"
+  },
+  "af2.preview.17": {
+    "metric": "lane_race_centered_b",
+    "formula": "identity",
+    "source": "tokyo_slopes_by_day_event.csv",
+    "stage": "baseline",
+    "token": "3.8"
+  },
+  "af2.preview.20": {
+    "metric": "limit_min",
+    "formula": "limit_min",
+    "source": "mens_limits.csv",
+    "stage": "baseline",
+    "token": "93"
+  },
+  "af2.preview.22": {
+    "metric": "limit_max",
+    "formula": "value",
+    "source": "mens_limits.csv",
+    "stage": "baseline",
+    "token": "124"
+  },
+  "af2.preview.23": {
+    "metric": "evidence.count.all.per1000",
+    "formula": "identity",
+    "source": "WCH2022",
+    "stage": "baseline",
+    "token": "18"
+  },
+  "af2.preview.25": {
+    "metric": "check_c-b.csv#C_settings/donor_championships",
+    "formula": "identity",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "seventeen"
+  },
+  "af2.preview.27": {
+    "metric": "evidence.count.all.model_donor_mix_per1000",
+    "formula": "identity",
+    "source": "model_donor_mix_per1000",
+    "stage": "baseline",
+    "token": "14"
+  },
+  "af2.preview.28": {
+    "metric": "shape_exgauss_probability_ratio",
+    "formula": "identity",
+    "source": "shape_summary.csv#exgauss",
+    "stage": "baseline",
+    "token": "48"
+  },
+  "af2.preview.32": {
+    "metric": "hold.pooled.r",
+    "formula": "value",
+    "source": "hold.json#hold.pooled.r",
+    "stage": "baseline",
+    "token": "0.22"
+  },
+  "af2.preview.33": {
+    "metric": "hold.centred.r",
+    "formula": "hold.centred.r",
+    "source": "hold.json#hold.centred.r",
+    "stage": "baseline",
+    "token": "0.04"
+  },
+  "af2.preview.40": {
+    "metric": "medal-margin threshold 20ms",
+    "formula": "medal-margin threshold 20ms",
+    "source": "metrics.csv",
+    "stage": "derived",
+    "token": "0.02"
+  },
+  "af2.preview.41": {
+    "metric": "margins.any_medal.20",
+    "formula": "margins.any_medal.20",
+    "source": "20",
+    "stage": "derived",
+    "token": "20"
+  },
+  "af2.preview.42": {
+    "metric": "medals_straight_finals",
+    "formula": "medals_straight_finals",
+    "source": "facts.json#straight_finals",
+    "stage": "derived",
+    "token": "31"
+  },
+  "af2.preview.43": {
+    "metric": "medals_outdoor_championships",
+    "formula": "medals_outdoor_championships",
+    "source": "facts.json#outdoor_championships",
+    "stage": "derived",
+    "token": "eight"
+  },
+  "af2.preview.45": {
+    "metric": "medals_3_8_det_winner",
+    "formula": "medals_3_8_det_winner",
+    "source": "summary.csv#3.8",
+    "stage": "derived",
+    "token": "three"
+  },
+  "af2.preview.51": {
+    "metric": "lead-table-c.csv#R000006/six_shifted_detected",
+    "formula": "value",
+    "source": "lead-table-c.csv",
+    "stage": "alarm",
+    "token": "six"
+  },
+  "af2.preview.60": {
+    "metric": "record_L_cleared",
+    "formula": "identity",
+    "source": "recorded-FS-no-longer-flagged",
+    "stage": "baseline",
+    "token": "three"
+  },
+  "af2.preview.61": {
+    "metric": "fs_near",
+    "formula": "identity",
+    "source": "starts.csv#recorded-false-starts",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.62": {
+    "metric": "alarm_grid_max_legal_flags",
+    "formula": "identity",
+    "source": "alarm_grid.csv",
+    "stage": "baseline",
+    "token": "no"
+  },
+  "af2.preview.63": {
+    "metric": "prospective_history_count",
+    "formula": "identity",
+    "source": "timeline.csv#history-championships",
+    "stage": "baseline",
+    "token": "nine"
+  },
+  "af2.preview.66": {
+    "metric": "nine_current_wrong_all_reviews",
+    "formula": "identity",
+    "source": "model_scoreboard.csv#current",
+    "stage": "baseline",
+    "token": "0.87"
+  },
+  "af2.preview.67": {
+    "metric": "nine_guard_wrong_all_reviews",
+    "formula": "identity",
+    "source": "model_scoreboard.csv#guard",
+    "stage": "baseline",
+    "token": "0.03"
+  },
+  "af2.preview.68": {
+    "metric": "nine_guard_early_all_reviews_pct",
+    "formula": "identity",
+    "source": "model_scoreboard.csv#guard",
+    "stage": "baseline",
+    "token": "two"
+  },
+  "af2.preview.72": {
+    "metric": "wind_all.ALL.changed_final_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "13"
+  },
+  "af2.preview.73": {
+    "metric": "wind_all.ALL.final_time_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "89"
+  },
+  "af2.preview.74": {
+    "metric": "new.variant.published_half.final_places_changed",
+    "formula": "identity",
+    "source": "sensitivity.csv#published_half",
+    "stage": "baseline",
+    "token": "seven"
+  },
+  "af2.preview.77": {
+    "metric": "research.naive_percent",
+    "formula": "identity",
+    "source": "summary.json#naive_percent",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.100": {
+    "metric": "medals_3_8_det_winner",
+    "formula": "identity",
+    "source": "summary.csv#3.8",
+    "stage": "baseline",
+    "token": "three"
+  },
+  "af2.preview.101": {
+    "metric": "medals_straight_finals",
+    "formula": "identity",
+    "source": "facts.json#straight_finals",
+    "stage": "baseline",
+    "token": "31"
+  },
+  "af2.preview.108": {
+    "metric": "record_L_cleared",
+    "formula": "identity",
+    "source": "recorded-FS-no-longer-flagged",
+    "stage": "baseline",
+    "token": "three"
+  },
+  "af2.preview.109": {
+    "metric": "fs_near",
+    "formula": "identity",
+    "source": "starts.csv#recorded-false-starts",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.110": {
+    "metric": "record_L_new_legal_flags",
+    "formula": "identity",
+    "source": "new-legal-flags",
+    "stage": "baseline",
+    "token": "no"
+  },
+  "af2.preview.111": {
+    "metric": "prospective_history_count",
+    "formula": "identity",
+    "source": "timeline.csv#history-championships",
+    "stage": "baseline",
+    "token": "nine"
+  },
+  "af2.preview.112": {
+    "metric": "replay.selected_future.alarm_lines",
+    "formula": "identity",
+    "source": "line_detection.csv#selected_future",
+    "stage": "baseline",
+    "token": "2"
+  },
+  "af2.preview.113": {
+    "metric": "replay.selected_future.lines",
+    "formula": "identity",
+    "source": "line_detection.csv#selected_future",
+    "stage": "baseline",
+    "token": "11"
+  },
+  "af2.preview.114": {
+    "metric": "replay.selected_future.beyond10",
+    "formula": "identity",
+    "source": "line_detection.csv#selected_future",
+    "stage": "baseline",
+    "token": "two"
+  },
+  "af2.preview.121": {
+    "metric": "wind_all.ALL.changed_final_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "13"
+  },
+  "af2.preview.122": {
+    "metric": "wind_all.ALL.final_time_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "89"
+  },
+  "af2.preview.123": {
+    "metric": "new.variant.final_places_min",
+    "formula": "identity",
+    "source": "intersection.json#final_places_min",
+    "stage": "baseline",
+    "token": "7"
+  },
+  "af2.preview.124": {
+    "metric": "new.variant.final_places_max",
+    "formula": "identity",
+    "source": "intersection.json#final_places_max",
+    "stage": "baseline",
+    "token": "15"
+  },
+  "af2.preview.131": {
+    "metric": "check_b.csv#B_settings/championships",
+    "formula": "value",
+    "source": "check_b.csv",
+    "stage": "statistics",
+    "token": "ten"
+  },
+  "af2.preview.132": {
+    "metric": "check_a-b.csv#A_pair_excluded/pairs",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "29"
+  },
+  "af2.preview.133": {
+    "metric": "check_a-b.csv#A_pair_excluded/agreeing_pairs",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "26"
+  },
+  "af2.preview.134": {
+    "metric": "check_a-b.csv#A_pair_excluded/pairs",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "29"
+  },
+  "af2.preview.135": {
+    "metric": "percent.pair_majority",
+    "formula": "identity",
+    "source": " pairs.n_pairs",
+    "stage": "baseline",
+    "token": "90%"
+  },
+  "af2.preview.137": {
+    "metric": "slope.slope",
+    "formula": "identity",
+    "source": "slope_stats_b.json#slope.slope",
+    "stage": "baseline",
+    "token": "1.00"
+  },
+  "af2.preview.138": {
+    "metric": "slope.r",
+    "formula": "identity",
+    "source": "slope_stats_b.json#slope.r",
+    "stage": "baseline",
+    "token": "0.97"
+  },
+  "af2.preview.141": {
+    "metric": "check_a-b.csv#A_pair_excluded/slope",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "0.91"
+  },
+  "af2.preview.142": {
+    "metric": "check_a-b.csv#A_pair_excluded/correlation",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "0.94"
+  },
+  "af2.preview.143": {
+    "metric": "check_a-b.csv#A_pair_excluded/agreeing_pairs",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "26"
+  },
+  "af2.preview.144": {
+    "metric": "check_a-b.csv#A_pair_excluded/pairs",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "29"
+  },
+  "af2.preview.146": {
+    "metric": "check_a-b.csv#A_pair_excluded/pairs",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "29"
+  },
+  "af2.preview.147": {
+    "metric": "check_b.csv#B_settings/championships",
+    "formula": "value",
+    "source": "check_b.csv",
+    "stage": "statistics",
+    "token": "ten"
+  },
+  "af2.preview.149": {
+    "metric": "check_b.csv#B_settings/championships",
+    "formula": "value",
+    "source": "check_b.csv",
+    "stage": "statistics",
+    "token": "ten"
+  },
+  "af2.preview.150": {
+    "metric": "check_b.csv#B_loo_range/correlation_low",
+    "formula": "value",
+    "source": "check_b.csv",
+    "stage": "statistics",
+    "token": "0.93"
+  },
+  "af2.preview.151": {
+    "metric": "check_b.csv#B_loo_range/correlation_high",
+    "formula": "value",
+    "source": "check_b.csv",
+    "stage": "statistics",
+    "token": "0.97"
+  },
+  "af2.preview.152": {
+    "metric": "check_b.csv#B_settings/draws",
+    "formula": "value",
+    "source": "check_b.csv",
+    "stage": "statistics",
+    "token": "20,000"
+  },
+  "af2.preview.155": {
+    "metric": "extreme_recency_years",
+    "formula": "identity",
+    "source": "offsets.csv#extreme-championship-years",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.158": {
+    "metric": "median_WCH2022",
+    "formula": "identity",
+    "source": "timeline_stats.csv#WCH2022",
+    "stage": "baseline",
+    "token": "136"
+  },
+  "af2.preview.159": {
+    "metric": "median_WCH2023",
+    "formula": "identity",
+    "source": "timeline_stats.csv#WCH2023",
+    "stage": "baseline",
+    "token": "156"
+  },
+  "af2.preview.160": {
+    "metric": "median_WCH2025",
+    "formula": "identity",
+    "source": "timeline_stats.csv#WCH2025",
+    "stage": "baseline",
+    "token": "173"
+  },
+  "af2.preview.163": {
+    "metric": "margins.bronze_fourth.n",
+    "formula": "identity",
+    "source": "summary_d.json#margins.bronze_fourth.n",
+    "stage": "baseline",
+    "token": "48"
+  },
+  "af2.preview.165": {
+    "metric": "margins.bronze_fourth.median",
+    "formula": "identity",
+    "source": "summary_d.json#margins.bronze_fourth.median",
+    "stage": "baseline",
+    "token": "40"
+  },
+  "af2.preview.177": {
+    "metric": "limit_min",
+    "formula": "identity",
+    "source": "mens_limits.csv",
+    "stage": "baseline",
+    "token": "93"
+  },
+  "af2.preview.179": {
+    "metric": "limit_max",
+    "formula": "identity",
+    "source": "mens_limits.csv",
+    "stage": "baseline",
+    "token": "124"
+  },
+  "af2.preview.181": {
+    "metric": "count_other_champs",
+    "formula": "identity",
+    "source": "starts.csv#excluding-two-extremes",
+    "stage": "baseline",
+    "token": "sixteen"
+  },
+  "af2.preview.186": {
+    "metric": "evidence.count.all.threshold_ms",
+    "formula": "identity",
+    "source": "WCH2022",
+    "stage": "baseline",
+    "token": "118"
+  },
+  "af2.preview.187": {
+    "metric": "new.near.other_championships",
+    "formula": "identity",
+    "source": "championships",
+    "stage": "baseline",
+    "token": "seventeen"
+  },
+  "af2.preview.188": {
+    "metric": "evidence.count.all.hits",
+    "formula": "identity",
+    "source": "WCH2022",
+    "stage": "baseline",
+    "token": "108"
+  },
+  "af2.preview.189": {
+    "metric": "evidence.count.all.starts",
+    "formula": "identity",
+    "source": "WCH2022",
+    "stage": "baseline",
+    "token": "5,921"
+  },
+  "af2.preview.193": {
+    "metric": "evidence.count.all.ci_low_per1000",
+    "formula": "identity",
+    "source": "WCH2022",
+    "stage": "baseline",
+    "token": "14"
+  },
+  "af2.preview.194": {
+    "metric": "evidence.count.all.ci_high_per1000",
+    "formula": "identity",
+    "source": "WCH2022",
+    "stage": "baseline",
+    "token": "23"
+  },
+  "af2.preview.196": {
+    "metric": "check_c-b.csv#C_median_offset/lb_low_per1000",
+    "formula": "value",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "15"
+  },
+  "af2.preview.197": {
+    "metric": "check_c-b.csv#C_median_offset/lb_high_per1000",
+    "formula": "value",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "24"
+  },
+  "af2.preview.202": {
+    "metric": "evidence.count.all.model_donor_mix_per1000",
+    "formula": "identity",
+    "source": "model_donor_mix_per1000",
+    "stage": "baseline",
+    "token": "14"
+  },
+  "af2.preview.205": {
+    "metric": "shape_exgauss_Eugene_per1000",
+    "formula": "identity",
+    "source": "shape_summary.csv#exgauss",
+    "stage": "baseline",
+    "token": "13.8"
+  },
+  "af2.preview.207": {
+    "metric": "shape_exgauss_median_per1000",
+    "formula": "identity",
+    "source": "shape_summary.csv#exgauss",
+    "stage": "baseline",
+    "token": "0.29"
+  },
+  "af2.preview.209": {
+    "metric": "shape_exgauss_probability_ratio",
+    "formula": "identity",
+    "source": "shape_summary.csv#exgauss",
+    "stage": "baseline",
+    "token": "48"
+  },
+  "af2.preview.212": {
+    "metric": "search.original_included",
+    "formula": "identity",
+    "source": "summary.json#original_included",
+    "stage": "baseline",
+    "token": "40"
+  },
+  "af2.preview.213": {
+    "metric": "literature.exposed",
+    "formula": "identity",
+    "source": "audit_summary.json#literature.exposed",
+    "stage": "baseline",
+    "token": "28"
+  },
+  "af2.preview.218": {
+    "metric": "literature.exposed",
+    "formula": "identity",
+    "source": "audit_summary.json#literature.exposed",
+    "stage": "baseline",
+    "token": "28"
+  },
+  "af2.preview.219": {
+    "metric": "search.original_included",
+    "formula": "identity",
+    "source": "summary.json#original_included",
+    "stage": "baseline",
+    "token": "40"
+  },
+  "af2.preview.220": {
+    "metric": "search.original_records",
+    "formula": "identity",
+    "source": "summary.json#original_records",
+    "stage": "baseline",
+    "token": "558"
+  },
+  "af2.preview.222": {
+    "metric": "search.records",
+    "formula": "identity",
+    "source": "summary.json#records",
+    "stage": "baseline",
+    "token": "3,135"
+  },
+  "af2.preview.223": {
+    "metric": "search.included",
+    "formula": "identity",
+    "source": "summary.json#included",
+    "stage": "baseline",
+    "token": "36"
+  },
+  "af2.preview.224": {
+    "metric": "search.original_exact_links",
+    "formula": "identity",
+    "source": "summary.json#original_exact_links",
+    "stage": "baseline",
+    "token": "32"
+  },
+  "af2.preview.225": {
+    "metric": "search.original_included",
+    "formula": "identity",
+    "source": "summary.json#original_included",
+    "stage": "baseline",
+    "token": "40"
+  },
+  "af2.preview.232": {
+    "metric": "noise_1",
+    "formula": "identity",
+    "source": "noise_curve.csv",
+    "stage": "baseline",
+    "token": "26"
+  },
+  "af2.preview.234": {
+    "metric": "noise_2",
+    "formula": "identity",
+    "source": "noise_curve.csv",
+    "stage": "baseline",
+    "token": "18"
+  },
+  "af2.preview.236": {
+    "metric": "noise_9",
+    "formula": "identity",
+    "source": "noise_curve.csv",
+    "stage": "baseline",
+    "token": "9"
+  },
+  "af2.preview.238": {
+    "metric": "research.checked_percent",
+    "formula": "identity",
+    "source": "summary.json#checked_percent",
+    "stage": "baseline",
+    "token": "once"
+  },
+  "af2.preview.240": {
+    "metric": "research.naive_percent",
+    "formula": "identity",
+    "source": "summary.json#naive_percent",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.243": {
+    "metric": "robustness.results.baseline.near_Eugene",
+    "formula": "identity",
+    "source": "SUMMARY-e.json#robustness.results.baseline.near_Eugene",
+    "stage": "baseline",
+    "token": "5.1"
+  },
+  "af2.preview.244": {
+    "metric": "robustness.results.baseline.near_other11",
+    "formula": "identity",
+    "source": "SUMMARY-e.json#robustness.results.baseline.near_other11",
+    "stage": "baseline",
+    "token": "1.8"
+  },
+  "af2.preview.245": {
+    "metric": "count_other_era_champs",
+    "formula": "identity",
+    "source": "starts.csv#other-era-championships",
+    "stage": "baseline",
+    "token": "eleven"
+  },
+  "af2.preview.246": {
+    "metric": "fs_near",
+    "formula": "identity",
+    "source": "starts.csv#recorded-false-starts",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.247": {
+    "metric": "fs_79_99_other",
+    "formula": "identity",
+    "source": "starts.csv#recorded-false-starts",
+    "stage": "baseline",
+    "token": "none"
+  },
+  "af2.preview.248": {
+    "metric": "policy_2010_onward_12_current_legitimate_finalists_flagged",
+    "formula": "identity",
+    "source": "current",
+    "stage": "baseline",
+    "token": "1.5"
+  },
+  "af2.preview.249": {
+    "metric": "policy_2010_onward_12_current_legitimate_semifinalists_flagged",
+    "formula": "identity",
+    "source": "current",
+    "stage": "baseline",
+    "token": "2.8"
+  },
+  "af2.preview.250": {
+    "metric": "era_champs",
+    "formula": "identity",
+    "source": "starts.csv#recorded-false-starts",
+    "stage": "baseline",
+    "token": "twelve"
+  },
+  "af2.preview.251": {
+    "metric": "near_round_F",
+    "formula": "identity",
+    "source": "starts.csv#near-limit-round",
+    "stage": "baseline",
+    "token": "one"
+  },
+  "af2.preview.252": {
+    "metric": "near_round_SF",
+    "formula": "identity",
+    "source": "starts.csv#near-limit-round",
+    "stage": "baseline",
+    "token": "two"
+  },
+  "af2.preview.253": {
+    "metric": "evidence.split.recorded_final_semifinal_max_below_limit_ms",
+    "formula": "identity",
+    "source": "probabilities.csv#recorded_final_semifinal_max_below_limit_ms",
+    "stage": "baseline",
+    "token": "7"
+  },
+  "af2.preview.254": {
+    "metric": "fs_near",
+    "formula": "identity",
+    "source": "starts.csv#recorded-false-starts",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.255": {
+    "metric": "near_round_F",
+    "formula": "identity",
+    "source": "starts.csv#near-limit-round",
+    "stage": "baseline",
+    "token": "one"
+  },
+  "af2.preview.257": {
+    "metric": "concentration_one_in",
+    "formula": "identity",
+    "source": "starts.csv#equal-risk-allocation-without-replacement",
+    "stage": "baseline",
+    "token": "1,100"
+  },
+  "af2.preview.258": {
+    "metric": "evidence.split.recorded_Eugene",
+    "formula": "identity",
+    "source": "probabilities.csv#recorded_Eugene",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.259": {
+    "metric": "evidence.split.recorded_Eugene",
+    "formula": "identity",
+    "source": "probabilities.csv#recorded_Eugene",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.260": {
+    "metric": "evidence.split.recorded_other11",
+    "formula": "identity",
+    "source": "probabilities.csv#recorded_other11",
+    "stage": "baseline",
+    "token": "none"
+  },
+  "af2.preview.261": {
+    "metric": "evidence.split.other11_slots",
+    "formula": "identity",
+    "source": "probabilities.csv#other11_slots",
+    "stage": "baseline",
+    "token": "4,760"
+  },
+  "af2.preview.262": {
+    "metric": "evidence.split.other_championships",
+    "formula": "identity",
+    "source": "probabilities.csv#other_championships",
+    "stage": "baseline",
+    "token": "eleven"
+  },
+  "af2.preview.263": {
+    "metric": "evidence.split.joint_ratio",
+    "formula": "identity",
+    "source": "probabilities.csv#joint_ratio",
+    "stage": "baseline",
+    "token": "15,000"
+  },
+  "af2.preview.268": {
+    "metric": "lane_within_athlete_b",
+    "formula": "identity",
+    "source": "tokyo_slopes_by_day_event.csv",
+    "stage": "baseline",
+    "token": "3.8"
+  },
+  "af2.preview.270": {
+    "metric": "lane_race_centered_lo_cluster",
+    "formula": "identity",
+    "source": "tokyo_slopes_by_day_event.csv",
+    "stage": "baseline",
+    "token": "2.5"
+  },
+  "af2.preview.271": {
+    "metric": "lane_race_centered_hi_cluster",
+    "formula": "identity",
+    "source": "tokyo_slopes_by_day_event.csv",
+    "stage": "baseline",
+    "token": "5.2"
+  },
+  "af2.preview.273": {
+    "metric": "lane9_vs2to4",
+    "formula": "identity",
+    "source": "lane_profiles.csv#race-adjusted",
+    "stage": "baseline",
+    "token": "28"
+  },
+  "af2.preview.277": {
+    "metric": "lane_within_athlete_b",
+    "formula": "identity",
+    "source": "tokyo_slopes_by_day_event.csv",
+    "stage": "baseline",
+    "token": "3.8"
+  },
+  "af2.preview.278": {
+    "metric": "lane_days",
+    "formula": "identity",
+    "source": "#Tokyo-100m-line-dates",
+    "stage": "baseline",
+    "token": "three"
+  },
+  "af2.preview.279": {
+    "metric": "scan_lines",
+    "formula": "identity",
+    "source": "source_family_scan.csv",
+    "stage": "baseline",
+    "token": "26"
+  },
+  "af2.preview.280": {
+    "metric": "scan_significant",
+    "formula": "identity",
+    "source": "source_family_scan.csv",
+    "stage": "baseline",
+    "token": "one"
+  },
+  "af2.preview.281": {
+    "metric": "lane_p_holm",
+    "formula": "identity",
+    "source": "source_family_scan.csv",
+    "stage": "baseline",
+    "token": "0.007"
+  },
+  "af2.preview.282": {
+    "metric": "scan_lines",
+    "formula": "identity",
+    "source": "source_family_scan.csv",
+    "stage": "baseline",
+    "token": "26"
+  },
+  "af2.preview.284": {
+    "metric": "part3_controlled_slopes-v02.csv#2/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "4.1"
+  },
+  "af2.preview.285": {
+    "metric": "part3_controlled_slopes-v02.csv#8/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "3.4"
+  },
+  "af2.preview.286": {
+    "metric": "part3_controlled_slopes-v02.csv#7/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "4.6"
+  },
+  "af2.preview.287": {
+    "metric": "part3_controlled_slopes-v02.csv#9/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "3.3"
+  },
+  "af2.preview.289": {
+    "metric": "part3_controlled_slopes-v02.csv#11/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "4.5"
+  },
+  "af2.preview.290": {
+    "metric": "part3_controlled_slopes-v02.csv#12/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "4.5"
+  },
+  "af2.preview.291": {
+    "metric": "part3_controlled_slopes-v02.csv#13/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "3.4"
+  },
+  "af2.preview.292": {
+    "metric": "onset_lane_slope",
+    "formula": "identity",
+    "source": "force_trace_slopes.csv",
+    "stage": "baseline",
+    "token": "3.6"
+  },
+  "af2.preview.293": {
+    "metric": "onset_WCH2022",
+    "formula": "identity",
+    "source": "force_trace_medians_and_intervals.csv",
+    "stage": "baseline",
+    "token": "141"
+  },
+  "af2.preview.294": {
+    "metric": "onset_WCH2025",
+    "formula": "identity",
+    "source": "force_trace_medians_and_intervals.csv",
+    "stage": "baseline",
+    "token": "176"
+  },
+  "af2.preview.296": {
+    "metric": "sound_lane_ms",
+    "formula": "identity",
+    "source": "s",
+    "stage": "baseline",
+    "token": "3.6"
+  },
+  "af2.preview.301": {
+    "metric": "part2_segment_slopes-v01.csv#2/b",
+    "formula": "value",
+    "source": "part2_segment_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "5.3"
+  },
+  "af2.preview.305": {
+    "metric": "part2_segment_slopes-v01.csv#2/lo",
+    "formula": "value",
+    "source": "part2_segment_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "2.4"
+  },
+  "af2.preview.306": {
+    "metric": "part2_segment_slopes-v01.csv#2/hi",
+    "formula": "value",
+    "source": "part2_segment_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "8.2"
+  },
+  "af2.preview.308": {
+    "metric": "part1_predictions-v01.csv#2/predicted_b",
+    "formula": "value",
+    "source": "part1_predictions-v01.csv",
+    "stage": "lane_validation",
+    "token": "1.1"
+  },
+  "af2.preview.310": {
+    "metric": "part1_predictions-v01.csv#3/predicted_b",
+    "formula": "value",
+    "source": "part1_predictions-v01.csv",
+    "stage": "lane_validation",
+    "token": "-0.3"
+  },
+  "af2.preview.312": {
+    "metric": "part1_observed_slopes-v01.csv#2/b",
+    "formula": "value",
+    "source": "part1_observed_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "1.1"
+  },
+  "af2.preview.313": {
+    "metric": "part1_observed_slopes-v01.csv#3/b",
+    "formula": "value",
+    "source": "part1_observed_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "-0.5"
+  },
+  "af2.preview.317": {
+    "metric": "part1_observed_slopes-v01.csv#2/n",
+    "formula": "value",
+    "source": "part1_observed_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "72"
+  },
+  "af2.preview.318": {
+    "metric": "part1_observed_slopes-v01.csv#3/n",
+    "formula": "value",
+    "source": "part1_observed_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "162"
+  },
+  "af2.preview.329": {
+    "metric": "speed.M.mean_individual_speed_mps",
+    "formula": "identity",
+    "source": "mean_individual_speed_mps",
+    "stage": "baseline",
+    "token": "11.2"
+  },
+  "af2.preview.332": {
+    "metric": "speed.M.cm_10ms",
+    "formula": "identity",
+    "source": " mean split times delay",
+    "stage": "baseline",
+    "token": "11"
+  },
+  "af2.preview.339": {
+    "metric": "lane_days",
+    "formula": "identity",
+    "source": "#Tokyo-100m-line-dates",
+    "stage": "baseline",
+    "token": "three"
+  },
+  "af2.preview.341": {
+    "metric": "replay.Tokyo200.lane_slope",
+    "formula": "identity",
+    "source": "b",
+    "stage": "baseline",
+    "token": "-0.5"
+  },
+  "af2.preview.343": {
+    "metric": "replay.Tokyo200.lane_low",
+    "formula": "identity",
+    "source": "lo_cluster",
+    "stage": "baseline",
+    "token": "-1.9"
+  },
+  "af2.preview.344": {
+    "metric": "replay.Tokyo200.lane_high",
+    "formula": "identity",
+    "source": "hi_cluster",
+    "stage": "baseline",
+    "token": "0.9"
+  },
+  "af2.preview.347": {
+    "metric": "part4_finishing_headlines-v02.csv#1/b",
+    "formula": "value",
+    "source": "part4_finishing_headlines-v02.csv",
+    "stage": "lane_validation",
+    "token": "4.8"
+  },
+  "af2.preview.348": {
+    "metric": "part4_finishing_headlines-v02.csv#1/lo",
+    "formula": "value",
+    "source": "part4_finishing_headlines-v02.csv",
+    "stage": "lane_validation",
+    "token": "-4.7"
+  },
+  "af2.preview.349": {
+    "metric": "part4_finishing_headlines-v02.csv#1/hi",
+    "formula": "value",
+    "source": "part4_finishing_headlines-v02.csv",
+    "stage": "lane_validation",
+    "token": "14.3"
+  },
+  "af2.preview.353": {
+    "metric": "lanes.tokyo_hurdles_lower_place",
+    "formula": "identity",
+    "source": "old_rank",
+    "stage": "baseline",
+    "token": "fifth"
+  },
+  "af2.preview.354": {
+    "metric": "lanes.tokyo_hurdles_upper_place",
+    "formula": "identity",
+    "source": "old_rank",
+    "stage": "baseline",
+    "token": "sixth"
+  },
+  "af2.preview.359": {
+    "metric": "lanes.tokyo_hurdles_shared_finish_s",
+    "formula": "identity",
+    "source": "lanes2and9",
+    "stage": "baseline",
+    "token": "12.49"
+  },
+  "af2.preview.360": {
+    "metric": "lanes.tokyo_changed_time_qualifiers",
+    "formula": "identity",
+    "source": "qualification_entries",
+    "stage": "baseline",
+    "token": "one"
+  },
+  "af2.preview.361": {
+    "metric": "margins.finals",
+    "formula": "identity",
+    "source": "finals.csv",
+    "stage": "baseline",
+    "token": "31"
+  },
+  "af2.preview.363": {
+    "metric": "medals_3_8_det_winner",
+    "formula": "identity",
+    "source": "summary.csv#3.8",
+    "stage": "baseline",
+    "token": "three"
+  },
+  "af2.preview.364": {
+    "metric": "medals_3_8_det_order",
+    "formula": "identity",
+    "source": "summary.csv#3.8",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.366": {
+    "metric": "medals_slope_low",
+    "formula": "value",
+    "source": "medals.py#SLOPES",
+    "stage": "baseline",
+    "token": "2.5"
+  },
+  "af2.preview.367": {
+    "metric": "medals_slope_high",
+    "formula": "value",
+    "source": "medals.py#SLOPES",
+    "stage": "baseline",
+    "token": "5.2"
+  },
+  "af2.preview.374": {
+    "metric": "medals_rounding_seconds",
+    "formula": "identity",
+    "source": "facts.json#rounding_seconds",
+    "stage": "baseline",
+    "token": "0.01"
+  },
+  "af2.preview.375": {
+    "metric": "medals_conditional_winner_change_certain",
+    "formula": "identity",
+    "source": "facts.json#conditional_winner_change_certain",
+    "stage": "baseline",
+    "token": "one"
+  },
+  "af2.preview.378": {
+    "metric": "medals_olympic_first_lane",
+    "formula": "identity",
+    "source": "facts.json#olympic_first_lane",
+    "stage": "baseline",
+    "token": "7"
+  },
+  "af2.preview.379": {
+    "metric": "medals_olympic_second_lane",
+    "formula": "identity",
+    "source": "facts.json#olympic_second_lane",
+    "stage": "baseline",
+    "token": "4"
+  },
+  "af2.preview.381": {
+    "metric": "medals_lane_difference",
+    "formula": "identity",
+    "source": "facts.json#lane_difference",
+    "stage": "baseline",
+    "token": "three"
+  },
+  "af2.preview.383": {
+    "metric": "medals_delay_ms",
+    "formula": "identity",
+    "source": "facts.json#delay_ms",
+    "stage": "baseline",
+    "token": "11"
+  },
+  "af2.preview.384": {
+    "metric": "published 5 ms gap / 3 lanes",
+    "formula": "published 5 ms gap / 3 lanes",
+    "source": "published_thousandths_thresholds.csv; external margin input",
+    "stage": "derived",
+    "token": "1.7"
+  },
+  "af2.preview.387": {
+    "metric": "finish.medals.at_least_two_pct",
+    "formula": "identity",
+    "source": "at-least-two",
+    "stage": "baseline",
+    "token": "86%"
+  },
+  "af2.preview.397": {
+    "metric": "eugene_rho_thresholds.csv#4/rho_star * 100",
+    "formula": "eugene_rho_thresholds.csv#4/rho_star * 100",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "95%"
+  },
+  "af2.preview.399": {
+    "metric": "eugene_rho_thresholds.csv#4/rho_star_low",
+    "formula": "value*100",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "93"
+  },
+  "af2.preview.400": {
+    "metric": "eugene_rho_thresholds.csv#4/rho_star_high",
+    "formula": "value*100",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "96%"
+  },
+  "af2.preview.401": {
+    "metric": "count(Eugene near-limit flags at 100m line)",
+    "formula": "count(Eugene near-limit flags at 100m line)",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "derived",
+    "token": "three"
+  },
+  "af2.preview.403": {
+    "metric": "eugene_rho_thresholds.csv#1/rho_star",
+    "formula": "value*100",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "81"
+  },
+  "af2.preview.404": {
+    "metric": "eugene_rho_thresholds.csv#2/rho_star",
+    "formula": "value*100",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "77"
+  },
+  "af2.preview.405": {
+    "metric": "eugene_rho_thresholds.csv#3/rho_star",
+    "formula": "value*100",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "67%"
+  },
+  "af2.preview.411": {
+    "metric": "max(new_legal_flags), rho in [0,1]; linear-limit endpoints suffice",
+    "formula": "max(new_legal_flags), rho in [0,1]; linear-limit endpoints suffice",
+    "source": "corrected-record-counts.csv",
+    "stage": "derived",
+    "token": "no"
+  },
+  "af2.preview.414": {
+    "metric": "medal_share_summary.csv#32/expected_new_winners",
+    "formula": "value",
+    "source": "medal_share_summary.csv",
+    "stage": "attribution",
+    "token": "one"
+  },
+  "af2.preview.415": {
+    "metric": "medals_straight_finals",
+    "formula": "medals_straight_finals",
+    "source": "facts.json#straight_finals",
+    "stage": "derived",
+    "token": "31"
+  },
+  "af2.preview.416": {
+    "metric": "medal_share_summary.csv#32/probability_at_least_one_new_winner",
+    "formula": "value*100",
+    "source": "medal_share_summary.csv",
+    "stage": "attribution",
+    "token": "87%"
+  },
+  "af2.preview.421": {
+    "metric": "published_thousandths_thresholds.csv#2/strict_flip_boundary_share",
+    "formula": "value*100",
+    "source": "published_thousandths_thresholds.csv",
+    "stage": "attribution",
+    "token": "44%"
+  },
+  "af2.preview.428": {
+    "metric": "half_shift_summary-b.csv#HSHIFT/half_shift_above_5",
+    "formula": "value",
+    "source": "half_shift_summary-b.csv",
+    "stage": "attribution",
+    "token": "seven"
+  },
+  "af2.preview.429": {
+    "metric": "half_shift_summary-b.csv#HSHIFT/outdoor_lines",
+    "formula": "value",
+    "source": "half_shift_summary-b.csv",
+    "stage": "attribution",
+    "token": "24"
+  },
+  "af2.preview.432": {
+    "metric": "half_shift_summary-b.csv#HSHIFT/half_shift_above_10",
+    "formula": "value",
+    "source": "half_shift_summary-b.csv",
+    "stage": "attribution",
+    "token": "three"
+  },
+  "af2.preview.433": {
+    "metric": "eugene_rho_thresholds.csv#4/rho_star * 100",
+    "formula": "eugene_rho_thresholds.csv#4/rho_star * 100",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "95%"
+  },
+  "af2.preview.434": {
+    "metric": "abs(eugene_rho_thresholds.csv#4/alpha_ms)",
+    "formula": "abs(eugene_rho_thresholds.csv#4/alpha_ms)",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "19"
+  },
+  "af2.preview.435": {
+    "metric": ".95 * abs(eugene_rho_thresholds.csv#4/alpha_ms)",
+    "formula": ".95 * abs(eugene_rho_thresholds.csv#4/alpha_ms)",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "18"
+  },
+  "af2.preview.439": {
+    "metric": "wind_all.ALL.changed_final_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "13"
+  },
+  "af2.preview.440": {
+    "metric": "wind_all.ALL.final_time_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "89"
+  },
+  "af2.preview.442": {
+    "metric": "wind_all.100m.changed_final_places",
+    "formula": "identity",
+    "source": "summary.csv#100m",
+    "stage": "baseline",
+    "token": "five"
+  },
+  "af2.preview.444": {
+    "metric": "wind_all.ALL.rounds_reproduced",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "86"
+  },
+  "af2.preview.445": {
+    "metric": "wind_all.ALL.changed_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "32"
+  },
+  "af2.preview.446": {
+    "metric": "wind_all.ALL.time_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "245"
+  },
+  "af2.preview.447": {
+    "metric": "count(omitted rounds)",
+    "formula": "count(omitted rounds)",
+    "source": "excluded-rounds-a.csv",
+    "stage": "derived",
+    "token": "19"
+  },
+  "af2.preview.448": {
+    "metric": "all-round-bounds-a.csv#11/rounds",
+    "formula": "value",
+    "source": "all-round-bounds-a.csv",
+    "stage": "wind_held_out",
+    "token": "105"
+  },
+  "af2.preview.449": {
+    "metric": "all-round-bounds-a.csv#11/wind_changed_low",
+    "formula": "value",
+    "source": "all-round-bounds-a.csv",
+    "stage": "wind_held_out",
+    "token": "47"
+  },
+  "af2.preview.450": {
+    "metric": "all-round-bounds-a.csv#11/wind_changed_high",
+    "formula": "value",
+    "source": "all-round-bounds-a.csv",
+    "stage": "wind_held_out",
+    "token": "58"
+  },
+  "af2.preview.451": {
+    "metric": "all-round-bounds-a.csv#11/time_places",
+    "formula": "value",
+    "source": "all-round-bounds-a.csv",
+    "stage": "wind_held_out",
+    "token": "317"
+  },
+  "af2.preview.452": {
+    "metric": "new.wind.final_championships",
+    "formula": "identity",
+    "source": "by-championship.csv",
+    "stage": "baseline",
+    "token": "six"
+  },
+  "af2.preview.453": {
+    "metric": "new.wind.championships",
+    "formula": "identity",
+    "source": "by-championship.csv",
+    "stage": "baseline",
+    "token": "eight"
+  },
+  "af2.preview.454": {
+    "metric": "new.wind.championships",
+    "formula": "identity",
+    "source": "by-championship.csv",
+    "stage": "baseline",
+    "token": "eight"
+  },
+  "af2.preview.455": {
+    "metric": "new.wind.median_gap_s",
+    "formula": "identity",
+    "source": "summary.json",
+    "stage": "baseline",
+    "token": "0.039"
+  },
+  "af2.preview.456": {
+    "metric": "new.wind.gap_ratio",
+    "formula": "identity",
+    "source": "20ms",
+    "stage": "baseline",
+    "token": "twice"
+  },
+  "af2.preview.458": {
+    "metric": "margins.any_medal.20",
+    "formula": "identity",
+    "source": "20",
+    "stage": "baseline",
+    "token": "20"
+  },
+  "af2.preview.459": {
+    "metric": "medals_straight_finals",
+    "formula": "identity",
+    "source": "facts.json#straight_finals",
+    "stage": "baseline",
+    "token": "31"
+  },
+  "af2.preview.461": {
+    "metric": "wind_all.case.hurdles_changes",
+    "formula": "identity",
+    "source": "SF",
+    "stage": "baseline",
+    "token": "Both"
+  },
+  "af2.preview.462": {
+    "metric": "wind_all.case.hurdles_wind_1",
+    "formula": "identity",
+    "source": "1",
+    "stage": "baseline",
+    "token": "2.5"
+  },
+  "af2.preview.463": {
+    "metric": "wind_all.case.hurdles_gap_s_2",
+    "formula": "identity",
+    "source": "2",
+    "stage": "baseline",
+    "token": "0.08"
+  },
+  "af2.preview.464": {
+    "metric": "new.pairs.athletes",
+    "formula": "identity",
+    "source": "all-pairs.csv",
+    "stage": "baseline",
+    "token": "618"
+  },
+  "af2.preview.467": {
+    "metric": "derived.favourable.percent",
+    "formula": "identity",
+    "source": "plain-count.csv#ALL",
+    "stage": "baseline",
+    "token": "two"
+  },
+  "af2.preview.469": {
+    "metric": "derived.favourable.numerator",
+    "formula": "identity",
+    "source": "plain-count.csv#ALL",
+    "stage": "baseline",
+    "token": "273"
+  },
+  "af2.preview.470": {
+    "metric": "derived.favourable.denominator",
+    "formula": "identity",
+    "source": "plain-count.csv#ALL",
+    "stage": "baseline",
+    "token": "410"
+  },
+  "af2.preview.473": {
+    "metric": "new.calibration.100m.b",
+    "formula": "identity",
+    "source": "calibration.csv#100m",
+    "stage": "baseline",
+    "token": "0.85"
+  },
+  "af2.preview.475": {
+    "metric": "new.calibration.100m.lo",
+    "formula": "identity",
+    "source": "calibration.csv#100m",
+    "stage": "baseline",
+    "token": "0.54"
+  },
+  "af2.preview.476": {
+    "metric": "new.calibration.100m.hi",
+    "formula": "identity",
+    "source": "calibration.csv#100m",
+    "stage": "baseline",
+    "token": "1.15"
+  },
+  "af2.preview.479": {
+    "metric": "census-b.csv#1/value",
+    "formula": "value",
+    "source": "census-b.csv",
+    "stage": "wind_held_out",
+    "token": "eight"
+  },
+  "af2.preview.481": {
+    "metric": "part1-metrics-a.csv#74/estimate",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.87"
+  },
+  "af2.preview.482": {
+    "metric": "part1-metrics-a.csv#74/lo",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.59"
+  },
+  "af2.preview.483": {
+    "metric": "part1-metrics-a.csv#74/hi",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "1.21"
+  },
+  "af2.preview.485": {
+    "metric": "part1-metrics-a.csv#73/estimate",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.96"
+  },
+  "af2.preview.486": {
+    "metric": "part1-metrics-a.csv#73/lo",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.73"
+  },
+  "af2.preview.487": {
+    "metric": "part1-metrics-a.csv#73/hi",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "1.06"
+  },
+  "af2.preview.491": {
+    "metric": "part1-metrics-a.csv#476/wins",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "256"
+  },
+  "af2.preview.492": {
+    "metric": "part1-metrics-a.csv#476/pairs",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "389"
+  },
+  "af2.preview.495": {
+    "metric": "new.variant.all_variants_including_own_common",
+    "formula": "identity",
+    "source": "intersection.json#all_variants_including_own_common",
+    "stage": "baseline",
+    "token": "Seven"
+  },
+  "af2.preview.496": {
+    "metric": "wind_all.ALL.changed_final_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "thirteen"
+  },
+  "af2.preview.501": {
+    "metric": "new.variant.final_places_min",
+    "formula": "identity",
+    "source": "intersection.json#final_places_min",
+    "stage": "baseline",
+    "token": "seven"
+  },
+  "af2.preview.502": {
+    "metric": "new.variant.final_places_max",
+    "formula": "identity",
+    "source": "intersection.json#final_places_max",
+    "stage": "baseline",
+    "token": "fifteen"
+  },
+  "af2.preview.503": {
+    "metric": "new.variant.own_estimate.final_places_changed",
+    "formula": "identity",
+    "source": "sensitivity.csv#own_estimate",
+    "stage": "baseline",
+    "token": "ten"
+  },
+  "af2.preview.504": {
+    "metric": "heldout-replay-summary-a.csv#54/original13_still_displaced",
+    "formula": "value",
+    "source": "heldout-replay-summary-a.csv",
+    "stage": "wind_held_out",
+    "token": "nine"
+  },
+  "af2.preview.507": {
+    "metric": "heldout-replay-summary-a.csv#63/published_final_changed",
+    "formula": "value",
+    "source": "heldout-replay-summary-a.csv",
+    "stage": "wind_held_out",
+    "token": "10"
+  },
+  "af2.preview.508": {
+    "metric": "heldout-replay-summary-a.csv#63/final_time_places",
+    "formula": "value",
+    "source": "heldout-replay-summary-a.csv",
+    "stage": "wind_held_out",
+    "token": "56"
+  },
+  "af2.preview.509": {
+    "metric": "continuous-scale-summary-a.csv#2/continuous_final_changes_low",
+    "formula": "value",
+    "source": "continuous-scale-summary-a.csv",
+    "stage": "wind_held_out",
+    "token": "6"
+  },
+  "af2.preview.510": {
+    "metric": "continuous-scale-summary-a.csv#2/continuous_final_changes_high",
+    "formula": "value",
+    "source": "continuous-scale-summary-a.csv",
+    "stage": "wind_held_out",
+    "token": "12"
+  },
+  "af2.preview.518": {
+    "metric": "prospective_history_count",
+    "formula": "identity",
+    "source": "timeline.csv#history-championships",
+    "stage": "baseline",
+    "token": "nine"
+  },
+  "af2.preview.519": {
+    "metric": "record_L_cleared",
+    "formula": "identity",
+    "source": "recorded-FS-no-longer-flagged",
+    "stage": "baseline",
+    "token": "Three"
+  },
+  "af2.preview.520": {
+    "metric": "fs_near",
+    "formula": "identity",
+    "source": "starts.csv#recorded-false-starts",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.521": {
+    "metric": "record_L_new_legal_flags",
+    "formula": "identity",
+    "source": "new-legal-flags",
+    "stage": "baseline",
+    "token": "no"
+  },
+  "af2.preview.526": {
+    "metric": "wind_all.ALL.rounds_reproduced",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "86"
+  },
+  "af2.preview.528": {
+    "metric": "wind_all.ALL.changed_final_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "13"
+  },
+  "af2.preview.529": {
+    "metric": "wind_all.ALL.final_time_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "89"
+  },
+  "af2.preview.530": {
+    "metric": "new.variant.final_places_min",
+    "formula": "identity",
+    "source": "intersection.json#final_places_min",
+    "stage": "baseline",
+    "token": "7"
+  },
+  "af2.preview.531": {
+    "metric": "new.variant.final_places_max",
+    "formula": "identity",
+    "source": "intersection.json#final_places_max",
+    "stage": "baseline",
+    "token": "15"
+  },
+  "af2.preview.532": {
+    "metric": "new.rule.published_scale.R0_current.expected_unfair",
+    "formula": "identity",
+    "source": "R0_current",
+    "stage": "baseline",
+    "token": "33"
+  },
+  "af2.preview.533": {
+    "metric": "new.rule.published_scale.R1_adjusted.expected_unfair",
+    "formula": "identity",
+    "source": "R1_adjusted",
+    "stage": "baseline",
+    "token": "6"
+  },
+  "af2.preview.534": {
+    "metric": "prospective_history_count",
+    "formula": "identity",
+    "source": "timeline.csv#history-championships",
+    "stage": "baseline",
+    "token": "nine"
+  },
+  "af2.preview.535": {
+    "metric": "record_L_cleared",
+    "formula": "identity",
+    "source": "recorded-FS-no-longer-flagged",
+    "stage": "baseline",
+    "token": "three"
+  },
+  "af2.preview.536": {
+    "metric": "record_L_cleared",
+    "formula": "identity",
+    "source": "recorded-FS-no-longer-flagged",
+    "stage": "baseline",
+    "token": "three"
+  },
+  "af2.preview.538": {
+    "metric": "reading_seconds_95",
+    "formula": "identity",
+    "source": "starts.csv#recorded-near-limit",
+    "stage": "baseline",
+    "token": "0.095"
+  },
+  "af2.preview.539": {
+    "metric": "reading_seconds_93",
+    "formula": "identity",
+    "source": "starts.csv#recorded-near-limit",
+    "stage": "baseline",
+    "token": "0.093"
+  },
+  "af2.preview.541": {
+    "metric": "reading_seconds_99",
+    "formula": "identity",
+    "source": "starts.csv#recorded-near-limit",
+    "stage": "baseline",
+    "token": "0.099"
+  },
+  "af2.preview.542": {
+    "metric": "record_L_Eugene_95_limit",
+    "formula": "identity",
+    "source": "95",
+    "stage": "baseline",
+    "token": "81"
+  },
+  "af2.preview.543": {
+    "metric": "record_L_Eugene_99_limit",
+    "formula": "identity",
+    "source": "99",
+    "stage": "baseline",
+    "token": "85"
+  },
+  "af2.preview.545": {
+    "metric": "reading_seconds_96",
+    "formula": "identity",
+    "source": "starts.csv#recorded-near-limit",
+    "stage": "baseline",
+    "token": "0.096"
+  },
+  "af2.preview.547": {
+    "metric": "record_L_new_legal_flags",
+    "formula": "identity",
+    "source": "new-legal-flags",
+    "stage": "baseline",
+    "token": "no"
+  },
+  "af2.preview.548": {
+    "metric": "record_WCH2025_line_alarms",
+    "formula": "identity",
+    "source": "L",
+    "stage": "baseline",
+    "token": "two"
+  },
+  "af2.preview.550": {
+    "metric": "prospective_L_Tokyo_reviews",
+    "formula": "identity",
+    "source": "L",
+    "stage": "baseline",
+    "token": "one"
+  },
+  "af2.preview.553": {
+    "metric": "live_OG2020_day1",
+    "formula": "identity",
+    "source": "table_checkpoints.csv",
+    "stage": "baseline",
+    "token": "12"
+  },
+  "af2.preview.555": {
+    "metric": "record_OG2020_changed",
+    "formula": "identity",
+    "source": "point-changes",
+    "stage": "baseline",
+    "token": "no"
+  },
+  "af2.preview.556": {
+    "metric": "prospective_silent_history_count",
+    "formula": "identity",
+    "source": "silent-championships",
+    "stage": "baseline",
+    "token": "six"
+  },
+  "af2.preview.558": {
+    "metric": "replay.reported.beyond10",
+    "formula": "identity",
+    "source": "line_detection.csv#reported",
+    "stage": "baseline",
+    "token": "six"
+  },
+  "af2.preview.559": {
+    "metric": "prospective_history_count",
+    "formula": "identity",
+    "source": "timeline.csv#history-championships",
+    "stage": "baseline",
+    "token": "nine"
+  },
+  "af2.preview.561": {
+    "metric": "replay.reported.beyond10_alarm",
+    "formula": "identity",
+    "source": "line_detection.csv#reported",
+    "stage": "baseline",
+    "token": "six"
+  },
+  "af2.preview.562": {
+    "metric": "replay.reported.beyond10_max_alarm_day_index",
+    "formula": "identity",
+    "source": "line_detection.csv#reported",
+    "stage": "baseline",
+    "token": "first"
+  },
+  "af2.preview.580": {
+    "metric": "post_eugene_championships",
+    "formula": "identity",
+    "source": "post_eugene_by_line.csv",
+    "stage": "baseline",
+    "token": "five"
+  },
+  "af2.preview.581": {
+    "metric": "new.selection.training_championships",
+    "formula": "identity",
+    "source": "selection-lock-f.json",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.582": {
+    "metric": "new.selection.min_starts",
+    "formula": "identity",
+    "source": "selection-lock-f.json",
+    "stage": "baseline",
+    "token": "15"
+  },
+  "af2.preview.583": {
+    "metric": "new.selection.threshold_ms",
+    "formula": "identity",
+    "source": "selection-lock-f.json",
+    "stage": "baseline",
+    "token": "15"
+  },
+  "af2.preview.584": {
+    "metric": "new.selection.eugene_cleared",
+    "formula": "identity",
+    "source": "selection-lock-f.json",
+    "stage": "baseline",
+    "token": "three"
+  },
+  "af2.preview.585": {
+    "metric": "new.selection.test.championships",
+    "formula": "identity",
+    "source": "A-results-f.json",
+    "stage": "baseline",
+    "token": "five"
+  },
+  "af2.preview.586": {
+    "metric": "new.selection.other_legal_flags",
+    "formula": "identity",
+    "source": "test-grid-f.csv",
+    "stage": "baseline",
+    "token": "no"
+  },
+  "af2.preview.587": {
+    "metric": "new.selection.other_fs_changes",
+    "formula": "identity",
+    "source": "test-grid-f.csv",
+    "stage": "baseline",
+    "token": "no"
+  },
+  "af2.preview.588": {
+    "metric": "new.selection.test.championships",
+    "formula": "identity",
+    "source": "A-results-f.json",
+    "stage": "baseline",
+    "token": "five"
+  },
+  "af2.preview.589": {
+    "metric": "replay.selected_future.lines",
+    "formula": "identity",
+    "source": "line_detection.csv#selected_future",
+    "stage": "baseline",
+    "token": "eleven"
+  },
+  "af2.preview.590": {
+    "metric": "replay.selected_future.beyond10",
+    "formula": "identity",
+    "source": "line_detection.csv#selected_future",
+    "stage": "baseline",
+    "token": "two"
+  },
+  "af2.preview.592": {
+    "metric": "replay.selected_future.beyond10_Tokyo_lines",
+    "formula": "identity",
+    "source": "line_detection.csv#selected_future",
+    "stage": "baseline",
+    "token": "both"
+  },
+  "af2.preview.594": {
+    "metric": "replay.selected_future.alarm_lines",
+    "formula": "identity",
+    "source": "line_detection.csv#selected_future",
+    "stage": "baseline",
+    "token": "two"
+  },
+  "af2.preview.595": {
+    "metric": "replay.selected_future.alarm_other_lines",
+    "formula": "identity",
+    "source": "line_detection.csv#selected_future",
+    "stage": "baseline",
+    "token": "no"
+  },
+  "af2.preview.597": {
+    "metric": "replay.selected_Tokyo100.alarm_race",
+    "formula": "identity",
+    "source": "straight100",
+    "stage": "baseline",
+    "token": "fourth"
+  },
+  "af2.preview.598": {
+    "metric": "replay.selected_Tokyo100.returning_starts",
+    "formula": "identity",
+    "source": "straight100",
+    "stage": "baseline",
+    "token": "19"
+  },
+  "af2.preview.599": {
+    "metric": "replay.selected_future.beyond10_max_alarm_day_index",
+    "formula": "identity",
+    "source": "line_detection.csv#selected_future",
+    "stage": "baseline",
+    "token": "first"
+  },
+  "af2.preview.605": {
+    "metric": "frontier_base-b.csv#F0002026/W",
+    "formula": "value",
+    "source": "frontier_base-b.csv",
+    "stage": "attribution",
+    "token": "0.87"
+  },
+  "af2.preview.607": {
+    "metric": "frontier_sensitivity-b.csv#F0001142/W",
+    "formula": "value",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "0.47"
+  },
+  "af2.preview.608": {
+    "metric": "frontier_base-b.csv#F0002026/M",
+    "formula": "value*100",
+    "source": "frontier_base-b.csv",
+    "stage": "attribution",
+    "token": "14%"
+  },
+  "af2.preview.609": {
+    "metric": "frontier_sensitivity-b.csv#F0002042/M",
+    "formula": "value*100",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "9"
+  },
+  "af2.preview.610": {
+    "metric": "frontier_sensitivity-b.csv#F0001142/M",
+    "formula": "value*100",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "10%"
+  },
+  "af2.preview.613": {
+    "metric": "frontier_sensitivity-b.csv#F0002044/W",
+    "formula": "value",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "0.34"
+  },
+  "af2.preview.614": {
+    "metric": "frontier_sensitivity-b.csv#F0002044/M",
+    "formula": "value*100",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "9%"
+  },
+  "af2.preview.616": {
+    "metric": "frontier_sensitivity-b.csv#F0002047/W",
+    "formula": "value",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "0.42"
+  },
+  "af2.preview.617": {
+    "metric": "frontier_sensitivity-b.csv#F0001147/W",
+    "formula": "value",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "0.47"
+  },
+  "af2.preview.618": {
+    "metric": "frontier_sensitivity-b.csv#F0002047/M",
+    "formula": "value*100",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "11"
+  },
+  "af2.preview.619": {
+    "metric": "frontier_sensitivity-b.csv#F0001147/M",
+    "formula": "value*100",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "12%"
+  },
+  "af2.preview.637": {
+    "metric": "sum(recorded_timing_flags_sent_to_review)",
+    "formula": "sum(recorded_timing_flags_sent_to_review)",
+    "source": "review-only-lines.csv",
+    "stage": "derived",
+    "token": "3"
+  },
+  "af2.preview.639": {
+    "metric": "frontier_sensitivity-b.csv#F0002044/W",
+    "formula": "value",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "0.34"
+  },
+  "af2.preview.640": {
+    "metric": "frontier_sensitivity-b.csv#F0001144/W",
+    "formula": "value",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "0.87"
+  },
+  "af2.preview.642": {
+    "metric": "frontier_sensitivity-b.csv#F0002044/M",
+    "formula": "value*100",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "9%"
+  },
+  "af2.preview.643": {
+    "metric": "frontier_sensitivity-b.csv#F0001144/M",
+    "formula": "value*100",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "14%"
+  },
+  "af2.preview.644": {
+    "metric": "frontier_sensitivity-b.csv#F0002044/V",
+    "formula": "value",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "1.1"
+  },
+  "af2.preview.647": {
+    "metric": "frontier_sensitivity-b.csv#F0002047/W",
+    "formula": "value",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "0.42"
+  },
+  "af2.preview.648": {
+    "metric": "frontier_sensitivity-b.csv#F0001147/W",
+    "formula": "value",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "0.47"
+  },
+  "af2.preview.649": {
+    "metric": "frontier_sensitivity-b.csv#F0002047/M",
+    "formula": "value*100",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "11"
+  },
+  "af2.preview.650": {
+    "metric": "frontier_sensitivity-b.csv#F0001147/M",
+    "formula": "value*100",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "12%"
+  },
+  "af2.preview.651": {
+    "metric": "frontier_sensitivity-b.csv#F0002047/V",
+    "formula": "value",
+    "source": "frontier_sensitivity-b.csv",
+    "stage": "attribution",
+    "token": "0.1"
+  },
+  "af2.preview.664": {
+    "metric": "wind_all.ALL.rounds_reproduced",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "86"
+  },
+  "af2.preview.666": {
+    "metric": "new.rule.R0_current.unfair_if_published_true",
+    "formula": "identity",
+    "source": "R0_current",
+    "stage": "baseline",
+    "token": "32"
+  },
+  "af2.preview.667": {
+    "metric": "new.rule.R1_adjusted.unfair_if_published_true",
+    "formula": "identity",
+    "source": "R1_adjusted",
+    "stage": "baseline",
+    "token": "none"
+  },
+  "af2.preview.668": {
+    "metric": "new.simulation.draws",
+    "formula": "identity",
+    "source": "protocol.json#draws",
+    "stage": "baseline",
+    "token": "10,000"
+  },
+  "af2.preview.673": {
+    "metric": "new.rule.published_scale.R0_current.expected_unfair",
+    "formula": "identity",
+    "source": "R0_current",
+    "stage": "baseline",
+    "token": "33"
+  },
+  "af2.preview.674": {
+    "metric": "new.rule.published_scale.R1_adjusted.expected_unfair",
+    "formula": "identity",
+    "source": "R1_adjusted",
+    "stage": "baseline",
+    "token": "6"
+  },
+  "af2.preview.683": {
+    "metric": "research.naive_percent",
+    "formula": "identity",
+    "source": "summary.json#naive_percent",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.685": {
+    "metric": "research.checked_percent",
+    "formula": "identity",
+    "source": "summary.json#checked_percent",
+    "stage": "baseline",
+    "token": "one"
+  },
+  "af2.preview.715": {
+    "metric": "reading_seconds_99",
+    "formula": "identity",
+    "source": "starts.csv#recorded-near-limit",
+    "stage": "baseline",
+    "token": "0.099"
+  },
+  "af2.preview.719": {
+    "metric": "noise_1",
+    "formula": "identity",
+    "source": "noise_curve.csv",
+    "stage": "baseline",
+    "token": "26"
+  },
+  "af2.preview.720": {
+    "metric": "noise_2",
+    "formula": "identity",
+    "source": "noise_curve.csv",
+    "stage": "baseline",
+    "token": "18"
+  },
+  "af2.preview.721": {
+    "metric": "noise_9",
+    "formula": "identity",
+    "source": "noise_curve.csv",
+    "stage": "baseline",
+    "token": "9"
+  },
+  "af2.preview.725": {
+    "metric": "research.labelings",
+    "formula": "identity",
+    "source": "summary.json#labelings",
+    "stage": "baseline",
+    "token": "60,000"
+  },
+  "af2.preview.727": {
+    "metric": "research.checked_percent",
+    "formula": "identity",
+    "source": "summary.json#checked_percent",
+    "stage": "baseline",
+    "token": "4.7%"
+  },
+  "af2.preview.728": {
+    "metric": "research.naive_percent",
+    "formula": "research.naive_percent",
+    "source": "summary.json#naive_percent",
+    "stage": "baseline",
+    "token": "81.2%"
+  },
+  "af2.preview.730": {
+    "metric": "research.naive_percent",
+    "formula": "research.naive_percent",
+    "source": "summary.json#naive_percent",
+    "stage": "baseline",
+    "token": "81.2%"
+  },
+  "af2.preview.732": {
+    "metric": "check_f.csv#F_since_2010/championships",
+    "formula": "value",
+    "source": "check_f.csv",
+    "stage": "statistics",
+    "token": "twelve"
+  },
+  "af2.preview.735": {
+    "metric": "check_f.csv#F_since_2010/span_ms",
+    "formula": "value",
+    "source": "check_f.csv",
+    "stage": "statistics",
+    "token": "34"
+  },
+  "af2.preview.737": {
+    "metric": "check_f.csv#F_refit_since_2010/largest_aligned_change_ms",
+    "formula": "value",
+    "source": "check_f.csv",
+    "stage": "statistics",
+    "token": "0.12"
+  },
+  "af2.preview.739": {
+    "metric": "check_a-b.csv#A_pair_excluded/slope",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "0.91"
+  },
+  "af2.preview.740": {
+    "metric": "check_a-b.csv#A_pair_excluded/correlation",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "0.94"
+  },
+  "af2.preview.741": {
+    "metric": "check_a-b.csv#A_single/training_athletes",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "580"
+  },
+  "af2.preview.743": {
+    "metric": "check_a-b.csv#A_single/correlation",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "0.88"
+  },
+  "af2.preview.744": {
+    "metric": "check_a-b.csv#A_single/slope",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "0.65"
+  },
+  "af2.preview.746": {
+    "metric": "check_a-b.csv#A_pair_excluded/agreeing_pairs",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "26"
+  },
+  "af2.preview.747": {
+    "metric": "check_a-b.csv#A_pair_excluded/pairs",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "29"
+  },
+  "af2.preview.748": {
+    "metric": "check_a-b.csv#A_original/slope",
+    "formula": "value",
+    "source": "check_a-b.csv",
+    "stage": "statistics",
+    "token": "1.00"
+  },
+  "af2.preview.749": {
+    "metric": "check_b.csv#B_bootstrap/low",
+    "formula": "value",
+    "source": "check_b.csv",
+    "stage": "statistics",
+    "token": "0.72"
+  },
+  "af2.preview.750": {
+    "metric": "check_b.csv#B_bootstrap/high",
+    "formula": "value",
+    "source": "check_b.csv",
+    "stage": "statistics",
+    "token": "1.30"
+  },
+  "af2.preview.754": {
+    "metric": "new.near.other_championships",
+    "formula": "identity",
+    "source": "championships",
+    "stage": "baseline",
+    "token": "17"
+  },
+  "af2.preview.756": {
+    "metric": "evidence.count.all.threshold_ms",
+    "formula": "identity",
+    "source": "WCH2022",
+    "stage": "baseline",
+    "token": "118.4"
+  },
+  "af2.preview.757": {
+    "metric": "evidence.count.all.hits",
+    "formula": "identity",
+    "source": "WCH2022",
+    "stage": "baseline",
+    "token": "108"
+  },
+  "af2.preview.758": {
+    "metric": "evidence.count.all.starts",
+    "formula": "identity",
+    "source": "WCH2022",
+    "stage": "baseline",
+    "token": "5,921"
+  },
+  "af2.preview.761": {
+    "metric": "check_c-b.csv#C_median_offset/lb_per1000",
+    "formula": "value",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "19.4"
+  },
+  "af2.preview.763": {
+    "metric": "check_c-b.csv#C_median_offset/lb_low_per1000",
+    "formula": "value",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "15.0"
+  },
+  "af2.preview.764": {
+    "metric": "check_c-b.csv#C_median_offset/lb_high_per1000",
+    "formula": "value",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "24.4"
+  },
+  "af2.preview.765": {
+    "metric": "check_c-b.csv#C_restricted/championships",
+    "formula": "value",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "nine"
+  },
+  "af2.preview.767": {
+    "metric": "check_c-b.csv#C_restricted/count",
+    "formula": "value",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "87"
+  },
+  "af2.preview.768": {
+    "metric": "check_c-b.csv#C_restricted/n",
+    "formula": "value",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "3,115"
+  },
+  "af2.preview.769": {
+    "metric": "check_c-b.csv#C_restricted/per1000",
+    "formula": "value",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "28"
+  },
+  "af2.preview.771": {
+    "metric": "check_c-b.csv#C_restricted/low_per1000",
+    "formula": "value",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "21"
+  },
+  "af2.preview.772": {
+    "metric": "check_c-b.csv#C_restricted/high_per1000",
+    "formula": "value",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "36"
+  },
+  "af2.preview.773": {
+    "metric": "C_profile_50.shift_ms - C_profile_10.shift_ms",
+    "formula": "C_profile_50.shift_ms - C_profile_10.shift_ms",
+    "source": "check_c-b.csv#C_profile_10,C_profile_50",
+    "stage": "derived",
+    "token": "5"
+  },
+  "af2.preview.774": {
+    "metric": "check_c-b.csv#C_profile_10/shift_ms",
+    "formula": "value",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "29"
+  },
+  "af2.preview.775": {
+    "metric": "check_c-b.csv#C_profile_50/shift_ms",
+    "formula": "value",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "34"
+  },
+  "af2.preview.776": {
+    "metric": "check_c-b.csv#C_percentile_10/per1000",
+    "formula": "value",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "8"
+  },
+  "af2.preview.778": {
+    "metric": "C_profile_50.shift_ms - C_profile_10.shift_ms",
+    "formula": "C_profile_50.shift_ms - C_profile_10.shift_ms",
+    "source": "check_c-b.csv#C_profile_10,C_profile_50",
+    "stage": "derived",
+    "token": "5"
+  },
+  "af2.preview.779": {
+    "metric": "check_c-b.csv#C_percentile_10/high_per1000",
+    "formula": "value",
+    "source": "check_c-b.csv",
+    "stage": "statistics",
+    "token": "11"
+  },
+  "af2.preview.781": {
+    "metric": "evidence.count.reference.hits",
+    "formula": "identity",
+    "source": "WCH2022",
+    "stage": "baseline",
+    "token": "13"
+  },
+  "af2.preview.782": {
+    "metric": "evidence.count.reference.starts",
+    "formula": "identity",
+    "source": "WCH2022",
+    "stage": "baseline",
+    "token": "488"
+  },
+  "af2.preview.783": {
+    "metric": "evidence.count.reference.per1000",
+    "formula": "identity",
+    "source": "WCH2022",
+    "stage": "baseline",
+    "token": "27"
+  },
+  "af2.preview.785": {
+    "metric": "evidence.count.reference.ci_low_per1000",
+    "formula": "identity",
+    "source": "WCH2022",
+    "stage": "baseline",
+    "token": "12"
+  },
+  "af2.preview.786": {
+    "metric": "evidence.count.reference.ci_high_per1000",
+    "formula": "identity",
+    "source": "WCH2022",
+    "stage": "baseline",
+    "token": "44"
+  },
+  "af2.preview.787": {
+    "metric": "evidence.count.reference.negative_championships",
+    "formula": "identity",
+    "source": "A-counts.csv",
+    "stage": "baseline",
+    "token": "nine"
+  },
+  "af2.preview.788": {
+    "metric": "evidence.count.reference.correlation",
+    "formula": "identity",
+    "source": "A3-correlations.csv#reference_M_R1_flat",
+    "stage": "baseline",
+    "token": "0.99"
+  },
+  "af2.preview.789": {
+    "metric": "evidence.count.reference.count_larger",
+    "formula": "identity",
+    "source": "A-counts.csv",
+    "stage": "baseline",
+    "token": "eight"
+  },
+  "af2.preview.790": {
+    "metric": "prospective_history_count",
+    "formula": "identity",
+    "source": "timeline.csv#history-championships",
+    "stage": "baseline",
+    "token": "nine"
+  },
+  "af2.preview.791": {
+    "metric": "evidence.count.history_9.hybrid_per_championship",
+    "formula": "identity",
+    "source": "history_9",
+    "stage": "baseline",
+    "token": "1.25"
+  },
+  "af2.preview.792": {
+    "metric": "evidence.count.history_9.original_per_championship",
+    "formula": "identity",
+    "source": "history_9",
+    "stage": "baseline",
+    "token": "0.87"
+  },
+  "af2.preview.794": {
+    "metric": "evidence.split.recorded_Eugene",
+    "formula": "identity",
+    "source": "probabilities.csv#recorded_Eugene",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.795": {
+    "metric": "evidence.split.recorded_other11",
+    "formula": "identity",
+    "source": "probabilities.csv#recorded_other11",
+    "stage": "baseline",
+    "token": "none"
+  },
+  "af2.preview.796": {
+    "metric": "evidence.split.other_championships",
+    "formula": "identity",
+    "source": "probabilities.csv#other_championships",
+    "stage": "baseline",
+    "token": "eleven"
+  },
+  "af2.preview.798": {
+    "metric": "evidence.split.fitted_offsets.poisson_joint",
+    "formula": "identity",
+    "source": "probabilities.csv#fitted_offsets.poisson_joint",
+    "stage": "baseline",
+    "token": "0.030"
+  },
+  "af2.preview.799": {
+    "metric": "evidence.split.no_championship_offsets.poisson_joint",
+    "formula": "identity",
+    "source": "probabilities.csv#no_championship_offsets.poisson_joint",
+    "stage": "baseline",
+    "token": "0.000002"
+  },
+  "af2.preview.801": {
+    "metric": "check_d2.csv#D2_settings/missing_readings",
+    "formula": "value",
+    "source": "check_d2.csv",
+    "stage": "statistics",
+    "token": "Eight"
+  },
+  "af2.preview.804": {
+    "metric": "check_d2.csv#D2_champ_WCH2015/missing_readings",
+    "formula": "value",
+    "source": "check_d2.csv",
+    "stage": "statistics",
+    "token": "four"
+  },
+  "af2.preview.806": {
+    "metric": "check_d2.csv#D2_champ_WCH2017/missing_readings",
+    "formula": "value",
+    "source": "check_d2.csv",
+    "stage": "statistics",
+    "token": "one"
+  },
+  "af2.preview.808": {
+    "metric": "check_d2.csv#D2_champ_WCH2023/missing_readings",
+    "formula": "value",
+    "source": "check_d2.csv",
+    "stage": "statistics",
+    "token": "three"
+  },
+  "af2.preview.811": {
+    "metric": "count(FS outside Eugene with numeric reading)",
+    "formula": "count(FS outside Eugene with numeric reading)",
+    "source": "starts.csv",
+    "stage": "derived",
+    "token": "23"
+  },
+  "af2.preview.817": {
+    "metric": "check_d2.csv#D2_probability_j1/reciprocal_multinomial",
+    "formula": "value",
+    "source": "check_d2.csv",
+    "stage": "statistics",
+    "token": "240"
+  },
+  "af2.preview.820": {
+    "metric": "check_d2.csv#D2_probability_j4/reciprocal_multinomial",
+    "formula": "value",
+    "source": "check_d2.csv",
+    "stage": "statistics",
+    "token": "22"
+  },
+  "af2.preview.824": {
+    "metric": "check_d2.csv#D2_crossing_0_05/smallest_j_multinomial",
+    "formula": "value",
+    "source": "check_d2.csv",
+    "stage": "statistics",
+    "token": "five"
+  },
+  "af2.preview.826": {
+    "metric": "evidence.shape.all.starts",
+    "formula": "identity",
+    "source": "subgroup-shifts.csv#All matched starts",
+    "stage": "baseline",
+    "token": "384"
+  },
+  "af2.preview.827": {
+    "metric": "evidence.shape.all.athletes",
+    "formula": "identity",
+    "source": "subgroup-shifts.csv#All matched starts",
+    "stage": "baseline",
+    "token": "219"
+  },
+  "af2.preview.832": {
+    "metric": "scan_lines",
+    "formula": "identity",
+    "source": "source_family_scan.csv",
+    "stage": "baseline",
+    "token": "26"
+  },
+  "af2.preview.833": {
+    "metric": "combined_adjusted_lane",
+    "formula": "identity",
+    "source": "athlete-adjusted",
+    "stage": "baseline",
+    "token": "2.4"
+  },
+  "af2.preview.834": {
+    "metric": "combined_lane_days",
+    "formula": "identity",
+    "source": "#Tokyo-home-straight-dates",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.837": {
+    "metric": "lane_days",
+    "formula": "identity",
+    "source": "#Tokyo-100m-line-dates",
+    "stage": "baseline",
+    "token": "three"
+  },
+  "af2.preview.838": {
+    "metric": "lane_race_centered_b",
+    "formula": "identity",
+    "source": "tokyo_slopes_by_day_event.csv",
+    "stage": "baseline",
+    "token": "3.8"
+  },
+  "af2.preview.839": {
+    "metric": "finish.lane.rt_ms.b",
+    "formula": "identity",
+    "source": "rt_ms",
+    "stage": "baseline",
+    "token": "3.8"
+  },
+  "af2.preview.840": {
+    "metric": "straight100_adjusted_lane",
+    "formula": "identity",
+    "source": "athlete-adjusted",
+    "stage": "baseline",
+    "token": "2.8"
+  },
+  "af2.preview.841": {
+    "metric": "medals_slope_central",
+    "formula": "identity",
+    "source": "medals.py#SLOPES",
+    "stage": "baseline",
+    "token": "3.8"
+  },
+  "af2.preview.842": {
+    "metric": "medals_straight_finals",
+    "formula": "identity",
+    "source": "facts.json#straight_finals",
+    "stage": "baseline",
+    "token": "31"
+  },
+  "af2.preview.843": {
+    "metric": "medals_outdoor_championships",
+    "formula": "identity",
+    "source": "facts.json#outdoor_championships",
+    "stage": "baseline",
+    "token": "eight"
+  },
+  "af2.preview.845": {
+    "metric": "medals_excluded_finals",
+    "formula": "identity",
+    "source": "facts.json#excluded_finals",
+    "stage": "baseline",
+    "token": "one"
+  },
+  "af2.preview.846": {
+    "metric": "medals_rounding_seconds",
+    "formula": "identity",
+    "source": "facts.json#rounding_seconds",
+    "stage": "baseline",
+    "token": "0.01"
+  },
+  "af2.preview.847": {
+    "metric": "medals_3_8_expected_winner",
+    "formula": "identity",
+    "source": "summary.csv#3.8",
+    "stage": "baseline",
+    "token": "2.3"
+  },
+  "af2.preview.848": {
+    "metric": "medals_3_8_expected_order",
+    "formula": "identity",
+    "source": "summary.csv#3.8",
+    "stage": "baseline",
+    "token": "4.1"
+  },
+  "af2.preview.849": {
+    "metric": "medals_3_8_p50_winner",
+    "formula": "identity",
+    "source": "summary.csv#3.8",
+    "stage": "baseline",
+    "token": "three"
+  },
+  "af2.preview.850": {
+    "metric": "medals_3_8_p50_order",
+    "formula": "identity",
+    "source": "summary.csv#3.8",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.852": {
+    "metric": "medals_probability_threshold",
+    "formula": "identity",
+    "source": "summary.csv#p50-definition",
+    "stage": "baseline",
+    "token": "half"
+  },
+  "af2.preview.853": {
+    "metric": "medals_slope_low",
+    "formula": "identity",
+    "source": "medals.py#SLOPES",
+    "stage": "baseline",
+    "token": "2.5"
+  },
+  "af2.preview.854": {
+    "metric": "medals_slope_high",
+    "formula": "identity",
+    "source": "medals.py#SLOPES",
+    "stage": "baseline",
+    "token": "5.2"
+  },
+  "af2.preview.855": {
+    "metric": "medals_range_p50_winner_min",
+    "formula": "identity",
+    "source": "summary.csv#scenario-min",
+    "stage": "baseline",
+    "token": "one"
+  },
+  "af2.preview.856": {
+    "metric": "medals_range_p50_winner_max",
+    "formula": "identity",
+    "source": "summary.csv#scenario-max",
+    "stage": "baseline",
+    "token": "three"
+  },
+  "af2.preview.857": {
+    "metric": "medals_range_p50_order_min",
+    "formula": "identity",
+    "source": "summary.csv#scenario-min",
+    "stage": "baseline",
+    "token": "two"
+  },
+  "af2.preview.858": {
+    "metric": "medals_range_p50_order_max",
+    "formula": "identity",
+    "source": "summary.csv#scenario-max",
+    "stage": "baseline",
+    "token": "six"
+  },
+  "af2.preview.860": {
+    "metric": "part3_controlled_slopes-v02.csv#1/n",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "279"
+  },
+  "af2.preview.861": {
+    "metric": "part3_controlled_slopes-v02.csv#1/races",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "35"
+  },
+  "af2.preview.862": {
+    "metric": "part3_controlled_slopes-v02.csv#1/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "3.8"
+  },
+  "af2.preview.863": {
+    "metric": "part3_controlled_slopes-v02.csv#1/lo_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "2.5"
+  },
+  "af2.preview.864": {
+    "metric": "part3_controlled_slopes-v02.csv#1/hi_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "5.2"
+  },
+  "af2.preview.865": {
+    "metric": "part3_controlled_slopes-v02.csv#2/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "4.1"
+  },
+  "af2.preview.866": {
+    "metric": "part3_controlled_slopes-v02.csv#2/lo_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "1.9"
+  },
+  "af2.preview.867": {
+    "metric": "part3_controlled_slopes-v02.csv#2/hi_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "6.3"
+  },
+  "af2.preview.868": {
+    "metric": "part3_controlled_slopes-v02.csv#4/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "4.5"
+  },
+  "af2.preview.869": {
+    "metric": "part3_controlled_slopes-v02.csv#4/lo_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "2.9"
+  },
+  "af2.preview.870": {
+    "metric": "part3_controlled_slopes-v02.csv#4/hi_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "6.1"
+  },
+  "af2.preview.871": {
+    "metric": "part3_controlled_slopes-v02.csv#4/n",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "192"
+  },
+  "af2.preview.872": {
+    "metric": "part3_controlled_slopes-v02.csv#6/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "3.8"
+  },
+  "af2.preview.873": {
+    "metric": "part3_controlled_slopes-v02.csv#6/lo_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "2.5"
+  },
+  "af2.preview.874": {
+    "metric": "part3_controlled_slopes-v02.csv#6/hi_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "5.1"
+  },
+  "af2.preview.875": {
+    "metric": "part3_controlled_slopes-v02.csv#7/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "4.6"
+  },
+  "af2.preview.877": {
+    "metric": "part3_controlled_slopes-v02.csv#7/lo_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "3.0"
+  },
+  "af2.preview.878": {
+    "metric": "part3_controlled_slopes-v02.csv#7/hi_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "6.2"
+  },
+  "af2.preview.879": {
+    "metric": "part3_controlled_slopes-v02.csv#8/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "3.4"
+  },
+  "af2.preview.880": {
+    "metric": "part3_controlled_slopes-v02.csv#8/lo_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "1.4"
+  },
+  "af2.preview.881": {
+    "metric": "part3_controlled_slopes-v02.csv#8/hi_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "5.5"
+  },
+  "af2.preview.882": {
+    "metric": "part3_controlled_slopes-v02.csv#9/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "3.3"
+  },
+  "af2.preview.884": {
+    "metric": "part3_controlled_slopes-v02.csv#9/lo_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "1.1"
+  },
+  "af2.preview.885": {
+    "metric": "part3_controlled_slopes-v02.csv#9/hi_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "5.4"
+  },
+  "af2.preview.886": {
+    "metric": "part3_controlled_slopes-v02.csv#11/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "4.5"
+  },
+  "af2.preview.887": {
+    "metric": "part3_controlled_slopes-v02.csv#11/lo_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "2.7"
+  },
+  "af2.preview.888": {
+    "metric": "part3_controlled_slopes-v02.csv#11/hi_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "6.3"
+  },
+  "af2.preview.889": {
+    "metric": "part3_controlled_slopes-v02.csv#12/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "4.5"
+  },
+  "af2.preview.890": {
+    "metric": "part3_controlled_slopes-v02.csv#12/lo_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "2.7"
+  },
+  "af2.preview.891": {
+    "metric": "part3_controlled_slopes-v02.csv#12/hi_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "6.2"
+  },
+  "af2.preview.892": {
+    "metric": "part3_controlled_slopes-v02.csv#13/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "3.4"
+  },
+  "af2.preview.893": {
+    "metric": "part3_controlled_slopes-v02.csv#13/lo_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "1.4"
+  },
+  "af2.preview.894": {
+    "metric": "part3_controlled_slopes-v02.csv#13/hi_race",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "5.4"
+  },
+  "af2.preview.895": {
+    "metric": "part3_controlled_slopes-v02.csv#14/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "3.2"
+  },
+  "af2.preview.896": {
+    "metric": "part3_controlled_slopes-v02.csv#15/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "4.2"
+  },
+  "af2.preview.897": {
+    "metric": "part3_controlled_slopes-v02.csv#16/b",
+    "formula": "value",
+    "source": "part3_controlled_slopes-v02.csv",
+    "stage": "lane_validation",
+    "token": "6.0"
+  },
+  "af2.preview.899": {
+    "metric": "part2_segment_slopes-v01.csv#1/b",
+    "formula": "value",
+    "source": "part2_segment_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "-0.8"
+  },
+  "af2.preview.902": {
+    "metric": "part2_segment_slopes-v01.csv#1/lo",
+    "formula": "value",
+    "source": "part2_segment_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "-5.7"
+  },
+  "af2.preview.903": {
+    "metric": "part2_segment_slopes-v01.csv#1/hi",
+    "formula": "value",
+    "source": "part2_segment_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "4.1"
+  },
+  "af2.preview.904": {
+    "metric": "part2_segment_slopes-v01.csv#2/b",
+    "formula": "value",
+    "source": "part2_segment_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "5.3"
+  },
+  "af2.preview.907": {
+    "metric": "part2_segment_slopes-v01.csv#2/lo",
+    "formula": "value",
+    "source": "part2_segment_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "2.4"
+  },
+  "af2.preview.908": {
+    "metric": "part2_segment_slopes-v01.csv#2/hi",
+    "formula": "value",
+    "source": "part2_segment_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "8.2"
+  },
+  "af2.preview.909": {
+    "metric": "part2_segment_slopes-v01.csv#1/sound_only_max_ms_per_lane",
+    "formula": "value",
+    "source": "part2_segment_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "3.6"
+  },
+  "af2.preview.913": {
+    "metric": "part2_cv_summary-v01.csv#3/rmse_per_start",
+    "formula": "value",
+    "source": "part2_cv_summary-v01.csv",
+    "stage": "lane_validation",
+    "token": "21.31"
+  },
+  "af2.preview.914": {
+    "metric": "part2_cv_summary-v01.csv#4/rmse_per_start",
+    "formula": "value",
+    "source": "part2_cv_summary-v01.csv",
+    "stage": "lane_validation",
+    "token": "21.33"
+  },
+  "af2.preview.915": {
+    "metric": "part2_cv_summary-v01.csv#2/rmse_per_start",
+    "formula": "value",
+    "source": "part2_cv_summary-v01.csv",
+    "stage": "lane_validation",
+    "token": "21.38"
+  },
+  "af2.preview.916": {
+    "metric": "part2_cv_summary-v01.csv#1/rmse_per_start",
+    "formula": "value",
+    "source": "part2_cv_summary-v01.csv",
+    "stage": "lane_validation",
+    "token": "23.07"
+  },
+  "af2.preview.920": {
+    "metric": "part1_predictions-v01.csv#2/predicted_b",
+    "formula": "value",
+    "source": "part1_predictions-v01.csv",
+    "stage": "lane_validation",
+    "token": "1.1"
+  },
+  "af2.preview.922": {
+    "metric": "min(lo)/max(hi) across the two source placements",
+    "formula": "min(lo)/max(hi) across the two source placements",
+    "source": "110mH_line",
+    "stage": "lane_validation",
+    "token": "0.7",
+    "op": "min"
+  },
+  "af2.preview.923": {
+    "metric": "min(lo)/max(hi) across the two source placements",
+    "formula": "min(lo)/max(hi) across the two source placements",
+    "source": "110mH_line",
+    "stage": "lane_validation",
+    "token": "3.4",
+    "op": "max"
+  },
+  "af2.preview.924": {
+    "metric": "part1_predictions-v01.csv#3/predicted_b",
+    "formula": "value",
+    "source": "part1_predictions-v01.csv",
+    "stage": "lane_validation",
+    "token": "-0.3"
+  },
+  "af2.preview.925": {
+    "metric": "part1_predictions-v01.csv#6/predicted_b",
+    "formula": "value",
+    "source": "part1_predictions-v01.csv",
+    "stage": "lane_validation",
+    "token": "-0.4"
+  },
+  "af2.preview.927": {
+    "metric": "part1_observed_slopes-v01.csv#2/b",
+    "formula": "value",
+    "source": "part1_observed_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "1.1"
+  },
+  "af2.preview.928": {
+    "metric": "part1_observed_slopes-v01.csv#2/lo",
+    "formula": "value",
+    "source": "part1_observed_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "-1.6"
+  },
+  "af2.preview.929": {
+    "metric": "part1_observed_slopes-v01.csv#2/hi",
+    "formula": "value",
+    "source": "part1_observed_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "3.9"
+  },
+  "af2.preview.930": {
+    "metric": "part1_observed_slopes-v01.csv#2/n",
+    "formula": "value",
+    "source": "part1_observed_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "72"
+  },
+  "af2.preview.931": {
+    "metric": "part1_observed_slopes-v01.csv#3/b",
+    "formula": "value",
+    "source": "part1_observed_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "-0.5"
+  },
+  "af2.preview.932": {
+    "metric": "part1_observed_slopes-v01.csv#3/lo",
+    "formula": "value",
+    "source": "part1_observed_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "-1.9"
+  },
+  "af2.preview.933": {
+    "metric": "part1_observed_slopes-v01.csv#3/hi",
+    "formula": "value",
+    "source": "part1_observed_slopes-v01.csv",
+    "stage": "lane_validation",
+    "token": "0.9"
+  },
+  "af2.preview.935": {
+    "metric": "part1_line_difference_studentized-v01.csv#1/b",
+    "formula": "value",
+    "source": "part1_line_difference_studentized-v01.csv",
+    "stage": "lane_validation",
+    "token": "2.7"
+  },
+  "af2.preview.936": {
+    "metric": "part1_line_difference_studentized-v01.csv#1/lo",
+    "formula": "value",
+    "source": "part1_line_difference_studentized-v01.csv",
+    "stage": "lane_validation",
+    "token": "-0.3"
+  },
+  "af2.preview.937": {
+    "metric": "part1_line_difference_studentized-v01.csv#1/hi",
+    "formula": "value",
+    "source": "part1_line_difference_studentized-v01.csv",
+    "stage": "lane_validation",
+    "token": "5.3"
+  },
+  "af2.preview.938": {
+    "metric": "part1_line_difference_studentized-v01.csv#1/p_bootstrap_t",
+    "formula": "value",
+    "source": "part1_line_difference_studentized-v01.csv",
+    "stage": "lane_validation",
+    "token": "0.06"
+  },
+  "af2.preview.943": {
+    "metric": "part4_finishing_headlines-v02.csv#1/b",
+    "formula": "value",
+    "source": "part4_finishing_headlines-v02.csv",
+    "stage": "lane_validation",
+    "token": "4.8"
+  },
+  "af2.preview.944": {
+    "metric": "part4_finishing_headlines-v02.csv#1/lo",
+    "formula": "value",
+    "source": "part4_finishing_headlines-v02.csv",
+    "stage": "lane_validation",
+    "token": "-4.7"
+  },
+  "af2.preview.945": {
+    "metric": "part4_finishing_headlines-v02.csv#1/hi",
+    "formula": "value",
+    "source": "part4_finishing_headlines-v02.csv",
+    "stage": "lane_validation",
+    "token": "14.3"
+  },
+  "af2.preview.946": {
+    "metric": "part4_finishing_headlines-v02.csv#1/n",
+    "formula": "value",
+    "source": "part4_finishing_headlines-v02.csv",
+    "stage": "lane_validation",
+    "token": "181"
+  },
+  "af2.preview.947": {
+    "metric": "part4_finishing_headlines-v02.csv#2/b",
+    "formula": "value",
+    "source": "part4_finishing_headlines-v02.csv",
+    "stage": "lane_validation",
+    "token": "1.0"
+  },
+  "af2.preview.948": {
+    "metric": "part4_finishing_headlines-v02.csv#2/lo",
+    "formula": "value",
+    "source": "part4_finishing_headlines-v02.csv",
+    "stage": "lane_validation",
+    "token": "-7.9"
+  },
+  "af2.preview.949": {
+    "metric": "part4_finishing_headlines-v02.csv#2/hi",
+    "formula": "value",
+    "source": "part4_finishing_headlines-v02.csv",
+    "stage": "lane_validation",
+    "token": "10.0"
+  },
+  "af2.preview.950": {
+    "metric": "part4_finishing_headlines-v02.csv#1/mde80_fixed_se",
+    "formula": "value",
+    "source": "part4_finishing_headlines-v02.csv",
+    "stage": "lane_validation",
+    "token": "13"
+  },
+  "af2.preview.953": {
+    "metric": "capture.search1_included",
+    "formula": "identity",
+    "source": "summary.json#search1_included",
+    "stage": "baseline",
+    "token": "40"
+  },
+  "af2.preview.954": {
+    "metric": "search.protocol_day",
+    "formula": "identity",
+    "source": "summary.json#protocol_day",
+    "stage": "baseline",
+    "token": "30"
+  },
+  "af2.preview.960": {
+    "metric": "search.original_records",
+    "formula": "identity",
+    "source": "summary.json#original_records",
+    "stage": "baseline",
+    "token": "558"
+  },
+  "af2.preview.965": {
+    "metric": "search.seeds",
+    "formula": "identity",
+    "source": "summary.json#seeds",
+    "stage": "baseline",
+    "token": "eight"
+  },
+  "af2.preview.966": {
+    "metric": "search.records",
+    "formula": "identity",
+    "source": "summary.json#records",
+    "stage": "baseline",
+    "token": "3,135"
+  },
+  "af2.preview.967": {
+    "metric": "capture.search2_included",
+    "formula": "identity",
+    "source": "summary.json#search2_included",
+    "stage": "baseline",
+    "token": "36"
+  },
+  "af2.preview.968": {
+    "metric": "capture.confirmed_overlap",
+    "formula": "identity",
+    "source": "summary.json#confirmed_overlap",
+    "stage": "baseline",
+    "token": "32"
+  },
+  "af2.preview.969": {
+    "metric": "capture.search2_included",
+    "formula": "identity",
+    "source": "summary.json#search2_included",
+    "stage": "baseline",
+    "token": "36"
+  },
+  "af2.preview.970": {
+    "metric": "capture.search1_included",
+    "formula": "identity",
+    "source": "summary.json#search1_included",
+    "stage": "baseline",
+    "token": "40"
+  },
+  "af2.preview.971": {
+    "metric": "capture.probable_additional_title_links",
+    "formula": "identity",
+    "source": "summary.json#probable_additional_title_links",
+    "stage": "baseline",
+    "token": "three"
+  },
+  "af2.preview.972": {
+    "metric": "capture.search1_included",
+    "formula": "identity",
+    "source": "summary.json#search1_included",
+    "stage": "baseline",
+    "token": "40"
+  },
+  "af2.preview.982": {
+    "metric": "wind_all.ALL.rounds_reproduced",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "86"
+  },
+  "af2.preview.983": {
+    "metric": "wind_all.ALL.rounds_found",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "105"
+  },
+  "af2.preview.984": {
+    "metric": "wind_all.100m.changed_places",
+    "formula": "identity",
+    "source": "summary.csv#100m",
+    "stage": "baseline",
+    "token": "8"
+  },
+  "af2.preview.985": {
+    "metric": "wind_all.100m.time_places",
+    "formula": "identity",
+    "source": "summary.csv#100m",
+    "stage": "baseline",
+    "token": "92"
+  },
+  "af2.preview.987": {
+    "metric": "wind_all.200m.changed_places",
+    "formula": "identity",
+    "source": "summary.csv#200m",
+    "stage": "baseline",
+    "token": "9"
+  },
+  "af2.preview.988": {
+    "metric": "wind_all.200m.time_places",
+    "formula": "identity",
+    "source": "summary.csv#200m",
+    "stage": "baseline",
+    "token": "83"
+  },
+  "af2.preview.990": {
+    "metric": "wind_all.100mH.changed_places",
+    "formula": "identity",
+    "source": "summary.csv#100mH",
+    "stage": "baseline",
+    "token": "6"
+  },
+  "af2.preview.991": {
+    "metric": "wind_all.100mH.time_places",
+    "formula": "identity",
+    "source": "summary.csv#100mH",
+    "stage": "baseline",
+    "token": "39"
+  },
+  "af2.preview.993": {
+    "metric": "wind_all.110mH.changed_places",
+    "formula": "identity",
+    "source": "summary.csv#110mH",
+    "stage": "baseline",
+    "token": "9"
+  },
+  "af2.preview.994": {
+    "metric": "wind_all.110mH.time_places",
+    "formula": "identity",
+    "source": "summary.csv#110mH",
+    "stage": "baseline",
+    "token": "31"
+  },
+  "af2.preview.996": {
+    "metric": "wind_all.100m.changed_final_places",
+    "formula": "identity",
+    "source": "summary.csv#100m",
+    "stage": "baseline",
+    "token": "5"
+  },
+  "af2.preview.997": {
+    "metric": "wind_all.100m.final_time_places",
+    "formula": "identity",
+    "source": "summary.csv#100m",
+    "stage": "baseline",
+    "token": "28"
+  },
+  "af2.preview.998": {
+    "metric": "wind_all.200m.changed_final_places",
+    "formula": "identity",
+    "source": "summary.csv#200m",
+    "stage": "baseline",
+    "token": "3"
+  },
+  "af2.preview.999": {
+    "metric": "wind_all.200m.final_time_places",
+    "formula": "identity",
+    "source": "summary.csv#200m",
+    "stage": "baseline",
+    "token": "33"
+  },
+  "af2.preview.1000": {
+    "metric": "wind_all.100mH.changed_final_places",
+    "formula": "identity",
+    "source": "summary.csv#100mH",
+    "stage": "baseline",
+    "token": "2"
+  },
+  "af2.preview.1001": {
+    "metric": "wind_all.100mH.final_time_places",
+    "formula": "identity",
+    "source": "summary.csv#100mH",
+    "stage": "baseline",
+    "token": "16"
+  },
+  "af2.preview.1002": {
+    "metric": "wind_all.110mH.changed_final_places",
+    "formula": "identity",
+    "source": "summary.csv#110mH",
+    "stage": "baseline",
+    "token": "3"
+  },
+  "af2.preview.1003": {
+    "metric": "wind_all.110mH.final_time_places",
+    "formula": "identity",
+    "source": "summary.csv#110mH",
+    "stage": "baseline",
+    "token": "12"
+  },
+  "af2.preview.1005": {
+    "metric": "wind_all.STRAIGHT_ONLY.changed_places",
+    "formula": "identity",
+    "source": "summary.csv#STRAIGHT_ONLY",
+    "stage": "baseline",
+    "token": "23"
+  },
+  "af2.preview.1006": {
+    "metric": "wind_all.STRAIGHT_ONLY.time_places",
+    "formula": "identity",
+    "source": "summary.csv#STRAIGHT_ONLY",
+    "stage": "baseline",
+    "token": "162"
+  },
+  "af2.preview.1007": {
+    "metric": "wind_all.STRAIGHT_ONLY.changed_final_places",
+    "formula": "identity",
+    "source": "summary.csv#STRAIGHT_ONLY",
+    "stage": "baseline",
+    "token": "10"
+  },
+  "af2.preview.1008": {
+    "metric": "wind_all.STRAIGHT_ONLY.final_time_places",
+    "formula": "identity",
+    "source": "summary.csv#STRAIGHT_ONLY",
+    "stage": "baseline",
+    "token": "56"
+  },
+  "af2.preview.1011": {
+    "metric": "wind_all.ALL.changed_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "32"
+  },
+  "af2.preview.1012": {
+    "metric": "wind_cert.certain_field_changes",
+    "formula": "identity",
+    "source": "summary.json#certain_field_changes",
+    "stage": "baseline",
+    "token": "28"
+  },
+  "af2.preview.1013": {
+    "metric": "wind_all.ALL.changed_final_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "13"
+  },
+  "af2.preview.1014": {
+    "metric": "wind_cert.certain_field_final_changes",
+    "formula": "identity",
+    "source": "summary.json#certain_field_final_changes",
+    "stage": "baseline",
+    "token": "10"
+  },
+  "af2.preview.1015": {
+    "metric": "wind_all.ALL.changed_wch_final_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "Eleven"
+  },
+  "af2.preview.1016": {
+    "metric": "wind_all.ALL.changed_final_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "13"
+  },
+  "af2.preview.1017": {
+    "metric": "wind_all.ALL.changed_og_final_places",
+    "formula": "identity",
+    "source": "summary.csv#ALL",
+    "stage": "baseline",
+    "token": "two"
+  },
+  "af2.preview.1018": {
+    "metric": "new.pairs.count",
+    "formula": "identity",
+    "source": "all-pairs.csv",
+    "stage": "baseline",
+    "token": "2,095"
+  },
+  "af2.preview.1019": {
+    "metric": "new.pairs.athletes",
+    "formula": "identity",
+    "source": "all-pairs.csv",
+    "stage": "baseline",
+    "token": "618"
+  },
+  "af2.preview.1022": {
+    "metric": "new.calibration.100m.b",
+    "formula": "identity",
+    "source": "calibration.csv#100m",
+    "stage": "baseline",
+    "token": "0.85"
+  },
+  "af2.preview.1024": {
+    "metric": "new.calibration.100m.pairs_or_starts",
+    "formula": "identity",
+    "source": "calibration.csv#100m",
+    "stage": "baseline",
+    "token": "749"
+  },
+  "af2.preview.1025": {
+    "metric": "new.calibration.110mH.b",
+    "formula": "identity",
+    "source": "calibration.csv#110mH",
+    "stage": "baseline",
+    "token": "0.63"
+  },
+  "af2.preview.1027": {
+    "metric": "new.calibration.110mH.lo",
+    "formula": "identity",
+    "source": "calibration.csv#110mH",
+    "stage": "baseline",
+    "token": "0.23"
+  },
+  "af2.preview.1028": {
+    "metric": "new.calibration.110mH.hi",
+    "formula": "identity",
+    "source": "calibration.csv#110mH",
+    "stage": "baseline",
+    "token": "1.04"
+  },
+  "af2.preview.1029": {
+    "metric": "new.calibration.ALL.b",
+    "formula": "identity",
+    "source": "calibration.csv#ALL",
+    "stage": "baseline",
+    "token": "0.61"
+  },
+  "af2.preview.1031": {
+    "metric": "new.calibration.ALL.lo",
+    "formula": "identity",
+    "source": "calibration.csv#ALL",
+    "stage": "baseline",
+    "token": "0.15"
+  },
+  "af2.preview.1032": {
+    "metric": "new.calibration.ALL.hi",
+    "formula": "identity",
+    "source": "calibration.csv#ALL",
+    "stage": "baseline",
+    "token": "1.07"
+  },
+  "af2.preview.1033": {
+    "metric": "census-b.csv#1/value",
+    "formula": "value",
+    "source": "census-b.csv",
+    "stage": "wind_held_out",
+    "token": "eight"
+  },
+  "af2.preview.1035": {
+    "metric": "calibration-summary-a.csv#6/pairs",
+    "formula": "value",
+    "source": "calibration-summary-a.csv",
+    "stage": "wind_held_out",
+    "token": "1,987"
+  },
+  "af2.preview.1036": {
+    "metric": "calibration-summary-a.csv#6/athletes",
+    "formula": "value",
+    "source": "calibration-summary-a.csv",
+    "stage": "wind_held_out",
+    "token": "583"
+  },
+  "af2.preview.1037": {
+    "metric": "part1-metrics-a.csv#74/estimate",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.87"
+  },
+  "af2.preview.1039": {
+    "metric": "part1-metrics-a.csv#74/lo",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.59"
+  },
+  "af2.preview.1040": {
+    "metric": "part1-metrics-a.csv#74/hi",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "1.21"
+  },
+  "af2.preview.1041": {
+    "metric": "part1-metrics-a.csv#152/estimate",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.14"
+  },
+  "af2.preview.1043": {
+    "metric": "part1-metrics-a.csv#152/lo",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "-0.86"
+  },
+  "af2.preview.1044": {
+    "metric": "part1-metrics-a.csv#152/hi",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.85"
+  },
+  "af2.preview.1045": {
+    "metric": "part1-metrics-a.csv#313/estimate",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.52"
+  },
+  "af2.preview.1047": {
+    "metric": "part1-metrics-a.csv#313/lo",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "-0.10"
+  },
+  "af2.preview.1048": {
+    "metric": "part1-metrics-a.csv#313/hi",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "1.42"
+  },
+  "af2.preview.1049": {
+    "metric": "part1-metrics-a.csv#394/estimate",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.42"
+  },
+  "af2.preview.1051": {
+    "metric": "part1-metrics-a.csv#394/lo",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "-0.16"
+  },
+  "af2.preview.1052": {
+    "metric": "part1-metrics-a.csv#394/hi",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.97"
+  },
+  "af2.preview.1053": {
+    "metric": "part1-metrics-a.csv#475/estimate",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.57"
+  },
+  "af2.preview.1055": {
+    "metric": "part1-metrics-a.csv#475/lo",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.21"
+  },
+  "af2.preview.1056": {
+    "metric": "part1-metrics-a.csv#475/hi",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "1.03"
+  },
+  "af2.preview.1057": {
+    "metric": "part1-metrics-a.csv#73/estimate",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.96"
+  },
+  "af2.preview.1059": {
+    "metric": "part1-metrics-a.csv#73/lo",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.73"
+  },
+  "af2.preview.1060": {
+    "metric": "part1-metrics-a.csv#73/hi",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "1.06"
+  },
+  "af2.preview.1063": {
+    "metric": "min/max(-beta), family=100m",
+    "formula": "min/max(-beta), family=100m",
+    "source": "fold-models-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.031",
+    "op": "min"
+  },
+  "af2.preview.1064": {
+    "metric": "min/max(-beta), family=100m",
+    "formula": "min/max(-beta), family=100m",
+    "source": "fold-models-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.048",
+    "op": "max"
+  },
+  "af2.preview.1066": {
+    "metric": "heldout-replay-summary-a.csv#54/heldout_changed",
+    "formula": "value",
+    "source": "heldout-replay-summary-a.csv",
+    "stage": "wind_held_out",
+    "token": "20"
+  },
+  "af2.preview.1067": {
+    "metric": "heldout-replay-summary-a.csv#54/time_places",
+    "formula": "value",
+    "source": "heldout-replay-summary-a.csv",
+    "stage": "wind_held_out",
+    "token": "245"
+  },
+  "af2.preview.1068": {
+    "metric": "heldout-replay-summary-a.csv#54/heldout_final_changed",
+    "formula": "value",
+    "source": "heldout-replay-summary-a.csv",
+    "stage": "wind_held_out",
+    "token": "9"
+  },
+  "af2.preview.1069": {
+    "metric": "heldout-replay-summary-a.csv#54/final_time_places",
+    "formula": "value",
+    "source": "heldout-replay-summary-a.csv",
+    "stage": "wind_held_out",
+    "token": "89"
+  },
+  "af2.preview.1079": {
+    "metric": "part1-metrics-a.csv#76/estimate",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.090"
+  },
+  "af2.preview.1080": {
+    "metric": "part1-metrics-a.csv#80/estimate",
+    "formula": "value",
+    "source": "part1-metrics-a.csv",
+    "stage": "wind_held_out",
+    "token": "0.087"
+  },
+  "af2.preview.1081": {
+    "metric": "count(rounds)",
+    "formula": "count(rounds)",
+    "source": "excluded-rounds-a.csv",
+    "stage": "derived",
+    "token": "19"
+  },
+  "af2.preview.1082": {
+    "metric": "sum(time_places)",
+    "formula": "sum(time_places)",
+    "source": "excluded-rounds-a.csv",
+    "stage": "derived",
+    "token": "72"
+  },
+  "af2.preview.1083": {
+    "metric": "count(raw_or_adjusted_cutoff_tie)",
+    "formula": "count(raw_or_adjusted_cutoff_tie)",
+    "source": "excluded-rounds-a.csv",
+    "stage": "derived",
+    "token": "18"
+  },
+  "af2.preview.1085": {
+    "metric": "new.direct.100m.gain",
+    "formula": "identity",
+    "source": "direct-estimates.csv#100m",
+    "stage": "baseline",
+    "token": "0.042"
+  },
+  "af2.preview.1087": {
+    "metric": "new.direct.100m.published_gain",
+    "formula": "identity",
+    "source": "direct-estimates.csv#100m",
+    "stage": "baseline",
+    "token": "0.056"
+  },
+  "af2.preview.1093": {
+    "metric": "new.variant.published_half.final_places_changed",
+    "formula": "identity",
+    "source": "sensitivity.csv#published_half",
+    "stage": "baseline",
+    "token": "7"
+  },
+  "af2.preview.1094": {
+    "metric": "new.variant.published_0.75.final_places_changed",
+    "formula": "identity",
+    "source": "sensitivity.csv#published_0.75",
+    "stage": "baseline",
+    "token": "11"
+  },
+  "af2.preview.1095": {
+    "metric": "new.variant.published.final_places_changed",
+    "formula": "identity",
+    "source": "sensitivity.csv#published",
+    "stage": "baseline",
+    "token": "13"
+  },
+  "af2.preview.1096": {
+    "metric": "new.variant.published_1.25.final_places_changed",
+    "formula": "identity",
+    "source": "sensitivity.csv#published_1.25",
+    "stage": "baseline",
+    "token": "14"
+  },
+  "af2.preview.1097": {
+    "metric": "new.variant.published_1.5.final_places_changed",
+    "formula": "identity",
+    "source": "sensitivity.csv#published_1.5",
+    "stage": "baseline",
+    "token": "15"
+  },
+  "af2.preview.1098": {
+    "metric": "new.variant.own_estimate.final_places_changed",
+    "formula": "identity",
+    "source": "sensitivity.csv#own_estimate",
+    "stage": "baseline",
+    "token": "10"
+  },
+  "af2.preview.1102": {
+    "metric": "guard_width",
+    "formula": "identity",
+    "source": "model.json#u",
+    "stage": "baseline",
+    "token": "15.2"
+  },
+  "af2.preview.1104": {
+    "metric": "model.u",
+    "formula": "identity",
+    "source": "model.json#model.u",
+    "stage": "baseline",
+    "token": "9.26"
+  },
+  "af2.preview.1110": {
+    "metric": "prospective_history_count",
+    "formula": "identity",
+    "source": "timeline.csv#history-championships",
+    "stage": "baseline",
+    "token": "nine"
+  },
+  "af2.preview.1119": {
+    "metric": "derived.grid.middle_starts",
+    "formula": "identity",
+    "source": "prospective.py#alarms",
+    "stage": "baseline",
+    "token": "25"
+  },
+  "af2.preview.1120": {
+    "metric": "derived.grid.middle_shift_ms",
+    "formula": "identity",
+    "source": "prospective.py#alarms",
+    "stage": "baseline",
+    "token": "10"
+  },
+  "af2.preview.1121": {
+    "metric": "derived.grid.settings",
+    "formula": "identity",
+    "source": "prospective.py#alarms",
+    "stage": "baseline",
+    "token": "nine"
+  },
+  "af2.preview.1122": {
+    "metric": "derived.grid.max_legal_flags",
+    "formula": "identity",
+    "source": "prospective.py#alarms",
+    "stage": "baseline",
+    "token": "no"
+  },
+  "af2.preview.1123": {
+    "metric": "derived.grid.settings",
+    "formula": "identity",
+    "source": "prospective.py#alarms",
+    "stage": "baseline",
+    "token": "nine"
+  },
+  "af2.preview.1125": {
+    "metric": "new.selection.training_championships",
+    "formula": "identity",
+    "source": "selection-lock-f.json",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.1130": {
+    "metric": "new.selection.new_legal_flags",
+    "formula": "identity",
+    "source": "selection-lock-f.json",
+    "stage": "baseline",
+    "token": "no"
+  },
+  "af2.preview.1131": {
+    "metric": "new.selection.min_starts",
+    "formula": "identity",
+    "source": "selection-lock-f.json",
+    "stage": "baseline",
+    "token": "15"
+  },
+  "af2.preview.1132": {
+    "metric": "new.selection.threshold_ms",
+    "formula": "identity",
+    "source": "selection-lock-f.json",
+    "stage": "baseline",
+    "token": "15"
+  },
+  "af2.preview.1134": {
+    "metric": "new.selection.test.alarm_lines",
+    "formula": "identity",
+    "source": "test-alarms-f.csv#selected",
+    "stage": "baseline",
+    "token": "two"
+  },
+  "af2.preview.1135": {
+    "metric": "new.selection.test.reviews",
+    "formula": "identity",
+    "source": "test-grid-f.csv#selected",
+    "stage": "baseline",
+    "token": "two"
+  },
+  "af2.preview.1136": {
+    "metric": "new.selection.test.championships",
+    "formula": "identity",
+    "source": "A-results-f.json",
+    "stage": "baseline",
+    "token": "five"
+  },
+  "af2.preview.1145": {
+    "metric": "search.blind_abstract_n",
+    "formula": "identity",
+    "source": "summary.json#blind_abstract_n",
+    "stage": "baseline",
+    "token": "27"
+  },
+  "af2.preview.1146": {
+    "metric": "search.blind_abstract_exposed",
+    "formula": "identity",
+    "source": "summary.json#blind_abstract_exposed",
+    "stage": "baseline",
+    "token": "26"
+  },
+  "af2.preview.1148": {
+    "metric": "search.first_same_abstract_exposed",
+    "formula": "identity",
+    "source": "summary.json#first_same_abstract_exposed",
+    "stage": "baseline",
+    "token": "22"
+  },
+  "af2.preview.1150": {
+    "metric": "agreement * studies",
+    "formula": "agreement * studies",
+    "source": "check_g.csv",
+    "stage": "statistics",
+    "token": "21"
+  },
+  "af2.preview.1151": {
+    "metric": "check_g.csv#G_settings/studies",
+    "formula": "value",
+    "source": "check_g.csv",
+    "stage": "statistics",
+    "token": "27"
+  },
+  "af2.preview.1153": {
+    "metric": "check_g.csv#G_cell_NY/count",
+    "formula": "value",
+    "source": "check_g.csv",
+    "stage": "statistics",
+    "token": "five"
+  },
+  "af2.preview.1155": {
+    "metric": "check_g.csv#G_settings/second_unclear",
+    "formula": "value",
+    "source": "check_g.csv",
+    "stage": "statistics",
+    "token": "one"
+  },
+  "af2.preview.1159": {
+    "metric": "check_g.csv#G_summary/kappa",
+    "formula": "value",
+    "source": "check_g.csv",
+    "stage": "statistics",
+    "token": "zero"
+  },
+  "af2.preview.1161": {
+    "metric": "calibration_offset_s",
+    "formula": "identity",
+    "source": "hold_annotations.csv#gun-minus-set-minus-ready",
+    "stage": "baseline",
+    "token": "0.52"
+  },
+  "af2.preview.1162": {
+    "metric": "calibration_n",
+    "formula": "identity",
+    "source": "hold_annotations.csv#paired-valid",
+    "stage": "baseline",
+    "token": "22"
+  },
+  "af2.preview.1163": {
+    "metric": "calibration_champs",
+    "formula": "identity",
+    "source": "hold_annotations.csv#paired-valid",
+    "stage": "baseline",
+    "token": "three"
+  },
+  "af2.preview.1166": {
+    "metric": "eugene_rho_thresholds.csv#1/alpha_ms",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "-21.4"
+  },
+  "af2.preview.1169": {
+    "metric": "eugene_rho_thresholds.csv#1/alpha_low_ms",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "-23.4"
+  },
+  "af2.preview.1170": {
+    "metric": "eugene_rho_thresholds.csv#1/alpha_high_ms",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "-19.4"
+  },
+  "af2.preview.1171": {
+    "metric": "eugene_rho_thresholds.csv#4/alpha_ms",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "-19.2"
+  },
+  "af2.preview.1173": {
+    "metric": "eugene_rho_thresholds.csv#4/alpha_low_ms",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "-25.0"
+  },
+  "af2.preview.1174": {
+    "metric": "eugene_rho_thresholds.csv#4/alpha_high_ms",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "-13.6"
+  },
+  "af2.preview.1177": {
+    "metric": "eugene_rho_thresholds.csv#3/rho_star",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "0.67"
+  },
+  "af2.preview.1178": {
+    "metric": "eugene_rho_thresholds.csv#3/rho_star_low",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "0.64"
+  },
+  "af2.preview.1179": {
+    "metric": "eugene_rho_thresholds.csv#3/rho_star_high",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "0.70"
+  },
+  "af2.preview.1180": {
+    "metric": "eugene_rho_thresholds.csv#2/rho_star",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "0.77"
+  },
+  "af2.preview.1181": {
+    "metric": "eugene_rho_thresholds.csv#2/rho_star_low",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "0.74"
+  },
+  "af2.preview.1182": {
+    "metric": "eugene_rho_thresholds.csv#2/rho_star_high",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "0.79"
+  },
+  "af2.preview.1183": {
+    "metric": "eugene_rho_thresholds.csv#1/rho_star",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "0.81"
+  },
+  "af2.preview.1184": {
+    "metric": "eugene_rho_thresholds.csv#1/rho_star_low",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "0.79"
+  },
+  "af2.preview.1185": {
+    "metric": "eugene_rho_thresholds.csv#1/rho_star_high",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "0.83"
+  },
+  "af2.preview.1186": {
+    "metric": "eugene_rho_thresholds.csv#4/rho_star",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "0.95"
+  },
+  "af2.preview.1187": {
+    "metric": "eugene_rho_thresholds.csv#4/rho_star_low",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "0.93"
+  },
+  "af2.preview.1188": {
+    "metric": "eugene_rho_thresholds.csv#4/rho_star_high",
+    "formula": "value",
+    "source": "eugene_rho_thresholds.csv",
+    "stage": "attribution",
+    "token": "0.96"
+  },
+  "af2.preview.1189": {
+    "metric": "reading_seconds_93",
+    "formula": "reading_seconds_93",
+    "source": "starts.csv#recorded-near-limit",
+    "stage": "derived",
+    "token": "0.093"
+  },
+  "af2.preview.1190": {
+    "metric": "reading_seconds_95",
+    "formula": "reading_seconds_95",
+    "source": "starts.csv#recorded-near-limit",
+    "stage": "derived",
+    "token": "0.095"
+  },
+  "af2.preview.1191": {
+    "metric": "reading_seconds_96",
+    "formula": "reading_seconds_96",
+    "source": "starts.csv#recorded-near-limit",
+    "stage": "derived",
+    "token": "0.096"
+  },
+  "af2.preview.1192": {
+    "metric": "reading_seconds_99",
+    "formula": "reading_seconds_99",
+    "source": "starts.csv#recorded-near-limit",
+    "stage": "derived",
+    "token": "0.099"
+  },
+  "af2.preview.1198": {
+    "metric": "item3_model.csv#1/under100_at_or_above_R_per_1000",
+    "formula": "value",
+    "source": "item3_model.csv",
+    "stage": "independent_attribution",
+    "token": "13.5"
+  },
+  "af2.preview.1199": {
+    "metric": "item3_model.csv#2/under100_at_or_above_R_per_1000",
+    "formula": "value",
+    "source": "item3_model.csv",
+    "stage": "independent_attribution",
+    "token": "13.0"
+  },
+  "af2.preview.1200": {
+    "metric": "item3_model.csv#3/under100_at_or_above_R_per_1000",
+    "formula": "value",
+    "source": "item3_model.csv",
+    "stage": "independent_attribution",
+    "token": "11.4"
+  },
+  "af2.preview.1201": {
+    "metric": "item3_model.csv#4/under100_at_or_above_R_per_1000",
+    "formula": "value",
+    "source": "item3_model.csv",
+    "stage": "independent_attribution",
+    "token": "7.8"
+  },
+  "af2.preview.1209": {
+    "metric": "item3_model.csv#1/median_current_per_1000",
+    "formula": "value",
+    "source": "item3_model.csv",
+    "stage": "independent_attribution",
+    "token": "0.29"
+  },
+  "af2.preview.1216": {
+    "metric": "minimum crossing / enclosing grid bracket",
+    "formula": "minimum crossing / enclosing grid bracket",
+    "source": "crossings_base.csv",
+    "stage": "derived",
+    "token": "0.75",
+    "cross_scope": "nine",
+    "op": "floor-min"
+  },
+  "af2.preview.1217": {
+    "metric": "maximum crossing / enclosing grid bracket",
+    "formula": "maximum crossing / enclosing grid bracket",
+    "source": "crossings_base.csv",
+    "stage": "derived",
+    "token": "0.80",
+    "cross_scope": "nine",
+    "op": "ceil-max"
+  },
+  "af2.preview.1220": {
+    "metric": "minimum crossing / enclosing grid bracket",
+    "formula": "minimum crossing / enclosing grid bracket",
+    "source": "crossings_base.csv",
+    "stage": "derived",
+    "token": "0.78",
+    "cross_scope": "WCH2022",
+    "op": "min"
+  },
+  "af2.preview.1221": {
+    "metric": "maximum crossing / enclosing grid bracket",
+    "formula": "maximum crossing / enclosing grid bracket",
+    "source": "crossings_base.csv",
+    "stage": "derived",
+    "token": "0.82",
+    "cross_scope": "WCH2022",
+    "op": "max"
+  },
+  "af2.preview.1222": {
+    "metric": "crossings_base.csv#X0025/stops_helping_interpolated",
+    "formula": "value",
+    "source": "crossings_base.csv",
+    "stage": "attribution",
+    "token": "0.10"
+  },
+  "af2.preview.1223": {
+    "metric": "crossings_base.csv#X0027/stops_helping_interpolated",
+    "formula": "value",
+    "source": "crossings_base.csv",
+    "stage": "attribution",
+    "token": "0.37"
+  },
+  "af2.preview.1224": {
+    "metric": "crossings_base.csv#X0029/stops_helping_interpolated",
+    "formula": "value",
+    "source": "crossings_base.csv",
+    "stage": "attribution",
+    "token": "0.65"
+  },
+  "af2.preview.1228": {
+    "metric": "targeted_review_invariant.csv#Q0001/scenario_rows",
+    "formula": "value",
+    "source": "targeted_review_invariant.csv",
+    "stage": "attribution",
+    "token": "9,840"
+  },
+  "af2.preview.1229": {
+    "metric": "sum(scenarios)",
+    "formula": "value",
+    "source": "minimax_sensitivity_summary.csv",
+    "stage": "declared",
+    "token": "1,200"
+  },
+  "af2.preview.1232": {
+    "metric": "minimax_sensitivity_summary.csv#U0006/scenarios",
+    "formula": "value",
+    "source": "minimax_sensitivity_summary.csv",
+    "stage": "attribution",
+    "token": "916"
+  },
+  "af2.preview.1233": {
+    "metric": "sum(alarm_test_scenarios)",
+    "formula": "value",
+    "source": "minimax_sensitivity_summary.csv",
+    "stage": "declared",
+    "token": "181"
+  },
+  "af2.preview.1234": {
+    "metric": "robust_over_all_dials.csv#Z0022/maximum_regret_over_all_dials",
+    "formula": "value",
+    "source": "robust_over_all_dials.csv",
+    "stage": "attribution",
+    "token": "0.78"
+  },
+  "af2.preview.1235": {
+    "metric": "robust_over_all_dials.csv#Z0018/maximum_regret_over_all_dials",
+    "formula": "value",
+    "source": "robust_over_all_dials.csv",
+    "stage": "attribution",
+    "token": "0.85"
+  },
+  "af2.preview.1236": {
+    "metric": "robust_over_all_dials.csv#Z0017/maximum_regret_over_all_dials",
+    "formula": "value",
+    "source": "robust_over_all_dials.csv",
+    "stage": "attribution",
+    "token": "0.89"
+  },
+  "af2.preview.1237": {
+    "metric": "robust_over_all_dials.csv#Z0019/maximum_regret_over_all_dials",
+    "formula": "value",
+    "source": "robust_over_all_dials.csv",
+    "stage": "attribution",
+    "token": "1.02"
+  },
+  "af2.preview.1238": {
+    "metric": "robust_over_all_dials.csv#Z0001/maximum_regret_over_all_dials",
+    "formula": "value",
+    "source": "robust_over_all_dials.csv",
+    "stage": "attribution",
+    "token": "1.32"
+  },
+  "af2.preview.1239": {
+    "metric": "robust_over_all_dials.csv#Z0021/maximum_regret_over_all_dials",
+    "formula": "value",
+    "source": "robust_over_all_dials.csv",
+    "stage": "attribution",
+    "token": "1.82"
+  },
+  "af2.preview.1240": {
+    "metric": "robust_over_all_dials.csv#Z0010/maximum_regret_over_all_dials",
+    "formula": "value",
+    "source": "robust_over_all_dials.csv",
+    "stage": "attribution",
+    "token": "2.84"
+  },
+  "af2.preview.1242": {
+    "metric": "purpose_test_summary-b.csv#Y0003/W",
+    "formula": "value",
+    "source": "purpose_test_summary-b.csv",
+    "stage": "attribution",
+    "token": "0.05"
+  },
+  "af2.preview.1243": {
+    "metric": "purpose_test_summary-b.csv#Y0011/W",
+    "formula": "value",
+    "source": "purpose_test_summary-b.csv",
+    "stage": "attribution",
+    "token": "0.43"
+  },
+  "af2.preview.1251": {
+    "metric": "published_thousandths_thresholds.csv#2/strict_flip_boundary_share",
+    "formula": "value*100",
+    "source": "published_thousandths_thresholds.csv",
+    "stage": "attribution",
+    "token": "44%"
+  },
+  "af2.preview.1253": {
+    "metric": "lane_gap * central lane slope",
+    "formula": "lane_gap * central lane slope",
+    "source": "facts.json; scenario_manifest.json",
+    "stage": "derived",
+    "token": "11.4"
+  },
+  "af2.preview.1255": {
+    "metric": "item4_half_probability.csv#1/g_half_ms / 3.8 * 100",
+    "formula": "item4_half_probability.csv#1/g_half_ms / 3.8 * 100",
+    "source": "item4_half_probability.csv",
+    "stage": "derived",
+    "token": "26%"
+  },
+  "af2.preview.1274": {
+    "metric": "report-shifts.csv#R000002/end_detection_min",
+    "formula": "value*100",
+    "source": "report-shifts.csv",
+    "stage": "alarm",
+    "token": "5"
+  },
+  "af2.preview.1275": {
+    "metric": "report-shifts.csv#R000002/end_detection_max",
+    "formula": "value*100",
+    "source": "report-shifts.csv",
+    "stage": "alarm",
+    "token": "13%"
+  },
+  "af2.preview.1280": {
+    "metric": "report-shifts.csv#R000004/day1_detection_min",
+    "formula": "value*100",
+    "source": "report-shifts.csv",
+    "stage": "alarm",
+    "token": "45"
+  },
+  "af2.preview.1281": {
+    "metric": "report-shifts.csv#R000004/day1_detection_max",
+    "formula": "value*100",
+    "source": "report-shifts.csv",
+    "stage": "alarm",
+    "token": "48%"
+  },
+  "af2.preview.1286": {
+    "metric": "report-shifts.csv#R000004/end_detection_min",
+    "formula": "value*100",
+    "source": "report-shifts.csv",
+    "stage": "alarm",
+    "token": "73"
+  },
+  "af2.preview.1287": {
+    "metric": "report-shifts.csv#R000004/end_detection_max",
+    "formula": "value*100",
+    "source": "report-shifts.csv",
+    "stage": "alarm",
+    "token": "82%"
+  },
+  "af2.preview.1288": {
+    "metric": "report-shifts.csv#R000005/end_detection_min * 100",
+    "formula": "report-shifts.csv#R000005/end_detection_min * 100",
+    "source": "report-shifts.csv",
+    "stage": "alarm",
+    "token": "99%"
+  },
+  "af2.preview.1289": {
+    "metric": "report-shifts.csv#R000006/end_detection_min * 100",
+    "formula": "report-shifts.csv#R000006/end_detection_min * 100",
+    "source": "report-shifts.csv",
+    "stage": "alarm",
+    "token": "99.9%"
+  },
+  "af2.preview.1306": {
+    "metric": "championships",
+    "formula": "championships",
+    "source": "starts.csv",
+    "stage": "baseline",
+    "token": "18"
+  },
+  "af2.preview.1307": {
+    "metric": "era_champs",
+    "formula": "era_champs",
+    "source": "starts.csv#recorded-false-starts",
+    "stage": "baseline",
+    "token": "12"
+  },
+  "af2.preview.1309": {
+    "metric": "count_modern",
+    "formula": "count_modern",
+    "source": "starts.csv#modern-championships",
+    "stage": "baseline",
+    "token": "10"
+  },
+  "af2.preview.1311": {
+    "metric": "prospective_history_count",
+    "formula": "prospective_history_count",
+    "source": "timeline.csv#history-championships",
+    "stage": "baseline",
+    "token": "9"
+  },
+  "af2.preview.1316": {
+    "metric": "count_outdoor_champs",
+    "formula": "count_outdoor_champs",
+    "source": "marks.csv",
+    "stage": "baseline",
+    "token": "8"
+  },
+  "af2.preview.1318": {
+    "metric": "force_traces/count_unique(championship)",
+    "formula": "force_traces/count_unique(championship)",
+    "source": "hold-coverage.csv",
+    "stage": "definitions",
+    "token": "5"
+  },
+  "af2.preview.1321": {
+    "metric": "hold_analysis/count_unique(championship)",
+    "formula": "hold_analysis/count_unique(championship)",
+    "source": "hold-coverage.csv",
+    "stage": "definitions",
+    "token": "4"
+  },
+  "af2.preview.1326": {
+    "metric": "prospective_history_count",
+    "formula": "identity",
+    "source": "timeline.csv#history-championships",
+    "stage": "baseline",
+    "token": "nine"
+  },
+  "af2.preview.1334": {
+    "metric": "fs_near",
+    "formula": "identity",
+    "source": "starts.csv#recorded-false-starts",
+    "stage": "baseline",
+    "token": "four"
+  },
+  "af2.preview.1340": {
+    "metric": "medals_slope_low",
+    "formula": "value",
+    "source": "medals.py#SLOPES",
+    "stage": "baseline",
+    "token": "2.5"
+  },
+  "af2.preview.1341": {
+    "metric": "medals_slope_central",
+    "formula": "value",
+    "source": "medals.py#SLOPES",
+    "stage": "baseline",
+    "token": "3.8"
+  },
+  "af2.preview.1342": {
+    "metric": "medals_slope_high",
+    "formula": "value",
+    "source": "medals.py#SLOPES",
+    "stage": "baseline",
+    "token": "5.2"
+  },
+  "af2.final.712": {
+    "metric": "item3_model.csv#1/median_current_per_1000",
+    "formula": "value",
+    "stage": "independent_attribution",
+    "token": "0.29",
+    "source": "item3_model.csv"
+  },
+  "af2.final.713": {
+    "metric": "item3_model.csv#1/median_current_per_1000",
+    "formula": "value",
+    "stage": "independent_attribution",
+    "token": "0.29",
+    "source": "item3_model.csv"
+  },
+  "af2.final.714": {
+    "metric": "item3_model.csv#1/under100_at_or_above_R_per_1000",
+    "formula": "value",
+    "stage": "independent_attribution",
+    "token": "14",
+    "source": "item3_model.csv"
+  },
+  "af2.final.715": {
+    "metric": "item3_model.csv#3/under100_at_or_above_R_per_1000",
+    "formula": "value",
+    "stage": "independent_attribution",
+    "token": "11",
+    "source": "item3_model.csv"
+  },
+  "af2.final.716": {
+    "metric": "item3_model.csv#4/under100_at_or_above_R_per_1000",
+    "formula": "value",
+    "stage": "independent_attribution",
+    "token": "8",
+    "source": "item3_model.csv"
+  },
+  "af2.final.717": {
+    "metric": "part1-metrics-a.csv#313/estimate",
+    "formula": "value",
+    "stage": "wind_held_out",
+    "token": "0.52",
+    "source": "part1-metrics-a.csv"
+  },
+  "af2.final.718": {
+    "metric": "part1-metrics-a.csv#394/estimate",
+    "formula": "value",
+    "stage": "wind_held_out",
+    "token": "0.42",
+    "source": "part1-metrics-a.csv"
+  },
+  "af2.final.719": {
+    "metric": "regret_base.csv#B0051/worst_E",
+    "formula": "value",
+    "stage": "attribution",
+    "token": "0.88",
+    "source": "regret_base.csv"
+  },
+  "af2.final.720": {
+    "metric": "regret_base.csv#B0067/worst_E",
+    "formula": "value",
+    "stage": "attribution",
+    "token": "0.54",
+    "source": "regret_base.csv"
+  },
+  "af2.final.721": {
+    "metric": "regret_base.csv#B0072/worst_E",
+    "formula": "value",
+    "stage": "attribution",
+    "token": "0.41",
+    "source": "regret_base.csv"
+  },
+  "af2.final.722": {
+    "metric": "regret_base.csv#B0069/worst_E",
+    "formula": "value",
+    "stage": "attribution",
+    "token": "0.33",
+    "source": "regret_base.csv"
+  },
+  "af2.final.723": {
+    "metric": "regret_base.csv#B0060/worst_E",
+    "formula": "value",
+    "stage": "attribution",
+    "token": "1.22",
+    "source": "regret_base.csv"
+  },
+  "af2.final.724": {
+    "metric": "check_c-b.csv#C_support/minimum_truncation_ms",
+    "formula": "value",
+    "stage": "statistics",
+    "token": "84.5",
+    "source": "check_c-b.csv"
+  },
+  "af2.final.725": {
+    "metric": "rule-comparison-a.csv#1/heldout_mean",
+    "formula": "value",
+    "stage": "wind_held_out",
+    "token": "21.9",
+    "source": "rule-comparison-a.csv"
+  },
+  "af2.final.726": {
+    "metric": "rule-comparison-a.csv#2/heldout_mean",
+    "formula": "value",
+    "stage": "wind_held_out",
+    "token": "15.4",
+    "source": "rule-comparison-a.csv"
+  },
+  "af2.final.727": {
+    "metric": "rule-comparison-a.csv#3/heldout_mean",
+    "formula": "value",
+    "stage": "wind_held_out",
+    "token": "14.6",
+    "source": "rule-comparison-a.csv"
+  },
+  "af2.final.728": {
+    "metric": "rule-comparison-a.csv#4/heldout_mean",
+    "formula": "value",
+    "stage": "wind_held_out",
+    "token": "15.8",
+    "source": "rule-comparison-a.csv"
+  },
+  "af2.final.729": {
+    "metric": "rule-comparison-a.csv#5/heldout_mean",
+    "formula": "value",
+    "stage": "wind_held_out",
+    "token": "8.4",
+    "source": "rule-comparison-a.csv"
+  },
+  "af3.g.12": {
+    "metric": "abs(record-all-decisions.csv#R022945/estimate_ms)",
+    "formula": "identity",
+    "source": "af_alarm/work/results/record-all-decisions.csv#R022945/estimate_ms; end of each Olympic line first day",
+    "stage": "alarm",
+    "token": "12"
+  },
+  "af3.g.17": {
+    "metric": "abs(record-all-decisions.csv#R022825/estimate_ms)",
+    "formula": "identity",
+    "source": "af_alarm/work/results/record-all-decisions.csv#R022825/estimate_ms; end of each Olympic line first day",
+    "stage": "alarm",
+    "token": "17"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "analysis": "statistics",
+  "quantities": 1761,
+  "passed": 1761,
+  "failed": 0,
+  "tables": [
+    {
+      "file": "check_a-b.csv",
+      "seat_rows": 60046,
+      "stage_rows": 60046
+    },
+    {
+      "file": "check_b.csv",
+      "seat_rows": 40016,
+      "stage_rows": 40016
+    },
+    {
+      "file": "check_c-b.csv",
+      "seat_rows": 40031,
+      "stage_rows": 40031
+    },
+    {
+      "file": "check_d.csv",
+      "seat_rows": 20,
+      "stage_rows": 20
+    },
+    {
+      "file": "check_d2.csv",
+      "seat_rows": 74,
+      "stage_rows": 74
+    },
+    {
+      "file": "check_e.csv",
+      "seat_rows": 12,
+      "stage_rows": 12
+    },
+    {
+      "file": "check_f.csv",
+      "seat_rows": 31,
+      "stage_rows": 31
+    },
+    {
+      "file": "check_g.csv",
+      "seat_rows": 20035,
+      "stage_rows": 20035
+    }
+  ]
+}

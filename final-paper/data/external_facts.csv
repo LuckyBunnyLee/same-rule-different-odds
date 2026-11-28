@@ -1,58 +1,66 @@
-line,kind,token,reason
-16,external regulatory fact,0.001,Published finishing-time resolution [6]; not derived from start/results data.
-20,sporting-history fact,Five,"Historic lead-in or ranking, outside the numerical analysis dataset."
-20,published or sporting-history fact,12.84,Sporting-history fact is not reconstructed from the released start dataset.
-20,sporting-history fact,third,"Historic lead-in or ranking, outside the numerical analysis dataset."
-20,published or sporting-history fact,13.03,Sporting-history fact is not reconstructed from the released start dataset.
-28,external fact,0.1,Rule-book wind reporting/record limit [6]; external regulatory fact.
-28,external fact,2.0,Rule-book wind reporting/record limit [6]; external regulatory fact.
-30,published prior-work fact,five,"The number of championships compared in reference 8 is a supplied publication fact, not a regenerated result of this paper."
-30,published threshold proposal,0.115,Published proposal; source interpretation is outside numerical regeneration.
-36,published prior-work fact,Five,Five championships compared in reference 8; supplied external publication fact.
-132,external fact,five,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
-132,external fact,nine,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
-132,external fact,100,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
-132,external fact,one,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
-132,external fact,100,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
-132,external fact,one,"Published instrumented-block study [19], or title-only statement [20]; external source evidence."
-150,external fact,109,Published sex-specific limits [12]; external source evidence.
-150,external fact,121,Published sex-specific limits [12]; external source evidence.
-172,external fact,1996,Published starting-sound interpretation [21]; external source evidence.
-172,external fact,15,Published lane and sound-intensity findings [14]; external source evidence.
-172,external fact,2004,Published lane and sound-intensity findings [14]; external source evidence.
-172,external fact,18,Published lane and sound-intensity findings [14]; external source evidence.
-172,external fact,80,Published lane and sound-intensity findings [14]; external source evidence.
-172,external fact,120,Published lane and sound-intensity findings [14]; external source evidence.
-180,external fact,0.1,Rule-book wind reporting/record limit [6]; external regulatory fact.
-180,external fact,2.0,Rule-book wind reporting/record limit [6]; external regulatory fact.
-182,published photo-finish margin,0.005,"The 0.005 s margin is a published sporting-history fact in reference 17, not regenerated from rounded hundredths."
-184,external fact,0.01,Published national-record improvement [18].
-260,external fact,16.6,External rule identifier [6]; token 8.4 denotes the complete TR 8.4.1.
-260,external fact,8.4,External rule identifier [6]; token 8.4 denotes the complete TR 8.4.1.
-262,external regulatory fact,0.001,Published finish timing resolution and clock test [6]; not regenerated from start/results data.
-270,bibliographic,Reference 1,Published citation metadata and source interpretation are outside numerical regeneration.
-272,bibliographic,Reference 2,Published citation metadata and source interpretation are outside numerical regeneration.
-274,bibliographic,Reference 3,Published citation metadata and source interpretation are outside numerical regeneration.
-276,bibliographic,Reference 4,Published citation metadata and source interpretation are outside numerical regeneration.
-278,bibliographic,Reference 5,Published citation metadata and source interpretation are outside numerical regeneration.
-280,bibliographic,Reference 6,Published citation metadata and source interpretation are outside numerical regeneration.
-282,bibliographic,Reference 7,Published citation metadata and source interpretation are outside numerical regeneration.
-284,bibliographic,Reference 8,Published citation metadata and source interpretation are outside numerical regeneration.
-286,bibliographic,Reference 9,Published citation metadata and source interpretation are outside numerical regeneration.
-288,bibliographic,Reference 10,Published citation metadata and source interpretation are outside numerical regeneration.
-290,bibliographic,Reference 11,Published citation metadata and source interpretation are outside numerical regeneration.
-292,bibliographic,Reference 12,Published citation metadata and source interpretation are outside numerical regeneration.
-294,bibliographic,Reference 13,Published citation metadata and source interpretation are outside numerical regeneration.
-296,bibliographic,Reference 14,Published citation metadata and source interpretation are outside numerical regeneration.
-298,bibliographic,Reference 15,Published citation metadata and source interpretation are outside numerical regeneration.
-300,bibliographic,Reference 16,Published citation metadata and source interpretation are outside numerical regeneration.
-302,bibliographic,Reference 17,Published citation metadata and source interpretation are outside numerical regeneration.
-304,bibliographic,Reference 18,Published citation metadata and source interpretation are outside numerical regeneration.
-306,bibliographic,Reference 19,Published citation metadata and source interpretation are outside numerical regeneration.
-308,bibliographic,Reference 20,Published citation metadata and source interpretation are outside numerical regeneration.
-310,bibliographic,Reference 21,Published citation metadata and source interpretation are outside numerical regeneration.
-312,bibliographic,Reference 22,Published citation metadata and source interpretation are outside numerical regeneration.
-314,bibliographic,Reference 23,Published citation metadata and source interpretation are outside numerical regeneration.
-316,bibliographic,Reference 24,Published citation metadata and source interpretation are outside numerical regeneration.
-318,bibliographic,Reference 25,Published citation metadata and source interpretation are outside numerical regeneration.
-320,bibliographic,Reference 26,Published citation metadata and source interpretation are outside numerical regeneration.
+line,kind,token,reason,start,end
+16,external regulatory fact,0.001,Published finishing-time resolution [6]; not derived from start/results data.,36,41
+20,sporting-history fact,Five,"Historic lead-in or ranking, outside the numerical analysis dataset.",103,107
+20,published or sporting-history fact,12.84,Sporting-history fact is not reconstructed from the released start dataset.,133,138
+20,sporting-history fact,third,"Historic lead-in or ranking, outside the numerical analysis dataset.",146,151
+20,published or sporting-history fact,13.03,Sporting-history fact is not reconstructed from the released start dataset.,333,338
+28,external fact,0.1,Rule-book wind reporting/record limit [6]; external regulatory fact.,83,86
+28,external fact,2.0,Rule-book wind reporting/record limit [6]; external regulatory fact.,130,133
+30,published prior-work fact,five,"The number of championships compared in reference 8 is a supplied publication fact, not a regenerated result of this paper.",336,340
+30,published threshold proposal,0.115,Published proposal; source interpretation is outside numerical regeneration.,588,593
+36,published prior-work fact,Five,Five championships compared in reference 8; supplied external publication fact.,66,70
+133,external fact,five,"Published instrumented-block study [19], or title-only statement [20]; external source evidence.",95,99
+133,external fact,nine,"Published instrumented-block study [19], or title-only statement [20]; external source evidence.",103,107
+133,external fact,100,"Published instrumented-block study [19], or title-only statement [20]; external source evidence.",133,136
+133,external fact,one,"Published instrumented-block study [19], or title-only statement [20]; external source evidence.",152,155
+151,external fact,109,Published sex-specific limits [12]; external source evidence.,66,69
+151,external fact,121,Published sex-specific limits [12]; external source evidence.,85,88
+173,external fact,1996,Published starting-sound interpretation [21]; external source evidence.,826,830
+173,external fact,15,Published lane and sound-intensity findings [14]; external source evidence.,960,962
+173,external fact,2004,Published lane and sound-intensity findings [14]; external source evidence.,994,998
+173,external fact,18,Published lane and sound-intensity findings [14]; external source evidence.,1072,1074
+173,external fact,80,Published lane and sound-intensity findings [14]; external source evidence.,1086,1088
+173,external fact,120,Published lane and sound-intensity findings [14]; external source evidence.,1093,1096
+185,published photo-finish margin,0.005,"The 0.005 s margin is a published sporting-history fact in reference 17, not regenerated from rounded hundredths.",962,967
+187,external fact,0.01,Published national-record improvement [18].,808,812
+199,external evidence,0.005," Published photo-finish margin, reference 17",421,426
+253,external rule fact,0.001,World Athletics 2024 Technical Rule 19.19: finish-clock synchronization and zero control test; not regenerated.,637,642
+253,external rule fact,zero,World Athletics 2024 Technical Rule 19.19: finish-clock synchronization and zero control test; not regenerated.,683,687
+273,external rule interpretation,2024,"Local RULE-CHECK-2024-a.md and Reference 6: 2024 edition, finish zero control, and interpretation of the two proposed changes requiring new rules.",211,215
+273,external rule interpretation,two,"Local RULE-CHECK-2024-a.md and Reference 6: 2024 edition, finish zero control, and interpretation of the two proposed changes requiring new rules.",232,235
+279,external rule interpretation,zero,"Local RULE-CHECK-2024-a.md and Reference 6: 2024 edition, finish zero control, and interpretation of the two proposed changes requiring new rules.",407,411
+282,external rule identifier,16.6,"2024 Technical Rules; local RULE-CHECK-2024-a.md and Reference 6. Documentary, not regenerated.",309,313
+282,external rule identifier,8.4.1,"World Athletics Competition and Technical Rules, 2024 edition, TR 8.4.1; external regulatory fact, not regenerated.",318,323
+283,external evidence,20," Technical Rules, supplied 2024 edition",250,252
+286,external rule identifier,16.6,"2024 Technical Rules; local RULE-CHECK-2024-a.md and Reference 6. Documentary, not regenerated.",279,283
+286,external rule identifier,8.4.1,"2024 Technical Rules; local RULE-CHECK-2024-a.md and Reference 6. Documentary, not regenerated.",288,293
+288,external regulatory fact,0.001,Published finish timing resolution and clock test [6]; not regenerated from start/results data.,35,40
+288,external rule fact,zero,"2024 rules, zero control and finish resolution; local RULE-CHECK-2024-a.md, Reference 6.",70,74
+296,bibliographic,[1] Track & Field News. Devon Allen's false start DQ raises a furor. July 2022.,"Bibliographic entry; external publication metadata, not regenerated.",0,79
+298,bibliographic,[2] LetsRun.com. The data keeps pouring in and it continues to look bad for World Athletics and great for Devon Allen. July 2022.,"Bibliographic entry; external publication metadata, not regenerated.",0,129
+300,bibliographic,"[3] USATF. USATF NYC Grand Prix provides star-studded performances. June 12, 2022.","Bibliographic entry; external publication metadata, not regenerated.",0,82
+302,bibliographic,"[4] Sports Illustrated. Eagles' Devon Allen disqualified from 110m hurdles final at World Champs. July 18, 2022.","Bibliographic entry; external publication metadata, not regenerated.",0,112
+304,bibliographic,"[5] NBC News. Report on the Olympic women's 100 m final. August 3, 2024.","Bibliographic entry; external publication metadata, not regenerated.",0,72
+306,bibliographic,"[6] World Athletics. Competition and Technical Rules, 2024 edition. TR 8.4.1 (protest against a false start), TR 16.6 to 16.8 (false starts and the Start Information System), TR 17.8 to 17.13 (wind measurement), TR 19.13 and 19.19 (photo finish; zero control test), TR 20 (qualifying by time), CR 31 (records and wind).","Bibliographic entry; external publication metadata, not regenerated.",0,319
+308,bibliographic,"[7] Fiore O, Schifano ED, Yan J. On Devon Allen's disqualification at the 2022 World Track and Field Championships. The American Statistician. 2025;79(4):500-507. doi:10.1080/00031305.2025.2515869.","Bibliographic entry; external publication metadata, not regenerated.",0,197
+310,bibliographic,"[8] Guttormsen AG, Guttormsen S. Cross-championship reaction-time discrepancies undermine the 0.100 s false-start rule (2017-2025). International Journal of Sports Science & Coaching. Published online October 10, 2026. doi:10.1177/17479541261494935.","Bibliographic entry; external publication metadata, not regenerated.",0,249
+312,bibliographic,"[9] Milloz M, Hayes K, Harrison AJ. Sprint start regulation in athletics: a critical review. Sports Medicine. 2021;51(1):21-31. doi:10.1007/s40279-020-01350-4.","Bibliographic entry; external publication metadata, not regenerated.",0,159
+314,bibliographic,"[10] Brosnan KC, Hayes K, Harrison AJ. Effects of false-start disqualification rules on response-times of elite-standard sprinters. Journal of Sports Sciences. 2017;35(10):929-935. doi:10.1080/02640414.2016.1201213.","Bibliographic entry; external publication metadata, not regenerated.",0,215
+316,bibliographic,"[11] Haugen TA, Shalfawi S, Tønnessen E. The effect of different starting procedures on sprinters' reaction time. Journal of Sports Sciences. 2013;31(7):699-705. doi:10.1080/02640414.2012.746724.","Bibliographic entry; external publication metadata, not regenerated.",0,195
+318,bibliographic,"[12] Lipps DB, Galecki AT, Ashton-Miller JA. On the implications of a sex difference in the reaction times of sprinters at the Beijing Olympics. PLoS ONE. 2011;6(10):e26141. doi:10.1371/journal.pone.0026141.","Bibliographic entry; external publication metadata, not regenerated.",0,207
+320,bibliographic,"[13] Tønnessen E, Haugen T, Shalfawi SAI. Reaction time aspects of elite sprinters in athletic world championships. Journal of Strength and Conditioning Research. 2013;27(4):885-892. doi:10.1519/JSC.0b013e31826520c3.","Bibliographic entry; external publication metadata, not regenerated.",0,216
+322,bibliographic,"[14] Brown AM, Kenwell ZR, Maraj BKV, Collins DF. ""Go"" signal intensity influences the sprint start. Medicine & Science in Sports & Exercise. 2008;40(6):1142-1148. doi:10.1249/mss.0b013e31816770e1.","Bibliographic entry; external publication metadata, not regenerated.",0,197
+324,bibliographic,[15] World Athletics. World Rankings Rules: Track & Field Events. 2026. Wind modification of result scores.,"Bibliographic entry; external publication metadata, not regenerated.",0,107
+326,bibliographic,"[16] Moinat M, Fabius O, Emanuel KS. Data-driven quantification of the effect of wind on athletics performance. European Journal of Sport Science. 2018;18(9):1185-1190. doi:10.1080/17461391.2018.1480062.","Bibliographic entry; external publication metadata, not regenerated.",0,203
+328,bibliographic,"[17] Associated Press. Report on the Olympic men's 100 m final, won by 0.005 s. PBS NewsHour, August 4, 2024.","Bibliographic entry; external publication metadata, not regenerated.",0,109
+330,bibliographic,"[18] NPR. Report on the men's 200 m final at the 2022 World Championships. July 22, 2022.","Bibliographic entry; external publication metadata, not regenerated.",0,89
+332,bibliographic,"[19] Pain MTG, Hibbs A. Sprint starts and the minimum auditory reaction time. Journal of Sports Sciences. 2007;25(1):79-86. doi:10.1080/02640410600718004.","Bibliographic entry; external publication metadata, not regenerated.",0,154
+334,bibliographic,"[20] Komi PV, Ishikawa M, Salmi J. IAAF Sprint Start Research Project: is the 100 ms limit still valid? New Studies in Athletics. 2009;24(1):37-47.","Bibliographic entry; external publication metadata, not regenerated.",0,147
+336,bibliographic,"[21] Julin L, Dapena J. Sprinters at the 1996 Olympic Games in Atlanta did not hear the starter's gun through the loudspeakers on the starting blocks. New Studies in Athletics. 2003;18(1):23-27.","Bibliographic entry; external publication metadata, not regenerated.",0,194
+338,bibliographic,[22] Linthorne NP. The effect of wind on 100-m sprint times. Journal of Applied Biomechanics. 1994;10(2):110-131. doi:10.1123/jab.10.2.110.,"Bibliographic entry; external publication metadata, not regenerated.",0,139
+340,bibliographic,"[23] Seiko Group. Seiko and Sports: timing and measurement systems for track and field (starting pistol, starting blocks, start information system). https://www.seiko.co.jp/en/sports/various/. Accessed November 26, 2026.","Bibliographic entry; external publication metadata, not regenerated.",0,220
+342,bibliographic,"[24] Rotkowitz MC. The false start rule in track and field: its flaws and alternatives. Extended abstract, University of Maryland, about 2014. https://mcrotk.github.io/talks/track_extended_abstract_rotkowitz.pdf. Accessed November 27, 2026.","Bibliographic entry; external publication metadata, not regenerated.",0,240
+344,bibliographic,"[25] Bissas A, Walker J, Tucker C, Paradisis G. Biomechanical report for the IAAF World Championships London 2017: 100 m men's. IAAF and Leeds Beckett University; 2018.","Bibliographic entry; external publication metadata, not regenerated.",0,168
+346,bibliographic,"[26] Bissas A, Walker J, Tucker C, Paradisis G. Biomechanical report for the IAAF World Championships London 2017: 100 m women's. IAAF and Leeds Beckett University; 2018.","Bibliographic entry; external publication metadata, not regenerated.",0,170
+374,external evidence,0.005, Published photo-finish margin; not regenerated,314,319
+374,external photo-finish margin,5,Reference 17: 0.005 s margin expressed as 5 ms; supplied external fact.,334,335

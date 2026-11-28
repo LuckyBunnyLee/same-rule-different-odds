@@ -113,7 +113,7 @@ def main():
         text(284,y+8.8,'Missed out',va='baseline',color=TEAL)
         text(349,y+8.8,f'{row.missed_out_printed_s} ({row.missed_out_wind_mps})',va='baseline',color=TEAL)
         text(421,y+8.8,row.missed_out_still_air_s,va='baseline',color=TEAL,fontweight='bold')
-    text(16.38,197,f'All four events: faster in the more favourable wind in {int(plain.faster_in_favourable_wind)} of {int(plain.pairs)} pairs with winds 1 m/s or more apart.',color=GRAY)
+    text(16.38,197,f'All four events: faster in the more favorable wind in {int(plain.faster_in_favourable_wind)} of {int(plain.pairs)} pairs with winds 1 m/s or more apart.',color=GRAY)
     text(16.38,217,'C  Places in finals change\nwhatever the size of the wind effect.',fontsize=9.4,fontweight='bold',linespacing=1.05)
     text(224.64,217,'D  The same 10.24 s run',fontsize=9.4,fontweight='bold')
     c=fig.add_axes([51/W,1-327/H,154/W,72/H])

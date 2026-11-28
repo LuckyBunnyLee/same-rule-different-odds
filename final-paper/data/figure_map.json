@@ -3,54 +3,110 @@
     "number": 1,
     "script": "src/figure_01.py",
     "output": "figure_01",
-    "subject": "Overview"
+    "subject": "Overview",
+    "height_pt": 395.0,
+    "minimum_text_pt": 8,
+    "reference_stem": "fig01_paper-compact-v01",
+    "reference_release": "print-v30",
+    "layout_script": "src/figure_compact.py"
   },
   {
     "number": 2,
     "script": "src/figure_framework.py",
     "output": "figure_framework",
-    "subject": "Framework"
+    "subject": "Framework",
+    "height_pt": 180.0,
+    "minimum_text_pt": 8,
+    "reference_stem": "fig02_framework-compact-v01",
+    "reference_release": "print-v30",
+    "layout_script": "src/figure_compact.py"
   },
   {
     "number": 3,
     "script": "src/figure_02.py",
     "output": "figure_02",
-    "subject": "Athletes and timeline"
+    "subject": "Athletes and timeline",
+    "height_pt": 200.0,
+    "minimum_text_pt": 8,
+    "reference_stem": "fig03_athletes-compact-v01",
+    "reference_release": "print-v30",
+    "layout_script": "src/figure_compact.py"
   },
   {
     "number": 4,
     "script": "src/figure_03.py",
     "output": "figure_03",
-    "subject": "Research comparisons"
+    "subject": "Research comparisons",
+    "height_pt": 285.0,
+    "minimum_text_pt": 8,
+    "reference_stem": "fig04_science-compact-v01",
+    "reference_release": "print-v30",
+    "layout_script": "src/figure_compact.py"
   },
   {
     "number": 5,
     "script": "src/figure_04.py",
     "output": "figure_04",
-    "subject": "False-start record"
+    "subject": "False-start record",
+    "height_pt": 235.0,
+    "minimum_text_pt": 8,
+    "reference_stem": "fig05_calls-compact-v01",
+    "reference_release": "print-v30",
+    "layout_script": "src/figure_compact.py"
   },
   {
     "number": 6,
     "script": "src/figure_05.py",
     "output": "figure_05",
-    "subject": "Start lines, lanes and force"
+    "subject": "Start lines, lanes and force",
+    "height_pt": 270.0,
+    "minimum_text_pt": 8,
+    "reference_stem": "fig06_signal-compact-v01",
+    "reference_release": "print-v30",
+    "layout_script": "src/figure_compact.py"
   },
   {
     "number": 7,
     "script": "src/figure_times.py",
     "output": "figure_times",
-    "subject": "Finishing times"
+    "subject": "Finishing times",
+    "height_pt": 305.0,
+    "minimum_text_pt": 8,
+    "reference_stem": "fig07_times-compact-v02",
+    "reference_release": "print-v31",
+    "layout_script": "src/figure_compact.py"
   },
   {
     "number": 8,
-    "script": "src/figure_06.py",
-    "output": "figure_06",
-    "subject": "Wind"
+    "script": "src/figure_attribution.py",
+    "output": "figure_attribution",
+    "subject": "What holds whatever the cause",
+    "height_pt": 335.0,
+    "minimum_text_pt": 8,
+    "reference_stem": "fig08_attribution-compact-v01",
+    "reference_release": "print-v30",
+    "layout_script": "src/figure_compact.py"
   },
   {
     "number": 9,
+    "script": "src/figure_06.py",
+    "output": "figure_06",
+    "subject": "Wind",
+    "height_pt": 335.0,
+    "minimum_text_pt": 8,
+    "reference_stem": "fig09_wind-compact-v02",
+    "reference_release": "print-v30",
+    "layout_script": "src/figure_compact.py"
+  },
+  {
+    "number": 10,
     "script": "src/figure_07.py",
     "output": "figure_07",
-    "subject": "Fixes on the same nine championships"
+    "subject": "Rules on both errors and Eugene",
+    "height_pt": 370.0,
+    "minimum_text_pt": 8,
+    "reference_stem": "fig10_rules-compact-v01",
+    "reference_release": "print-v30",
+    "layout_script": "src/figure_compact.py"
   }
 ]

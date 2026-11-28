@@ -1,0 +1,1185 @@
+id,line,section,kind,token,expected,metrics,tolerance,scope,note,start,end,comparison,source_id,source_line,source_start,source_end
+S0001,7,Appendix: Further detail,number,five,5,,0.5,language,"Narrative quantifier, design count, or ordinal; not a separately estimated result.",24,28,absolute,N1471,362,24,28
+S0002,7,Appendix: Further detail,number,95%,95.0,,0.5,definition,Declared confidence level.,316,319,absolute,N1472,362,316,319
+S0003,7,Appendix: Further detail,number,26,26.0,af2.preview.719,0.5,estimate,,330,332,absolute,N1473,362,330,332
+S0004,7,Appendix: Further detail,number,18,18.0,af2.preview.720,0.5,estimate,,334,336,absolute,N1474,362,334,336
+S0005,7,Appendix: Further detail,number,9,9.0,af2.preview.721,0.5,estimate,,341,342,absolute,N1475,362,341,342
+S0006,7,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, design count, or ordinal; not a separately estimated result.",350,353,absolute,N1476,362,350,353
+S0007,7,Appendix: Further detail,number,two,2,,0.5,language,"Narrative quantifier, design count, or ordinal; not a separately estimated result.",355,358,absolute,N1477,362,355,358
+S0008,7,Appendix: Further detail,number,nine,9,,0.5,language,"Narrative quantifier, design count, or ordinal; not a separately estimated result.",363,367,absolute,N1478,362,363,367
+S0009,7,Appendix: Further detail,number,"60,000",60000.0,af2.preview.725,0.5,estimate,,398,404,absolute,N1479,362,398,404
+S0010,7,Appendix: Further detail,number,5,5.0,,0.5,locator,Document identifier or cross-reference.,465,466,,N1480,362,465,466
+S0011,7,Appendix: Further detail,number,4.7%,4.7,af2.preview.727,0.05,estimate,,548,552,absolute,N1481,362,548,552
+S0012,7,Appendix: Further detail,number,81.2%,81.2,af2.preview.728,0.05,estimate,Executed derived arithmetic; absolute comparison at stated precision.,588,593,absolute,N1482,362,588,593
+S0013,7,Appendix: Further detail,number,5%,5.0,,0.5,definition,Declared scenario/identifier; numerical claims use separate executed fields.,620,622,,N1483,362,620,622
+S0014,7,Appendix: Further detail,number,81.2%,81.2,af2.preview.730,0.05,estimate,Executed derived arithmetic; absolute comparison at stated precision.,659,664,absolute,N1484,362,659,664
+S0015,9,Appendix: Further detail,number,1,1.0,,0.5,locator,Document identifier or cross-reference.,44,45,,N1485,364,44,45
+S0016,9,Appendix: Further detail,number,twelve,12,af2.preview.732,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,84,90,absolute,N1486,364,84,90
+S0017,9,Appendix: Further detail,number,2010,2010.0,,0.5,metadata,Championship year or competition date.,111,115,,N1487,364,111,115
+S0018,9,Appendix: Further detail,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",166,171,,N1488,364,166,171
+S0019,9,Appendix: Further detail,number,34,34.0,af2.preview.735,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,199,201,absolute,N1489,364,199,201
+S0020,9,Appendix: Further detail,number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",235,237,,N1490,364,235,237
+S0021,9,Appendix: Further detail,number,0.12,0.12,af2.preview.737,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,258,262,absolute,N1491,364,258,262
+S0022,9,Appendix: Further detail,number,3,3.0,,0.5,locator,Document identifier or cross-reference.,370,371,,N1492,364,370,371
+S0023,9,Appendix: Further detail,number,0.91,0.91,af2.preview.739,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,390,394,absolute,N1493,364,390,394
+S0024,9,Appendix: Further detail,number,0.94,0.94,af2.preview.740,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,416,420,absolute,N1494,364,416,420
+S0025,9,Appendix: Further detail,number,580,580.0,af2.preview.741,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,455,458,absolute,N1495,364,455,458
+S0026,9,Appendix: Further detail,number,single,,,0.5,language,"Narrative quantifier, count or ordinal.",485,491,,N1496,364,485,491
+S0027,9,Appendix: Further detail,number,0.88,0.88,af2.preview.743,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,553,557,absolute,N1497,364,553,557
+S0028,9,Appendix: Further detail,number,0.65,0.65,af2.preview.744,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,572,576,absolute,N1498,364,572,576
+S0029,9,Appendix: Further detail,number,both,,,0.5,language,"Narrative quantifier, count or ordinal.",581,585,,N1499,364,581,585
+S0030,9,Appendix: Further detail,number,26,26.0,af2.preview.746,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,587,589,absolute,N1500,364,587,589
+S0031,9,Appendix: Further detail,number,29,29.0,af2.preview.747,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,593,595,absolute,N1501,364,593,595
+S0032,9,Appendix: Further detail,number,1.00,1.0,af2.preview.748,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,661,665,absolute,N1502,364,661,665
+S0033,9,Appendix: Further detail,number,0.72,0.72,af2.preview.749,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,681,685,absolute,N1503,364,681,685
+S0034,9,Appendix: Further detail,number,1.30,1.3,af2.preview.750,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,689,693,absolute,N1504,364,689,693
+S0035,11,Appendix: Further detail,number,0.100,0.1,,0.0005,definition,"Legal-reading selection endpoints, in seconds.",53,58,,N1505,366,53,58
+S0036,11,Appendix: Further detail,number,0.300,0.3,,0.0005,definition,"Legal-reading selection endpoints, in seconds.",62,67,,N1506,366,62,67
+S0037,11,Appendix: Further detail,number,2022,2022.0,,0.5,metadata,Championship year or competition date.,81,85,,N1507,366,81,85
+S0038,11,Appendix: Further detail,number,17,17.0,af2.preview.754,0.5,estimate,,103,105,absolute,N1508,366,103,105
+S0039,11,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,294,297,,N1509,366,294,297
+S0040,11,Appendix: Further detail,number,118.4,118.4,af2.preview.756,0.05,estimate,,324,329,absolute,N1510,366,324,329
+S0041,11,Appendix: Further detail,number,108,108.0,af2.preview.757,0.5,estimate,,335,338,absolute,N1511,366,335,338
+S0042,11,Appendix: Further detail,number,"5,921",5921.0,af2.preview.758,0.5,estimate,,342,347,absolute,N1512,366,342,347
+S0043,11,Appendix: Further detail,number,none,0,,0.5,language,"Narrative quantifier, count or ordinal.",447,451,,N1513,366,447,451
+S0044,11,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,529,532,,N1514,366,529,532
+S0045,11,Appendix: Further detail,number,19.4,19.4,af2.preview.761,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,625,629,absolute,N1515,366,625,629
+S0046,11,Appendix: Further detail,number,"1,000",1000.0,,0.5,definition,,633,638,,N1516,366,633,638
+S0047,11,Appendix: Further detail,number,15.0,15.0,af2.preview.763,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,640,644,absolute,N1517,366,640,644
+S0048,11,Appendix: Further detail,number,24.4,24.4,af2.preview.764,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,648,652,absolute,N1518,366,648,652
+S0049,11,Appendix: Further detail,number,84.5,84.5,af2.final.724,0.05,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,672,676,absolute,N1519,366,672,676
+S0050,11,Appendix: Further detail,number,nine,9,af2.preview.765,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,760,764,absolute,N1520,366,760,764
+S0051,11,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,806,809,,N1521,366,806,809
+S0052,11,Appendix: Further detail,number,87,87.0,af2.preview.767,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,853,855,absolute,N1522,366,853,855
+S0053,11,Appendix: Further detail,number,"3,115",3115.0,af2.preview.768,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,859,864,absolute,N1523,366,859,864
+S0054,11,Appendix: Further detail,number,28,28.0,af2.preview.769,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,869,871,absolute,N1524,366,869,871
+S0055,11,Appendix: Further detail,number,"1,000",1000.0,,0.5,definition,,875,880,,N1525,366,875,880
+S0056,11,Appendix: Further detail,number,21,21.0,af2.preview.771,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,882,884,absolute,N1526,366,882,884
+S0057,11,Appendix: Further detail,number,36,36.0,af2.preview.772,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,888,890,absolute,N1527,366,888,890
+S0058,11,Appendix: Further detail,number,5,5.0,af2.preview.773,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,927,928,absolute,N1528,366,927,928
+S0059,11,Appendix: Further detail,number,29,29.0,af2.preview.774,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1019,1021,absolute,N1529,366,1019,1021
+S0060,11,Appendix: Further detail,number,34,34.0,af2.preview.775,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1030,1032,absolute,N1530,366,1030,1032
+S0061,11,Appendix: Further detail,number,8,8.0,af2.preview.776,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1057,1058,absolute,N1531,366,1057,1058
+S0062,11,Appendix: Further detail,number,"1,000",1000.0,,0.5,definition,,1062,1067,,N1532,366,1062,1067
+S0063,11,Appendix: Further detail,number,5,5.0,af2.preview.778,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,1069,1070,absolute,N1533,366,1069,1070
+S0064,11,Appendix: Further detail,number,11,11.0,af2.preview.779,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1074,1076,absolute,N1534,366,1074,1076
+S0065,11,Appendix: Further detail,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",1089,1094,,N1535,366,1089,1094
+S0066,11,Appendix: Further detail,number,13,13.0,af2.preview.781,0.5,estimate,,1127,1129,absolute,N1536,366,1127,1129
+S0067,11,Appendix: Further detail,number,488,488.0,af2.preview.782,0.5,estimate,,1133,1136,absolute,N1537,366,1133,1136
+S0068,11,Appendix: Further detail,number,27,27.0,af2.preview.783,0.5,estimate,,1141,1143,absolute,N1538,366,1141,1143
+S0069,11,Appendix: Further detail,number,"1,000",1000.0,,0.5,definition,Per-thousand probability scale.,1147,1152,,N1539,366,1147,1152
+S0070,11,Appendix: Further detail,number,12,12.0,af2.preview.785,0.5,estimate,,1154,1156,absolute,N1540,366,1154,1156
+S0071,11,Appendix: Further detail,number,44,44.0,af2.preview.786,0.5,estimate,,1160,1162,absolute,N1541,366,1160,1162
+S0072,11,Appendix: Further detail,number,nine,9,af2.preview.787,0.5,estimate,,1176,1180,absolute,N1542,366,1176,1180
+S0073,11,Appendix: Further detail,number,0.99,0.99,af2.preview.788,0.005,estimate,,1273,1277,absolute,N1543,366,1273,1277
+S0074,11,Appendix: Further detail,number,eight,8,af2.preview.789,0.5,estimate,,1318,1323,absolute,N1544,366,1318,1323
+S0075,11,Appendix: Further detail,number,nine,9,af2.preview.790,0.5,estimate,,1341,1345,absolute,N1545,366,1341,1345
+S0076,11,Appendix: Further detail,number,1.25,1.25,af2.preview.791,0.005,estimate,,1400,1404,absolute,N1546,366,1400,1404
+S0077,11,Appendix: Further detail,number,0.87,0.87,af2.preview.792,0.005,estimate,,1487,1491,absolute,N1547,366,1487,1491
+S0078,11,Appendix: Further detail,number,3,3.0,,0.5,locator,Document identifier or cross-reference.,1499,1500,,N1548,366,1499,1500
+S0079,11,Appendix: Further detail,number,four,4,af2.preview.794,0.5,estimate,,1550,1554,absolute,N1549,366,1550,1554
+S0080,11,Appendix: Further detail,number,none,0,af2.preview.795,0.5,estimate,,1569,1573,absolute,N1550,366,1569,1573
+S0081,11,Appendix: Further detail,number,eleven,11,af2.preview.796,0.5,estimate,,1587,1593,absolute,N1551,366,1587,1593
+S0082,11,Appendix: Further detail,number,2010,2010.0,,0.5,metadata,Championship year or competition date.,1614,1618,,N1552,366,1614,1618
+S0083,11,Appendix: Further detail,number,0.030,0.03,af2.preview.798,0.0005,estimate,,1636,1641,absolute,N1553,366,1636,1641
+S0084,11,Appendix: Further detail,number,0.000002,2e-06,af2.preview.799,5e-07,estimate,,1670,1678,absolute,N1554,366,1670,1678
+S0085,11,Appendix: Further detail,number,zero,0,,0.5,definition,Zero championship offset defines the comparison model.,1703,1707,,N1555,366,1703,1707
+S0086,11,Appendix: Further detail,number,Eight,8,af2.preview.801,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1709,1714,absolute,N1556,366,1709,1714
+S0087,11,Appendix: Further detail,number,2010,2010.0,,0.5,metadata,Championship year or competition date.,1741,1745,,N1557,366,1741,1745
+S0088,11,Appendix: Further detail,number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",1751,1753,,N1558,366,1751,1753
+S0089,11,Appendix: Further detail,number,four,4,af2.preview.804,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1773,1777,absolute,N1559,366,1773,1777
+S0090,11,Appendix: Further detail,number,2015,2015.0,,0.5,metadata,Championship year or competition date.,1785,1789,,N1560,366,1785,1789
+S0091,11,Appendix: Further detail,number,one,1,af2.preview.806,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1791,1794,absolute,N1561,366,1791,1794
+S0092,11,Appendix: Further detail,number,2017,2017.0,,0.5,metadata,Championship year or competition date.,1802,1806,,N1562,366,1802,1806
+S0093,11,Appendix: Further detail,number,three,3,af2.preview.808,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1811,1816,absolute,N1563,366,1811,1816
+S0094,11,Appendix: Further detail,number,2023,2023.0,,0.5,metadata,Championship year or competition date.,1824,1828,,N1564,366,1824,1828
+S0095,11,Appendix: Further detail,number,None,0,,0.5,language,"Narrative quantifier, count or ordinal.",1850,1854,,N1565,366,1850,1854
+S0096,11,Appendix: Further detail,number,23,23.0,af2.preview.811,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,1862,1864,absolute,N1566,366,1862,1864
+S0097,11,Appendix: Further detail,number,79,79.0,,0.5,definition,Executed design or algebraic constant; no empirical estimate claimed.,1912,1914,,N1567,366,1912,1914
+S0098,11,Appendix: Further detail,number,99,99.0,,0.5,definition,Executed design or algebraic constant; no empirical estimate claimed.,1919,1921,,N1568,366,1919,1921
+S0099,11,Appendix: Further detail,number,eight,8,,0.5,language,"Narrative quantifier, count or ordinal.",1941,1946,,N1569,366,1941,1946
+S0100,11,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",1973,1976,,N1570,366,1973,1976
+S0101,11,Appendix: Further detail,number,1,1.0,,0.5,definition,Declared scenario/identifier; numerical claims use separate executed fields.,2015,2016,,N1571,366,2015,2016
+S0102,11,Appendix: Further detail,number,240,240.0,af2.preview.817,5,estimate,"Approximate reciprocal, rounded to the nearest ten; regenerated 242.4027.",2020,2023,absolute,N1572,366,2020,2023
+S0103,11,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",2035,2038,,N1573,366,2035,2038
+S0104,11,Appendix: Further detail,number,1,1.0,,0.5,definition,Declared scenario/identifier; numerical claims use separate executed fields.,2048,2049,,N1574,366,2048,2049
+S0105,11,Appendix: Further detail,number,22,22.0,af2.preview.820,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2053,2055,absolute,N1575,366,2053,2055
+S0106,11,Appendix: Further detail,number,four,4,,0.5,language,"Narrative quantifier, count or ordinal.",2061,2065,,N1576,366,2061,2065
+S0107,11,Appendix: Further detail,number,1,1.0,,0.5,definition,Declared scenario/identifier; numerical claims use separate executed fields.,2088,2089,,N1577,366,2088,2089
+S0108,11,Appendix: Further detail,number,20,20.0,,0.5,definition,Executed design or algebraic constant; no empirical estimate claimed.,2093,2095,,N1578,366,2093,2095
+S0109,11,Appendix: Further detail,number,five,5,af2.preview.824,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2106,2110,absolute,N1579,366,2106,2110
+S0110,11,Appendix: Further detail,number,3,3.0,,0.5,locator,Document identifier or cross-reference.,2133,2134,,N1580,366,2133,2134
+S0111,11,Appendix: Further detail,number,384,384.0,af2.preview.826,0.5,estimate,,2244,2247,absolute,N1581,366,2244,2247
+S0112,11,Appendix: Further detail,number,219,219.0,af2.preview.827,0.5,estimate,,2258,2261,absolute,N1582,366,2258,2261
+S0113,11,Appendix: Further detail,number,one,1,,0.5,definition,Disjoint chronological halves of each athlete's other-championship histories.,2349,2352,,N1583,366,2349,2352
+S0114,11,Appendix: Further detail,number,half,0.5,,0.5,definition,Disjoint chronological halves of each athlete's other-championship histories.,2353,2357,,N1584,366,2353,2357
+S0115,11,Appendix: Further detail,number,half,0.5,,0.5,definition,Disjoint chronological halves of each athlete's other-championship histories.,2415,2419,,N1585,366,2415,2419
+S0116,13,Appendix: Further detail,number,single,1,,0.5,language,"Narrative quantifier, design count, or ordinal; not a separately estimated result.",105,111,absolute,N1586,368,105,111
+S0117,13,Appendix: Further detail,number,26,26.0,af2.preview.832,0.5,estimate,,151,153,absolute,N1587,368,151,153
+S0118,13,Appendix: Further detail,number,2.4,2.4,af2.preview.833,0.05,estimate,Athlete-adjusted slope pooling both home-straight start lines.,241,244,absolute,N1588,368,241,244
+S0119,13,Appendix: Further detail,number,four,4,af2.preview.834,0.5,estimate,Dates on which either home-straight line was used.,262,266,absolute,N1589,368,262,266
+S0120,13,Appendix: Further detail,number,two,,,0.5,definition,The 100 m/hurdles and 110 m hurdles start lines.,323,326,absolute,N1590,368,323,326
+S0121,13,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,358,361,absolute,N1591,368,358,361
+S0122,13,Appendix: Further detail,number,three,3,af2.preview.837,0.5,estimate,Dates on which the 100 m start line was used.,384,389,absolute,N1592,368,384,389
+S0123,13,Appendix: Further detail,number,3.8,3.8,af2.preview.838,0.05,estimate,,402,405,absolute,N1593,368,402,405
+S0124,13,Appendix: Further detail,number,3.8,3.8,af2.preview.839,0.05,estimate,,423,426,absolute,N1594,368,423,426
+S0125,13,Appendix: Further detail,number,2.8,2.8,af2.preview.840,0.05,estimate,"Same athlete adjustment, 100 m start line only.",465,468,absolute,N1595,368,465,468
+S0126,13,Appendix: Further detail,number,3.8,3.8,af2.preview.841,0.05,estimate,,531,534,absolute,N1596,368,531,534
+S0127,13,Appendix: Further detail,number,31,31.0,af2.preview.842,0.5,estimate,,562,564,absolute,N1597,368,562,564
+S0128,13,Appendix: Further detail,number,eight,8,af2.preview.843,0.5,estimate,,588,593,absolute,N1598,368,588,593
+S0129,13,Appendix: Further detail,number,2015,2015.0,,0.5,metadata,Championship year or competition date.,622,626,absolute,N1599,368,622,626
+S0130,13,Appendix: Further detail,number,one,1,af2.preview.845,0.5,estimate,,640,643,absolute,N1600,368,640,643
+S0131,13,Appendix: Further detail,number,0.01,0.01,af2.preview.846,0.005,estimate,,740,744,absolute,N1601,368,740,744
+S0132,13,Appendix: Further detail,number,2.3,2.3,af2.preview.847,0.05,estimate,,799,802,absolute,N1602,368,799,802
+S0133,13,Appendix: Further detail,number,4.1,4.1,af2.preview.848,0.05,estimate,,834,837,absolute,N1603,368,834,837
+S0134,13,Appendix: Further detail,number,three,3,af2.preview.849,0.5,estimate,,839,844,absolute,N1604,368,839,844
+S0135,13,Appendix: Further detail,number,four,4,af2.preview.850,0.5,estimate,,874,878,absolute,N1605,368,874,878
+S0136,13,Appendix: Further detail,number,one,1,,0.5,definition,Numerator in the declared probability threshold one half; the threshold itself is tested separately.,932,935,absolute,N1606,368,932,935
+S0137,13,Appendix: Further detail,number,half,0.5,af2.preview.852,0.5,estimate,,936,940,absolute,N1607,368,936,940
+S0138,13,Appendix: Further detail,number,2.5,2.5,af2.preview.853,0.05,estimate,,956,959,absolute,N1608,368,956,959
+S0139,13,Appendix: Further detail,number,5.2,5.2,af2.preview.854,0.05,estimate,,963,966,absolute,N1609,368,963,966
+S0140,13,Appendix: Further detail,number,one,1,af2.preview.855,0.5,estimate,,996,999,absolute,N1610,368,996,999
+S0141,13,Appendix: Further detail,number,three,3,af2.preview.856,0.5,estimate,,1003,1008,absolute,N1611,368,1003,1008
+S0142,13,Appendix: Further detail,number,two,2,af2.preview.857,0.5,estimate,,1013,1016,absolute,N1612,368,1013,1016
+S0143,13,Appendix: Further detail,number,six,6,af2.preview.858,0.5,estimate,,1020,1023,absolute,N1613,368,1020,1023
+S0144,13,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,1041,1044,,N1614,368,1041,1044
+S0145,13,Appendix: Further detail,number,279,279.0,af2.preview.860,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1053,1056,absolute,N1615,368,1053,1056
+S0146,13,Appendix: Further detail,number,35,35.0,af2.preview.861,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1065,1067,absolute,N1616,368,1065,1067
+S0147,13,Appendix: Further detail,number,3.8,3.8,af2.preview.862,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1105,1108,absolute,N1617,368,1105,1108
+S0148,13,Appendix: Further detail,number,2.5,2.5,af2.preview.863,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1133,1136,absolute,N1618,368,1133,1136
+S0149,13,Appendix: Further detail,number,5.2,5.2,af2.preview.864,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1140,1143,absolute,N1619,368,1140,1143
+S0150,13,Appendix: Further detail,number,4.1,4.1,af2.preview.865,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1146,1149,absolute,N1620,368,1146,1149
+S0151,13,Appendix: Further detail,number,1.9,1.9,af2.preview.866,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1187,1190,absolute,N1621,368,1187,1190
+S0152,13,Appendix: Further detail,number,6.3,6.3,af2.preview.867,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1194,1197,absolute,N1622,368,1194,1197
+S0153,13,Appendix: Further detail,number,4.5,4.5,af2.preview.868,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1200,1203,absolute,N1623,368,1200,1203
+S0154,13,Appendix: Further detail,number,2.9,2.9,af2.preview.869,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1262,1265,absolute,N1624,368,1262,1265
+S0155,13,Appendix: Further detail,number,6.1,6.1,af2.preview.870,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1269,1272,absolute,N1625,368,1269,1272
+S0156,13,Appendix: Further detail,number,192,192.0,af2.preview.871,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1274,1277,absolute,N1626,368,1274,1277
+S0157,13,Appendix: Further detail,number,3.8,3.8,af2.preview.872,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1287,1290,absolute,N1627,368,1287,1290
+S0158,13,Appendix: Further detail,number,2.5,2.5,af2.preview.873,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1337,1340,absolute,N1628,368,1337,1340
+S0159,13,Appendix: Further detail,number,5.1,5.1,af2.preview.874,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1344,1347,absolute,N1629,368,1344,1347
+S0160,13,Appendix: Further detail,number,4.6,4.6,af2.preview.875,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1350,1353,absolute,N1630,368,1350,1353
+S0161,13,Appendix: Further detail,number,both,,,0.5,language,"Narrative quantifier, count or ordinal.",1359,1363,,N1631,368,1359,1363
+S0162,13,Appendix: Further detail,number,3.0,3.0,af2.preview.877,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1365,1368,absolute,N1632,368,1365,1368
+S0163,13,Appendix: Further detail,number,6.2,6.2,af2.preview.878,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1372,1375,absolute,N1633,368,1372,1375
+S0164,13,Appendix: Further detail,number,3.4,3.4,af2.preview.879,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1378,1381,absolute,N1634,368,1378,1381
+S0165,13,Appendix: Further detail,number,1.4,1.4,af2.preview.880,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1442,1445,absolute,N1635,368,1442,1445
+S0166,13,Appendix: Further detail,number,5.5,5.5,af2.preview.881,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1449,1452,absolute,N1636,368,1449,1452
+S0167,13,Appendix: Further detail,number,3.3,3.3,af2.preview.882,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1455,1458,absolute,N1637,368,1455,1458
+S0168,13,Appendix: Further detail,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",1462,1467,,N1638,368,1462,1467
+S0169,13,Appendix: Further detail,number,1.1,1.1,af2.preview.884,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1481,1484,absolute,N1639,368,1481,1484
+S0170,13,Appendix: Further detail,number,5.4,5.4,af2.preview.885,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1488,1491,absolute,N1640,368,1488,1491
+S0171,13,Appendix: Further detail,number,4.5,4.5,af2.preview.886,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1497,1500,absolute,N1641,368,1497,1500
+S0172,13,Appendix: Further detail,number,2.7,2.7,af2.preview.887,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1527,1530,absolute,N1642,368,1527,1530
+S0173,13,Appendix: Further detail,number,6.3,6.3,af2.preview.888,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1534,1537,absolute,N1643,368,1534,1537
+S0174,13,Appendix: Further detail,number,4.5,4.5,af2.preview.889,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1540,1543,absolute,N1644,368,1540,1543
+S0175,13,Appendix: Further detail,number,2.7,2.7,af2.preview.890,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1553,1556,absolute,N1645,368,1553,1556
+S0176,13,Appendix: Further detail,number,6.2,6.2,af2.preview.891,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1560,1563,absolute,N1646,368,1560,1563
+S0177,13,Appendix: Further detail,number,3.4,3.4,af2.preview.892,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1569,1572,absolute,N1647,368,1569,1572
+S0178,13,Appendix: Further detail,number,1.4,1.4,af2.preview.893,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1584,1587,absolute,N1648,368,1584,1587
+S0179,13,Appendix: Further detail,number,5.4,5.4,af2.preview.894,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1591,1594,absolute,N1649,368,1591,1594
+S0180,13,Appendix: Further detail,number,3.2,3.2,af2.preview.895,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1597,1600,absolute,N1650,368,1597,1600
+S0181,13,Appendix: Further detail,number,4.2,4.2,af2.preview.896,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1602,1605,absolute,N1651,368,1602,1605
+S0182,13,Appendix: Further detail,number,6.0,6.0,af2.preview.897,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1610,1613,absolute,N1652,368,1610,1613
+S0183,13,Appendix: Further detail,number,three,3,,0.5,language,"Narrative quantifier, count or ordinal.",1621,1626,,N1653,368,1621,1626
+S0184,13,Appendix: Further detail,number,-0.8,-0.8,af2.preview.899,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1640,1644,absolute,N1654,368,1641,1644
+S0185,13,Appendix: Further detail,number,1,1.0,,0.5,definition,Executed design or algebraic constant; no empirical estimate claimed.,1666,1667,,N1655,368,1666,1667
+S0186,13,Appendix: Further detail,number,4,4.0,,0.5,definition,Executed design or algebraic constant; no empirical estimate claimed.,1671,1672,,N1656,368,1671,1672
+S0187,13,Appendix: Further detail,number,-5.7,-5.7,af2.preview.902,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1674,1678,absolute,N1657,368,1675,1678
+S0188,13,Appendix: Further detail,number,4.1,4.1,af2.preview.903,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1682,1685,absolute,N1658,368,1682,1685
+S0189,13,Appendix: Further detail,number,5.3,5.3,af2.preview.904,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1691,1694,absolute,N1659,368,1691,1694
+S0190,13,Appendix: Further detail,number,5,5.0,,0.5,definition,Executed design or algebraic constant; no empirical estimate claimed.,1706,1707,,N1660,368,1706,1707
+S0191,13,Appendix: Further detail,number,9,9.0,,0.5,definition,Executed design or algebraic constant; no empirical estimate claimed.,1711,1712,,N1661,368,1711,1712
+S0192,13,Appendix: Further detail,number,2.4,2.4,af2.preview.907,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1714,1717,absolute,N1662,368,1714,1717
+S0193,13,Appendix: Further detail,number,8.2,8.2,af2.preview.908,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1721,1724,absolute,N1663,368,1721,1724
+S0194,13,Appendix: Further detail,number,3.6,3.6,af2.preview.909,0.05,estimate,Context-scoped numerical crosswalk; direct table field and unit conversion shown.,1754,1757,absolute,N1664,368,1754,1757
+S0195,13,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",1872,1875,,N1665,368,1872,1875
+S0196,13,Appendix: Further detail,number,single,,,0.5,language,"Narrative quantifier, count or ordinal.",1889,1895,,N1666,368,1889,1895
+S0197,13,Appendix: Further detail,number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",1976,1978,,N1667,368,1976,1978
+S0198,13,Appendix: Further detail,number,21.31,21.31,af2.preview.913,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2006,2011,absolute,N1668,368,2006,2011
+S0199,13,Appendix: Further detail,number,21.33,21.33,af2.preview.914,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2013,2018,absolute,N1669,368,2013,2018
+S0200,13,Appendix: Further detail,number,21.38,21.38,af2.preview.915,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2020,2025,absolute,N1670,368,2020,2025
+S0201,13,Appendix: Further detail,number,23.07,23.07,af2.preview.916,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2030,2035,absolute,N1671,368,2030,2035
+S0202,13,Appendix: Further detail,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",2044,2049,,N1672,368,2044,2049
+S0203,13,Appendix: Further detail,number,three,3,,0.5,language,"Narrative quantifier, count or ordinal.",2050,2055,,N1673,368,2050,2055
+S0204,13,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,2170,2173,,N1674,368,2170,2173
+S0205,13,Appendix: Further detail,number,1.1,1.1,af2.preview.920,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2207,2210,absolute,N1675,368,2207,2210
+S0206,13,Appendix: Further detail,number,110,110.0,,0.5,metadata,Event distance or start-line identifier.,2228,2231,,N1676,368,2228,2231
+S0207,13,Appendix: Further detail,number,0.7,0.7,af2.preview.922,0.05,estimate,Executed derived arithmetic; absolute comparison at stated precision.,2288,2291,absolute,N1677,368,2288,2291
+S0208,13,Appendix: Further detail,number,3.4,3.4,af2.preview.923,0.05,estimate,Executed derived arithmetic; absolute comparison at stated precision.,2295,2298,absolute,N1678,368,2295,2298
+S0209,13,Appendix: Further detail,number,-0.3,-0.3,af2.preview.924,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2304,2308,absolute,N1679,368,2305,2308
+S0210,13,Appendix: Further detail,number,-0.4,-0.4,af2.preview.925,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2312,2316,absolute,N1680,368,2313,2316
+S0211,13,Appendix: Further detail,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,2324,2327,,N1681,368,2324,2327
+S0212,13,Appendix: Further detail,number,1.1,1.1,af2.preview.927,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2375,2378,absolute,N1682,368,2375,2378
+S0213,13,Appendix: Further detail,number,-1.6,-1.6,af2.preview.928,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2380,2384,absolute,N1683,368,2381,2384
+S0214,13,Appendix: Further detail,number,3.9,3.9,af2.preview.929,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2388,2391,absolute,N1684,368,2388,2391
+S0215,13,Appendix: Further detail,number,72,72.0,af2.preview.930,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2393,2395,absolute,N1685,368,2393,2395
+S0216,13,Appendix: Further detail,number,-0.5,-0.5,af2.preview.931,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2408,2412,absolute,N1686,368,2409,2412
+S0217,13,Appendix: Further detail,number,-1.9,-1.9,af2.preview.932,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2414,2418,absolute,N1687,368,2415,2418
+S0218,13,Appendix: Further detail,number,0.9,0.9,af2.preview.933,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2422,2425,absolute,N1688,368,2422,2425
+S0219,13,Appendix: Further detail,number,two,2,,0.5,language,"Narrative quantifier, count or ordinal.",2432,2435,,N1689,368,2432,2435
+S0220,13,Appendix: Further detail,number,2.7,2.7,af2.preview.935,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2467,2470,absolute,N1690,368,2467,2470
+S0221,13,Appendix: Further detail,number,-0.3,-0.3,af2.preview.936,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2482,2486,absolute,N1691,368,2483,2486
+S0222,13,Appendix: Further detail,number,5.3,5.3,af2.preview.937,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2490,2493,absolute,N1692,368,2490,2493
+S0223,13,Appendix: Further detail,number,0.06,0.06,af2.preview.938,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2499,2503,absolute,N1693,368,2499,2503
+S0224,13,Appendix: Further detail,number,zero,0,,0.5,language,"Narrative quantifier, count or ordinal.",2534,2538,,N1694,368,2534,2538
+S0225,13,Appendix: Further detail,number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",2578,2580,,N1695,368,2578,2580
+S0226,13,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,2757,2760,,N1696,368,2757,2760
+S0227,13,Appendix: Further detail,number,4.8,4.8,af2.preview.943,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2773,2776,absolute,N1697,368,2773,2776
+S0228,13,Appendix: Further detail,number,-4.7,-4.7,af2.preview.944,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2788,2792,absolute,N1698,368,2789,2792
+S0229,13,Appendix: Further detail,number,14.3,14.3,af2.preview.945,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2796,2800,absolute,N1699,368,2796,2800
+S0230,13,Appendix: Further detail,number,181,181.0,af2.preview.946,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2802,2805,absolute,N1700,368,2802,2805
+S0231,13,Appendix: Further detail,number,1.0,1.0,af2.preview.947,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2848,2851,absolute,N1701,368,2848,2851
+S0232,13,Appendix: Further detail,number,-7.9,-7.9,af2.preview.948,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2853,2857,absolute,N1702,368,2854,2857
+S0233,13,Appendix: Further detail,number,10.0,10.0,af2.preview.949,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2861,2865,absolute,N1703,368,2861,2865
+S0234,13,Appendix: Further detail,number,13,13.0,af2.preview.950,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2904,2906,absolute,N1704,368,2904,2906
+S0235,13,Appendix: Further detail,number,four,4,,0.5,language,"Narrative quantifier, count or ordinal.",2917,2921,,N1705,368,2917,2921
+S0236,13,Appendix: Further detail,number,five,5,,0.5,language,"Narrative quantifier, count or ordinal.",2931,2935,,N1706,368,2931,2935
+S0237,15,Appendix: Further detail,number,6,6.0,,0.5,locator,Document identifier or cross-reference.,53,54,,N1707,370,53,54
+S0238,15,Appendix: Further detail,number,10.00,10.0,,0.005,definition,Declared 10.00-second reference for solving the executed wind equation.,58,63,absolute,N1708,370,58,63
+S0239,15,Appendix: Further detail,number,six,6,,0.5,definition,"Six event/sex categories in the 100 m, 200 m and sprint hurdles winning-time replay.",161,164,absolute,N1709,370,161,164
+S0240,15,Appendix: Further detail,number,4,4.0,finish.winning_reversals,0.5,estimate,,192,193,absolute,N1710,370,192,193
+S0241,15,Appendix: Further detail,number,168,168.0,finish.winning_pairs,0.5,estimate,,197,200,absolute,N1711,370,197,200
+S0242,15,Appendix: Further detail,number,84,84.0,finish.same_athlete.athletes,0.5,estimate,,237,239,absolute,N1712,370,237,239
+S0243,15,Appendix: Further detail,number,11,11.0,finish.same_athlete.strict_reversals,0.5,estimate,,307,309,absolute,N1713,370,307,309
+S0244,15,Appendix: Further detail,number,146,146.0,finish.same_athlete.pairs,0.5,estimate,,313,316,absolute,N1714,370,313,316
+S0245,15,Appendix: Further detail,number,two,2,,0.5,language,"Narrative quantifier, count or ordinal.",390,393,absolute,N1715,370,390,393
+S0246,15,Appendix: Further detail,number,0.86,0.86,finish.medals.at_least_two,0.005,estimate,,431,435,absolute,N1716,370,431,435
+S0247,15,Appendix: Further detail,number,three,3,,0.5,language,"Narrative quantifier, count or ordinal.",444,449,absolute,N1717,370,444,449
+S0248,15,Appendix: Further detail,number,0.40,0.4,finish.medals.all_three,0.005,estimate,,455,459,absolute,N1718,370,455,459
+S0249,15,Appendix: Further detail,number,31,31.0,margins.finals,0.5,estimate,,525,527,absolute,N1719,370,525,527
+S0250,15,Appendix: Further detail,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",556,561,,N1720,370,556,561
+S0251,15,Appendix: Further detail,number,second,,,0.5,language,"Narrative quantifier, count or ordinal.",570,576,,N1721,370,570,576
+S0252,15,Appendix: Further detail,number,second,,,0.5,language,"Narrative quantifier, count or ordinal.",578,584,,N1722,370,578,584
+S0253,15,Appendix: Further detail,number,third,,,0.5,language,"Narrative quantifier, count or ordinal.",593,598,,N1723,370,593,598
+S0254,15,Appendix: Further detail,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",630,635,,N1724,370,630,635
+S0255,15,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",650,653,,N1725,370,650,653
+S0256,15,Appendix: Further detail,number,eight,8,speed.M.finalists speed.W.finalists,0.5,estimate,,704,709,absolute,N1726,370,704,709
+S0257,15,Appendix: Further detail,number,10,10.0,,0.5,definition,Published final split length is 10 m.,734,736,absolute,N1727,370,734,736
+S0258,15,Appendix: Further detail,number,2017,2017.0,,0.5,metadata,Championship year or competition date.,746,750,,N1728,370,746,750
+S0259,15,Appendix: Further detail,number,11.2,11.2,speed.M.speed_mps speed.M.mean_individual_speed_mps,0.05,estimate,,765,769,absolute,N1729,370,765,769
+S0260,15,Appendix: Further detail,number,25,25.0,,0.5,locator,Document identifier or cross-reference.,783,785,,N1730,370,783,785
+S0261,15,Appendix: Further detail,number,10.0,10.0,speed.W.speed_mps speed.W.mean_individual_speed_mps,0.05,estimate,,791,795,absolute,N1731,370,791,795
+S0262,15,Appendix: Further detail,number,26,26.0,,0.5,locator,Document identifier or cross-reference.,811,813,,N1732,370,811,813
+S0263,15,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,976,979,,N1733,370,976,979
+S0264,15,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,997,1000,,N1734,370,997,1000
+S0265,15,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,1019,1022,,N1735,370,1019,1022
+S0266,15,Appendix: Further detail,number,24,24.0,lines.outdoor24.cells,0.5,estimate,,1077,1079,absolute,N1736,370,1077,1079
+S0267,15,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,1108,1111,,N1737,370,1108,1111
+S0268,15,Appendix: Further detail,number,110,110.0,,0.5,metadata,Event distance or start-line identifier.,1115,1118,,N1738,370,1115,1118
+S0269,15,Appendix: Further detail,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,1133,1136,,N1739,370,1133,1136
+S0270,15,Appendix: Further detail,number,eight,8,count_outdoor_champs,0.5,estimate,,1153,1158,absolute,N1740,370,1153,1158
+S0271,17,Appendix: Further detail,number,40,40.0,af2.preview.953,0.5,estimate,,27,29,absolute,N1741,372,27,29
+S0272,17,Appendix: Further detail,number,30,30.0,af2.preview.954,0.5,estimate,,103,105,absolute,N1742,372,103,105
+S0273,17,Appendix: Further detail,number,2026,2026.0,,0.5,metadata,Championship year or competition date.,116,120,absolute,N1743,372,116,120
+S0274,17,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",123,126,absolute,N1744,372,123,126
+S0275,17,Appendix: Further detail,number,1990,1990.0,,0.5,metadata,Declared start year of the supplied original search protocol.,258,262,absolute,N1745,372,258,262
+S0276,17,Appendix: Further detail,number,2026,2026.0,,0.5,metadata,Championship year or competition date.,266,270,absolute,N1746,372,266,270
+S0277,17,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",330,333,absolute,N1747,372,330,333
+S0278,17,Appendix: Further detail,number,558,558.0,af2.preview.960,0.5,estimate,,397,400,absolute,N1748,372,397,400
+S0279,17,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",476,479,absolute,N1749,372,476,479
+S0280,17,Appendix: Further detail,number,second,,,0.5,language,"Narrative quantifier, count or ordinal.",643,649,absolute,N1750,372,643,649
+S0281,17,Appendix: Further detail,number,27,27.0,,0.5,metadata,"Documented supplied search date, not a newly executed search.",665,667,absolute,N1751,372,665,667
+S0282,17,Appendix: Further detail,number,2026,2026.0,,0.5,metadata,Championship year or competition date.,677,681,absolute,N1752,372,677,681
+S0283,17,Appendix: Further detail,number,eight,8,af2.preview.965,0.5,estimate,,792,797,absolute,N1753,372,792,797
+S0284,17,Appendix: Further detail,number,"3,135",3135.0,af2.preview.966,0.5,estimate,,821,826,absolute,N1754,372,821,826
+S0285,17,Appendix: Further detail,number,36,36.0,af2.preview.967,0.5,estimate,,839,841,absolute,N1755,372,839,841
+S0286,17,Appendix: Further detail,number,32,32.0,af2.preview.968,0.5,estimate,,869,871,absolute,N1756,372,869,871
+S0287,17,Appendix: Further detail,number,36,36.0,af2.preview.969,0.5,estimate,,879,881,absolute,N1757,372,879,881
+S0288,17,Appendix: Further detail,number,40,40.0,af2.preview.970,0.5,estimate,,896,898,absolute,N1758,372,896,898
+S0289,17,Appendix: Further detail,number,three,3,af2.preview.971,0.5,estimate,Three supplied provisional flags remain after the 32 confirmed links; this count does not establish the identities.,900,905,absolute,N1759,372,900,905
+S0290,17,Appendix: Further detail,number,40,40.0,af2.preview.972,0.5,estimate,,963,965,absolute,N1760,372,963,965
+S0291,17,Appendix: Further detail,number,Both,,,0.5,language,"Narrative quantifier, count or ordinal.",1051,1055,absolute,N1761,372,1051,1055
+S0292,19,Appendix: Further detail,number,16,16.0,,0.5,locator,Document identifier or cross-reference.,42,44,absolute,N1762,374,42,44
+S0293,19,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,54,57,absolute,N1763,374,54,57
+S0294,19,Appendix: Further detail,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,65,68,absolute,N1764,374,65,68
+S0295,19,Appendix: Further detail,number,6,6.0,,0.5,locator,Equation identifier/range.,105,106,,N1765,374,105,106
+S0296,19,Appendix: Further detail,number,8,8.0,,0.5,locator,Equation identifier/range.,110,111,,N1766,374,110,111
+S0297,19,Appendix: Further detail,number,two,2,,0.5,language,"Narrative quantifier, count or ordinal.",123,126,absolute,N1767,374,123,126
+S0298,19,Appendix: Further detail,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",143,148,absolute,N1768,374,143,148
+S0299,19,Appendix: Further detail,number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",332,334,absolute,N1769,374,332,334
+S0300,19,Appendix: Further detail,number,86,86.0,af2.preview.982,0.5,estimate,,361,363,absolute,N1770,374,361,363
+S0301,19,Appendix: Further detail,number,105,105.0,af2.preview.983,0.5,estimate,,367,370,absolute,N1771,374,367,370
+S0302,19,Appendix: Further detail,number,8,8.0,af2.preview.984,0.5,estimate,,417,418,absolute,N1772,374,417,418
+S0303,19,Appendix: Further detail,number,92,92.0,af2.preview.985,0.5,estimate,,422,424,absolute,N1773,374,422,424
+S0304,19,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,432,435,absolute,N1774,374,432,435
+S0305,19,Appendix: Further detail,number,9,9.0,af2.preview.987,0.5,estimate,,439,440,absolute,N1775,374,439,440
+S0306,19,Appendix: Further detail,number,83,83.0,af2.preview.988,0.5,estimate,,444,446,absolute,N1776,374,444,446
+S0307,19,Appendix: Further detail,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,454,457,absolute,N1777,374,454,457
+S0308,19,Appendix: Further detail,number,6,6.0,af2.preview.990,0.5,estimate,,461,462,absolute,N1778,374,461,462
+S0309,19,Appendix: Further detail,number,39,39.0,af2.preview.991,0.5,estimate,,466,468,absolute,N1779,374,466,468
+S0310,19,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,476,479,absolute,N1780,374,476,479
+S0311,19,Appendix: Further detail,number,9,9.0,af2.preview.993,0.5,estimate,,494,495,absolute,N1781,374,494,495
+S0312,19,Appendix: Further detail,number,31,31.0,af2.preview.994,0.5,estimate,,499,501,absolute,N1782,374,499,501
+S0313,19,Appendix: Further detail,number,110,110.0,,0.5,metadata,Event distance or start-line identifier.,509,512,absolute,N1783,374,509,512
+S0314,19,Appendix: Further detail,number,5,5.0,af2.preview.996,0.5,estimate,,543,544,absolute,N1784,374,543,544
+S0315,19,Appendix: Further detail,number,28,28.0,af2.preview.997,0.5,estimate,,548,550,absolute,N1785,374,548,550
+S0316,19,Appendix: Further detail,number,3,3.0,af2.preview.998,0.5,estimate,,552,553,absolute,N1786,374,552,553
+S0317,19,Appendix: Further detail,number,33,33.0,af2.preview.999,0.5,estimate,,557,559,absolute,N1787,374,557,559
+S0318,19,Appendix: Further detail,number,2,2.0,af2.preview.1000,0.5,estimate,,561,562,absolute,N1788,374,561,562
+S0319,19,Appendix: Further detail,number,16,16.0,af2.preview.1001,0.5,estimate,,566,568,absolute,N1789,374,566,568
+S0320,19,Appendix: Further detail,number,3,3.0,af2.preview.1002,0.5,estimate,,573,574,absolute,N1790,374,573,574
+S0321,19,Appendix: Further detail,number,12,12.0,af2.preview.1003,0.5,estimate,,578,580,absolute,N1791,374,578,580
+S0322,19,Appendix: Further detail,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,589,592,absolute,N1792,374,589,592
+S0323,19,Appendix: Further detail,number,23,23.0,af2.preview.1005,0.5,estimate,,664,666,absolute,N1793,374,664,666
+S0324,19,Appendix: Further detail,number,162,162.0,af2.preview.1006,0.5,estimate,,670,673,absolute,N1794,374,670,673
+S0325,19,Appendix: Further detail,number,10,10.0,af2.preview.1007,0.5,estimate,,678,680,absolute,N1795,374,678,680
+S0326,19,Appendix: Further detail,number,56,56.0,af2.preview.1008,0.5,estimate,,684,686,absolute,N1796,374,684,686
+S0327,19,Appendix: Further detail,number,second,,,0.5,language,"Narrative quantifier, count or ordinal.",886,892,,N1797,374,886,892
+S0328,19,Appendix: Further detail,number,6,6.0,,0.5,locator,Document identifier or cross-reference.,894,895,,N1798,374,894,895
+S0329,19,Appendix: Further detail,number,32,32.0,af2.preview.1011,0.5,estimate,,905,907,absolute,N1799,374,905,907
+S0330,19,Appendix: Further detail,number,28,28.0,af2.preview.1012,0.5,estimate,,925,927,absolute,N1800,374,925,927
+S0331,19,Appendix: Further detail,number,13,13.0,af2.preview.1013,0.5,estimate,,952,954,absolute,N1801,374,952,954
+S0332,19,Appendix: Further detail,number,10,10.0,af2.preview.1014,0.5,estimate,,974,976,absolute,N1802,374,974,976
+S0333,19,Appendix: Further detail,number,Eleven,11,af2.preview.1015,0.5,estimate,,978,984,absolute,N1803,374,978,984
+S0334,19,Appendix: Further detail,number,13,13.0,af2.preview.1016,0.5,estimate,,992,994,absolute,N1804,374,992,994
+S0335,19,Appendix: Further detail,number,two,2,af2.preview.1017,0.5,estimate,,1026,1029,absolute,N1805,374,1026,1029
+S0336,19,Appendix: Further detail,number,"2,095",2095.0,af2.preview.1018,0.5,estimate,,1079,1084,absolute,N1806,374,1079,1084
+S0337,19,Appendix: Further detail,number,618,618.0,af2.preview.1019,0.5,estimate,,1102,1105,absolute,N1807,374,1102,1105
+S0338,19,Appendix: Further detail,number,two,2,,0.5,definition,"Pair eligibility: two rounds of one event/championship, pooled over four events.",1134,1137,,N1808,374,1134,1137
+S0339,19,Appendix: Further detail,number,one,1,,0.5,language,Whole-athlete resampling and refitting method; implemented by the held-out wind stage.,1148,1151,,N1809,374,1148,1151
+S0340,19,Appendix: Further detail,number,0.85,0.85,af2.preview.1022,0.005,estimate,,1290,1294,absolute,N1810,374,1290,1294
+S0341,19,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,1303,1306,,N1811,374,1303,1306
+S0342,19,Appendix: Further detail,number,749,749.0,af2.preview.1024,0.5,estimate,,1310,1313,absolute,N1812,374,1310,1313
+S0343,19,Appendix: Further detail,number,0.63,0.63,af2.preview.1025,0.005,estimate,,1322,1326,absolute,N1813,374,1322,1326
+S0344,19,Appendix: Further detail,number,110,110.0,,0.5,metadata,Event distance or start-line identifier.,1335,1338,,N1814,374,1335,1338
+S0345,19,Appendix: Further detail,number,0.23,0.23,af2.preview.1027,0.005,estimate,,1350,1354,absolute,N1815,374,1350,1354
+S0346,19,Appendix: Further detail,number,1.04,1.04,af2.preview.1028,0.005,estimate,,1358,1362,absolute,N1816,374,1358,1362
+S0347,19,Appendix: Further detail,number,0.61,0.61,af2.preview.1029,0.005,estimate,,1368,1372,absolute,N1817,374,1368,1372
+S0348,19,Appendix: Further detail,number,four,4,,0.5,definition,"Pair eligibility: two rounds of one event/championship, pooled over four events.",1382,1386,,N1818,374,1382,1386
+S0349,19,Appendix: Further detail,number,0.15,0.15,af2.preview.1031,0.005,estimate,,1395,1399,absolute,N1819,374,1395,1399
+S0350,19,Appendix: Further detail,number,1.07,1.07,af2.preview.1032,0.005,estimate,,1403,1407,absolute,N1820,374,1403,1407
+S0351,19,Appendix: Further detail,number,eight,8,af2.preview.1033,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1448,1453,absolute,N1821,374,1448,1453
+S0352,19,Appendix: Further detail,number,seven,7,,0.5,language,"Narrative quantifier, count or ordinal.",1532,1537,,N1822,374,1532,1537
+S0353,19,Appendix: Further detail,number,"1,987",1987.0,af2.preview.1035,0.5,estimate,Context-scoped numerical crosswalk; direct table field and unit conversion shown.,1539,1544,absolute,N1823,374,1539,1544
+S0354,19,Appendix: Further detail,number,583,583.0,af2.preview.1036,0.5,estimate,Context-scoped numerical crosswalk; direct table field and unit conversion shown.,1554,1557,absolute,N1824,374,1554,1557
+S0355,19,Appendix: Further detail,number,one,1,,0.5,language,Whole-athlete resampling and refitting method; implemented by the held-out wind stage.,1656,1659,absolute,N1825,374,1656,1659
+S0356,19,Appendix: Further detail,number,0.87,0.87,af2.preview.1037,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1766,1770,absolute,N1826,374,1766,1770
+S0357,19,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,1779,1782,,N1827,374,1779,1782
+S0358,19,Appendix: Further detail,number,0.59,0.59,af2.preview.1039,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1786,1790,absolute,N1828,374,1786,1790
+S0359,19,Appendix: Further detail,number,1.21,1.21,af2.preview.1040,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1794,1798,absolute,N1829,374,1794,1798
+S0360,19,Appendix: Further detail,number,0.14,0.14,af2.preview.1041,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1801,1805,absolute,N1830,374,1801,1805
+S0361,19,Appendix: Further detail,number,110,110.0,,0.5,metadata,Event distance or start-line identifier.,1814,1817,,N1831,374,1814,1817
+S0362,19,Appendix: Further detail,number,-0.86,-0.86,af2.preview.1043,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1829,1834,absolute,N1832,374,1830,1834
+S0363,19,Appendix: Further detail,number,0.85,0.85,af2.preview.1044,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1838,1842,absolute,N1833,374,1838,1842
+S0364,19,Appendix: Further detail,number,0.52,0.52,af2.preview.1045,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1845,1849,absolute,N1834,374,1845,1849
+S0365,19,Appendix: Further detail,number,two,2,,0.5,language,"Narrative quantifier, count or ordinal.",1858,1861,,N1835,374,1858,1861
+S0366,19,Appendix: Further detail,number,-0.10,-0.1,af2.preview.1047,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1887,1892,absolute,N1836,374,1888,1892
+S0367,19,Appendix: Further detail,number,1.42,1.42,af2.preview.1048,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1896,1900,absolute,N1837,374,1896,1900
+S0368,19,Appendix: Further detail,number,0.42,0.42,af2.preview.1049,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1903,1907,absolute,N1838,374,1903,1907
+S0369,19,Appendix: Further detail,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,1916,1919,,N1839,374,1916,1919
+S0370,19,Appendix: Further detail,number,-0.16,-0.16,af2.preview.1051,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1923,1928,absolute,N1840,374,1924,1928
+S0371,19,Appendix: Further detail,number,0.97,0.97,af2.preview.1052,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1932,1936,absolute,N1841,374,1932,1936
+S0372,19,Appendix: Further detail,number,0.57,0.57,af2.preview.1053,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1942,1946,absolute,N1842,374,1942,1946
+S0373,19,Appendix: Further detail,number,four,4,,0.5,language,"Narrative quantifier, count or ordinal.",1956,1960,,N1843,374,1956,1960
+S0374,19,Appendix: Further detail,number,0.21,0.21,af2.preview.1055,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1969,1973,absolute,N1844,374,1969,1973
+S0375,19,Appendix: Further detail,number,1.03,1.03,af2.preview.1056,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1977,1981,absolute,N1845,374,1977,1981
+S0376,19,Appendix: Further detail,number,0.96,0.96,af2.preview.1057,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2029,2033,absolute,N1846,374,2029,2033
+S0377,19,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,2041,2044,,N1847,374,2041,2044
+S0378,19,Appendix: Further detail,number,0.73,0.73,af2.preview.1059,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2048,2052,absolute,N1848,374,2048,2052
+S0379,19,Appendix: Further detail,number,1.06,1.06,af2.preview.1060,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2056,2060,absolute,N1849,374,2056,2060
+S0380,19,Appendix: Further detail,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,2086,2089,,N1850,374,2086,2089
+S0381,19,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,2132,2135,,N1851,374,2132,2135
+S0382,19,Appendix: Further detail,number,0.031,0.031,af2.preview.1063,0.0005,estimate,Executed derived arithmetic; absolute comparison at stated precision.,2170,2175,absolute,N1852,374,2170,2175
+S0383,19,Appendix: Further detail,number,0.048,0.048,af2.preview.1064,0.0005,estimate,Executed derived arithmetic; absolute comparison at stated precision.,2179,2184,absolute,N1853,374,2179,2184
+S0384,19,Appendix: Further detail,number,eight,8,,0.5,language,"Narrative quantifier, count or ordinal.",2211,2216,,N1854,374,2211,2216
+S0385,19,Appendix: Further detail,number,20,20.0,af2.preview.1066,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2279,2281,absolute,N1855,374,2279,2281
+S0386,19,Appendix: Further detail,number,245,245.0,af2.preview.1067,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2285,2288,absolute,N1856,374,2285,2288
+S0387,19,Appendix: Further detail,number,9,9.0,af2.preview.1068,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2300,2301,absolute,N1857,374,2300,2301
+S0388,19,Appendix: Further detail,number,89,89.0,af2.preview.1069,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2305,2307,absolute,N1858,374,2305,2307
+S0389,19,Appendix: Further detail,number,4,4.0,,0.5,locator,Document identifier or cross-reference.,2348,2349,,N1859,374,2348,2349
+S0390,19,Appendix: Further detail,number,21.9,21.9,af2.final.725,0.05,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,2358,2362,absolute,N1860,374,2358,2362
+S0391,19,Appendix: Further detail,number,15.4,15.4,af2.final.726,0.05,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,2364,2368,absolute,N1861,374,2364,2368
+S0392,19,Appendix: Further detail,number,14.6,14.6,af2.final.727,0.05,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,2370,2374,absolute,N1862,374,2370,2374
+S0393,19,Appendix: Further detail,number,15.8,15.8,af2.final.728,0.05,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,2376,2380,absolute,N1863,374,2376,2380
+S0394,19,Appendix: Further detail,number,8.4,8.4,af2.final.729,0.05,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,2385,2388,absolute,N1864,374,2385,2388
+S0395,19,Appendix: Further detail,number,single,,,0.5,language,"Narrative quantifier, count or ordinal.",2392,2398,,N1865,374,2392,2398
+S0396,19,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,2448,2451,,N1866,374,2448,2451
+S0397,19,Appendix: Further detail,number,two,2,,0.5,language,"Narrative quantifier, count or ordinal.",2511,2514,,N1867,374,2511,2514
+S0398,19,Appendix: Further detail,number,0.090,0.09,af2.preview.1079,0.0005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2523,2528,absolute,N1868,374,2523,2528
+S0399,19,Appendix: Further detail,number,0.087,0.087,af2.preview.1080,0.0005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,2558,2563,absolute,N1869,374,2558,2563
+S0400,19,Appendix: Further detail,number,19,19.0,af2.preview.1081,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,2579,2581,absolute,N1870,374,2579,2581
+S0401,19,Appendix: Further detail,number,72,72.0,af2.preview.1082,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,2607,2609,absolute,N1871,374,2607,2609
+S0402,19,Appendix: Further detail,number,18,18.0,af2.preview.1083,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,2626,2628,absolute,N1872,374,2626,2628
+S0403,19,Appendix: Further detail,number,one,1,,0.5,language,Whole-athlete resampling and refitting method; implemented by the held-out wind stage.,2659,2662,,N1873,374,2659,2662
+S0404,19,Appendix: Further detail,number,0.042,0.042,af2.preview.1085,0.0005,estimate,,2754,2759,absolute,N1874,374,2754,2759
+S0405,19,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,2780,2783,,N1875,374,2780,2783
+S0406,19,Appendix: Further detail,number,0.056,0.056,af2.preview.1087,0.0005,estimate,,2807,2812,absolute,N1876,374,2807,2812
+S0407,19,Appendix: Further detail,number,0.5,0.5,,0.05,definition,Predeclared sensitivity scales and simulation endpoints.,2866,2869,,N1877,374,2866,2869
+S0408,19,Appendix: Further detail,number,0.75,0.75,,0.005,definition,Predeclared sensitivity scales and simulation endpoints.,2871,2875,,N1878,374,2871,2875
+S0409,19,Appendix: Further detail,number,1,1.0,,0.5,definition,Predeclared sensitivity scales and simulation endpoints.,2877,2878,,N1879,374,2877,2878
+S0410,19,Appendix: Further detail,number,1.25,1.25,,0.005,definition,Predeclared sensitivity scales and simulation endpoints.,2880,2884,,N1880,374,2880,2884
+S0411,19,Appendix: Further detail,number,1.5,1.5,,0.05,definition,Predeclared sensitivity scales and simulation endpoints.,2889,2892,,N1881,374,2889,2892
+S0412,19,Appendix: Further detail,number,7,7.0,af2.preview.1093,0.5,estimate,,2925,2926,absolute,N1882,374,2925,2926
+S0413,19,Appendix: Further detail,number,11,11.0,af2.preview.1094,0.5,estimate,,2928,2930,absolute,N1883,374,2928,2930
+S0414,19,Appendix: Further detail,number,13,13.0,af2.preview.1095,0.5,estimate,,2932,2934,absolute,N1884,374,2932,2934
+S0415,19,Appendix: Further detail,number,14,14.0,af2.preview.1096,0.5,estimate,,2936,2938,absolute,N1885,374,2936,2938
+S0416,19,Appendix: Further detail,number,15,15.0,af2.preview.1097,0.5,estimate,,2943,2945,absolute,N1886,374,2943,2945
+S0417,19,Appendix: Further detail,number,10,10.0,af2.preview.1098,0.5,estimate,,2975,2977,absolute,N1887,374,2975,2977
+S0418,19,Appendix: Further detail,number,4,4.0,,0.5,locator,Document identifier or cross-reference.,3032,3033,,N1888,374,3032,3033
+S0419,19,Appendix: Further detail,number,0.5,0.5,,0.05,definition,Predeclared sensitivity scales and simulation endpoints.,3120,3123,,N1889,374,3120,3123
+S0420,19,Appendix: Further detail,number,1.5,1.5,,0.05,definition,Predeclared sensitivity scales and simulation endpoints.,3128,3131,,N1890,374,3128,3131
+S0421,21,Appendix: Further detail,number,15.2,15.2,af2.preview.1102,0.05,estimate,,29,33,absolute,N1891,376,29,33
+S0422,21,Appendix: Further detail,number,1.645,1.645,,0.0005,definition,"Stated design, rule, unit, illustrative, or supplied literature constant; not newly estimated.",38,43,absolute,N1892,376,38,43
+S0423,21,Appendix: Further detail,number,9.26,9.26,af2.preview.1104,0.005,estimate,"Championship random-effect SD from Equation 1 refitted by restricted maximum likelihood; equations/random_championship_spread.json checks method, random terms, convergence and sqrt(model.var_comp.comp_year).",54,58,absolute,N1893,376,54,58
+S0424,21,Appendix: Further detail,number,one,1,,0.5,definition,One standard deviation defines the spread parameter.,92,95,absolute,N1894,376,92,95
+S0425,21,Appendix: Further detail,number,1,1.0,,0.5,locator,Document identifier or cross-reference.,130,131,,N1895,376,130,131
+S0426,21,Appendix: Further detail,number,2,2.0,af3.paper.20,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,345,346,absolute,N1896,376,345,346
+S0427,21,Appendix: Further detail,number,4,4.0,af3.paper.21,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,411,412,absolute,N1897,376,411,412
+S0428,21,Appendix: Further detail,number,80,80.0,,0.5,definition,"Prespecified early-start interval, on the true reaction scale.",490,492,absolute,N1898,376,490,492
+S0429,21,Appendix: Further detail,number,100,100.0,,0.5,definition,"Prespecified early-start interval, on the true reaction scale.",497,500,absolute,N1899,376,497,500
+S0430,21,Appendix: Further detail,number,nine,9,af2.preview.1110,0.5,estimate,,850,854,absolute,N1900,376,850,854
+S0431,21,Appendix: Further detail,number,2017,2017.0,,0.5,metadata,Championship year or competition date.,870,874,absolute,N1901,376,870,874
+S0432,21,Appendix: Further detail,number,2025,2025.0,,0.5,metadata,Championship year or competition date.,878,882,absolute,N1902,376,878,882
+S0433,21,Appendix: Further detail,number,100,100.0,,0.5,definition,"Prespecified early-start interval, on the true reaction scale.",979,982,absolute,N1903,376,979,982
+S0434,21,Appendix: Further detail,number,100,100.0,,0.5,definition,"Prespecified early-start interval, on the true reaction scale.",989,992,absolute,N1904,376,989,992
+S0435,21,Appendix: Further detail,number,110,110.0,,0.5,metadata,Event distance or start-line identifier.,1013,1016,absolute,N1905,376,1013,1016
+S0436,21,Appendix: Further detail,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,1037,1040,absolute,N1906,376,1037,1040
+S0437,21,Appendix: Further detail,number,60,60.0,,0.5,metadata,Event distance or start-line identifier.,1064,1066,absolute,N1907,376,1064,1066
+S0438,21,Appendix: Further detail,number,11,11.0,,0.5,locator,Document identifier or cross-reference.,1111,1113,,N1908,376,1111,1113
+S0439,21,Appendix: Further detail,number,25,25.0,af2.preview.1119,0.5,estimate,,1115,1117,absolute,N1909,376,1115,1117
+S0440,21,Appendix: Further detail,number,10,10.0,af2.preview.1120,0.5,estimate,,1126,1128,absolute,N1910,376,1126,1128
+S0441,21,Appendix: Further detail,number,nine,9,af2.preview.1121,0.5,estimate,,1155,1159,absolute,N1911,376,1155,1159
+S0442,21,Appendix: Further detail,number,15,15.0,,0.5,definition,"Declared scenario, unit, count or notation.",1167,1169,,N1912,376,1167,1169
+S0443,21,Appendix: Further detail,number,25,25.0,,0.5,definition,,1171,1173,,N1913,376,1171,1173
+S0444,21,Appendix: Further detail,number,40,40.0,,0.5,definition,,1177,1179,,N1914,376,1177,1179
+S0445,21,Appendix: Further detail,number,5,5.0,,0.5,definition,,1188,1189,,N1915,376,1188,1189
+S0446,21,Appendix: Further detail,number,10,10.0,,0.5,definition,"Declared scenario, unit, count or notation.",1191,1193,,N1916,376,1191,1193
+S0447,21,Appendix: Further detail,number,15,15.0,,0.5,definition,"Declared scenario, unit, count or notation.",1197,1199,,N1917,376,1197,1199
+S0448,21,Appendix: Further detail,number,nine,9,,0.5,language,"Narrative quantifier, count or ordinal.",1215,1219,,N1918,376,1215,1219
+S0449,21,Appendix: Further detail,number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",1220,1222,,N1919,376,1220,1222
+S0450,21,Appendix: Further detail,number,two,2,,0.5,language,"Narrative quantifier, count or ordinal.",1271,1274,,N1920,376,1271,1274
+S0451,21,Appendix: Further detail,number,nine,9,,0.5,language,"Narrative quantifier, count or ordinal.",1313,1317,,N1921,376,1313,1317
+S0452,21,Appendix: Further detail,number,seven,7,,0.5,language,"Narrative quantifier, count or ordinal.",1351,1356,,N1922,376,1351,1356
+S0453,21,Appendix: Further detail,number,eight,8,,0.5,language,"Narrative quantifier, count or ordinal.",1386,1391,,N1923,376,1386,1391
+S0454,21,Appendix: Further detail,number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",1392,1394,,N1924,376,1392,1394
+S0455,21,Appendix: Further detail,number,five,5,,0.5,language,"Narrative quantifier, count or ordinal.",1428,1432,,N1925,376,1428,1432
+S0456,21,Appendix: Further detail,number,11,11.0,,0.5,locator,Document identifier or cross-reference.,1484,1486,,N1926,376,1484,1486
+S0457,21,Appendix: Further detail,number,four,4,af2.preview.1125,0.5,estimate,,1501,1505,absolute,N1927,376,1501,1505
+S0458,21,Appendix: Further detail,number,2017,2017.0,,0.5,metadata,Championship year or competition date.,1576,1580,,N1928,376,1576,1580
+S0459,21,Appendix: Further detail,number,2019,2019.0,,0.5,metadata,Championship year or competition date.,1582,1586,,N1929,376,1582,1586
+S0460,21,Appendix: Further detail,number,2022,2022.0,,0.5,metadata,Championship year or competition date.,1591,1595,,N1930,376,1591,1595
+S0461,21,Appendix: Further detail,number,2021,2021.0,,0.5,metadata,Championship year or competition date.,1626,1630,,N1931,376,1626,1630
+S0462,21,Appendix: Further detail,number,no,0,af2.preview.1130,0.5,estimate,,1643,1645,absolute,N1932,376,1643,1645
+S0463,21,Appendix: Further detail,number,15,15.0,af2.preview.1131,0.5,estimate,,1765,1767,absolute,N1933,376,1765,1767
+S0464,21,Appendix: Further detail,number,15,15.0,af2.preview.1132,0.5,estimate,,1779,1781,absolute,N1934,376,1779,1781
+S0465,21,Appendix: Further detail,number,2025,2025.0,,0.5,metadata,Championship year or competition date.,1795,1799,,N1935,376,1795,1799
+S0466,21,Appendix: Further detail,number,two,2,af2.preview.1134,0.5,estimate,,1826,1829,absolute,N1936,376,1826,1829
+S0467,21,Appendix: Further detail,number,two,2,af2.preview.1135,0.5,estimate,,1866,1869,absolute,N1937,376,1866,1869
+S0468,21,Appendix: Further detail,number,five,5,af2.preview.1136,0.5,estimate,,1894,1898,absolute,N1938,376,1894,1898
+S0469,21,Appendix: Further detail,number,2023,2023.0,,0.5,metadata,Championship year or competition date.,1927,1931,,N1939,376,1927,1931
+S0470,21,Appendix: Further detail,number,2025,2025.0,,0.5,metadata,Championship year or competition date.,1936,1940,,N1940,376,1936,1940
+S0471,21,Appendix: Further detail,number,2024,2024.0,,0.5,metadata,Championship year or competition date.,1966,1970,,N1941,376,1966,1970
+S0472,21,Appendix: Further detail,number,2024,2024.0,,0.5,metadata,Championship year or competition date.,1993,1997,,N1942,376,1993,1997
+S0473,21,Appendix: Further detail,number,2025,2025.0,,0.5,metadata,Championship year or competition date.,2002,2006,,N1943,376,2002,2006
+S0474,23,Appendix: Further detail,number,twice,,,0.5,language,"Narrative quantifier, count or ordinal.",51,56,,N1944,378,51,56
+S0475,23,Appendix: Further detail,number,second,,,0.5,language,"Narrative quantifier, count or ordinal.",60,66,absolute,N1945,378,60,66
+S0476,23,Appendix: Further detail,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",87,92,absolute,N1946,378,87,92
+S0477,23,Appendix: Further detail,number,27,27.0,af2.preview.1145,0.5,estimate,,130,132,absolute,N1947,378,130,132
+S0478,23,Appendix: Further detail,number,26,26.0,af2.preview.1146,0.5,estimate,,158,160,absolute,N1948,378,158,160
+S0479,23,Appendix: Further detail,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",180,185,absolute,N1949,378,180,185
+S0480,23,Appendix: Further detail,number,22,22.0,af2.preview.1148,0.5,estimate,,196,198,absolute,N1950,378,196,198
+S0481,23,Appendix: Further detail,number,two,2,,0.5,language,"Narrative quantifier, count or ordinal.",204,207,,N1951,378,204,207
+S0482,23,Appendix: Further detail,number,21,21.0,af2.preview.1150,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,217,219,absolute,N1952,378,217,219
+S0483,23,Appendix: Further detail,number,27,27.0,af2.preview.1151,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,227,229,absolute,N1953,378,227,229
+S0484,23,Appendix: Further detail,number,second,,,0.5,language,"Narrative quantifier, count or ordinal.",235,241,,N1954,378,235,241
+S0485,23,Appendix: Further detail,number,five,5,af2.preview.1153,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,266,270,absolute,N1955,378,266,270
+S0486,23,Appendix: Further detail,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",280,285,,N1956,378,280,285
+S0487,23,Appendix: Further detail,number,one,1,af2.preview.1155,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,313,316,absolute,N1957,378,313,316
+S0488,23,Appendix: Further detail,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",326,331,,N1958,378,326,331
+S0489,23,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",356,359,,N1959,378,356,359
+S0490,23,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",381,384,,N1960,378,381,384
+S0491,23,Appendix: Further detail,number,zero,0,af2.preview.1159,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,422,426,absolute,N1961,378,422,426
+S0492,23,Appendix: Further detail,number,28,28.0,literature.exposed,0.5,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,471,473,absolute,N1962,378,471,473
+S0493,23,Appendix: Further detail,number,40,40.0,literature.studies,0.5,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,477,479,absolute,N1963,378,477,479
+S0494,23,Appendix: Further detail,number,first,,,0.5,language,,487,492,absolute,N1964,378,487,492
+S0495,23,Appendix: Further detail,number,0.52,0.52,af2.preview.1161,0.005,estimate,,574,578,absolute,N1965,378,574,578
+S0496,23,Appendix: Further detail,number,22,22.0,af2.preview.1162,0.5,estimate,,680,682,absolute,N1966,378,680,682
+S0497,23,Appendix: Further detail,number,three,3,af2.preview.1163,0.5,estimate,,693,698,absolute,N1967,378,693,698
+S0498,23,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",732,735,absolute,N1968,378,732,735
+S0499,25,Appendix: Further detail,number,9,9.0,,0.5,locator,Document identifier or cross-reference.,61,62,,N1969,380,61,62
+S0500,25,Appendix: Further detail,number,-21.4,-21.4,af2.preview.1166,0.05,estimate,Context-scoped numerical crosswalk; direct table field and unit conversion shown.,124,129,absolute,N1970,380,125,129
+S0501,25,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,145,148,,N1971,380,145,148
+S0502,25,Appendix: Further detail,number,95%,95.0,,0.5,definition,Declared confidence level.,157,160,,N1972,380,157,160
+S0503,25,Appendix: Further detail,number,-23.4,-23.4,af2.preview.1169,0.05,estimate,Context-scoped numerical crosswalk; direct table field and unit conversion shown.,170,175,absolute,N1973,380,171,175
+S0504,25,Appendix: Further detail,number,-19.4,-19.4,af2.preview.1170,0.05,estimate,Context-scoped numerical crosswalk; direct table field and unit conversion shown.,179,184,absolute,N1974,380,180,184
+S0505,25,Appendix: Further detail,number,-19.2,-19.2,af2.preview.1171,0.05,estimate,Context-scoped numerical crosswalk; direct table field and unit conversion shown.,190,195,absolute,N1975,380,191,195
+S0506,25,Appendix: Further detail,number,110,110.0,,0.5,metadata,Event distance or start-line identifier.,206,209,,N1976,380,206,209
+S0507,25,Appendix: Further detail,number,-25.0,-25.0,af2.preview.1173,0.05,estimate,Context-scoped numerical crosswalk; direct table field and unit conversion shown.,226,231,absolute,N1977,380,227,231
+S0508,25,Appendix: Further detail,number,-13.6,-13.6,af2.preview.1174,0.05,estimate,Context-scoped numerical crosswalk; direct table field and unit conversion shown.,235,240,absolute,N1978,380,236,240
+S0509,25,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or line identifier.,346,349,absolute,N1979,380,346,349
+S0510,25,Appendix: Further detail,number,1,1.0,,0.5,definition,,490,491,,N1980,380,490,491
+S0511,25,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,495,498,,N1981,380,495,498
+S0512,25,Appendix: Further detail,number,0.67,0.67,af2.preview.1177,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,509,513,absolute,N1982,380,509,513
+S0513,25,Appendix: Further detail,number,0.64,0.64,af2.preview.1178,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,515,519,absolute,N1983,380,515,519
+S0514,25,Appendix: Further detail,number,0.70,0.7,af2.preview.1179,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,523,527,absolute,N1984,380,523,527
+S0515,25,Appendix: Further detail,number,0.77,0.77,af2.preview.1180,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,530,534,absolute,N1985,380,530,534
+S0516,25,Appendix: Further detail,number,0.74,0.74,af2.preview.1181,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,536,540,absolute,N1986,380,536,540
+S0517,25,Appendix: Further detail,number,0.79,0.79,af2.preview.1182,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,544,548,absolute,N1987,380,544,548
+S0518,25,Appendix: Further detail,number,0.81,0.81,af2.preview.1183,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,551,555,absolute,N1988,380,551,555
+S0519,25,Appendix: Further detail,number,0.79,0.79,af2.preview.1184,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,557,561,absolute,N1989,380,557,561
+S0520,25,Appendix: Further detail,number,0.83,0.83,af2.preview.1185,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,565,569,absolute,N1990,380,565,569
+S0521,25,Appendix: Further detail,number,0.95,0.95,af2.preview.1186,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,575,579,absolute,N1991,380,575,579
+S0522,25,Appendix: Further detail,number,0.93,0.93,af2.preview.1187,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,581,585,absolute,N1992,380,581,585
+S0523,25,Appendix: Further detail,number,0.96,0.96,af2.preview.1188,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,589,593,absolute,N1993,380,589,593
+S0524,25,Appendix: Further detail,number,0.093,0.093,af2.preview.1189,0.0005,estimate,Executed derived arithmetic; absolute comparison at stated precision.,615,620,absolute,N1994,380,615,620
+S0525,25,Appendix: Further detail,number,0.095,0.095,af2.preview.1190,0.0005,estimate,Executed derived arithmetic; absolute comparison at stated precision.,622,627,absolute,N1995,380,622,627
+S0526,25,Appendix: Further detail,number,0.096,0.096,af2.preview.1191,0.0005,estimate,Executed derived arithmetic; absolute comparison at stated precision.,629,634,absolute,N1996,380,629,634
+S0527,25,Appendix: Further detail,number,0.099,0.099,af2.preview.1192,0.0005,estimate,Executed derived arithmetic; absolute comparison at stated precision.,639,644,absolute,N1997,380,639,644
+S0528,25,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",792,795,,N1998,380,792,795
+S0529,25,Appendix: Further detail,number,zero,0,,0.5,language,"Narrative quantifier, count or ordinal.",842,846,,N1999,380,842,846
+S0530,25,Appendix: Further detail,number,0.104,104,af.definitions.championship-rho-zero-new-flags.1.rt_ms,0.0005,estimate,Printed 0.104 seconds is compared as 104 milliseconds to the London calibrated-ceiling record.,852,857,absolute,N2000,380,852,857
+S0531,25,Appendix: Further detail,number,2017,2017.0,,0.5,metadata,Date or championship year.,870,874,absolute,N2001,380,870,874
+S0532,25,Appendix: Further detail,number,3,3.0,,0.5,locator,Document identifier or cross-reference.,902,903,absolute,N2002,380,902,903
+S0533,25,Appendix: Further detail,number,none,0,,0.5,language,"Narrative quantifier, count or ordinal.",915,919,,N2003,380,915,919
+S0534,25,Appendix: Further detail,number,0.25,0.25,,0.005,definition,,925,929,,N2004,380,925,929
+S0535,25,Appendix: Further detail,number,0.100,0.1,,0.0005,definition,"Declared scenario, unit, notation or rule definition.",1006,1011,,N2005,380,1006,1011
+S0536,25,Appendix: Further detail,number,13.5,13.5,af2.preview.1198,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1041,1045,absolute,N2006,380,1041,1045
+S0537,25,Appendix: Further detail,number,13.0,13.0,af2.preview.1199,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1047,1051,absolute,N2007,380,1047,1051
+S0538,25,Appendix: Further detail,number,11.4,11.4,af2.preview.1200,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1053,1057,absolute,N2008,380,1053,1057
+S0539,25,Appendix: Further detail,number,7.8,7.8,af2.preview.1201,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1059,1062,absolute,N2009,380,1059,1062
+S0540,25,Appendix: Further detail,number,0,0.0,,0.5,definition,,1067,1068,,N2010,380,1067,1068
+S0541,25,Appendix: Further detail,number,"1,000",1000.0,,0.5,definition,"Declared scenario, unit, notation or rule definition.",1072,1077,,N2011,380,1072,1077
+S0542,25,Appendix: Further detail,number,0,0.0,,0.5,definition,,1086,1087,,N2012,380,1086,1087
+S0543,25,Appendix: Further detail,number,0.25,0.25,,0.005,definition,,1089,1093,,N2013,380,1089,1093
+S0544,25,Appendix: Further detail,number,0.5,0.5,,0.05,definition,,1095,1098,,N2014,380,1095,1098
+S0545,25,Appendix: Further detail,number,0.75,0.75,,0.005,definition,,1100,1104,,N2015,380,1100,1104
+S0546,25,Appendix: Further detail,number,1,1.0,,0.5,definition,,1109,1110,,N2016,380,1109,1110
+S0547,25,Appendix: Further detail,number,0.29,0.29,af2.preview.1209,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1139,1143,absolute,N2017,380,1139,1143
+S0548,25,Appendix: Further detail,number,"1,000",1000.0,,0.5,definition,"Declared scenario, unit, notation or rule definition.",1147,1152,absolute,N2018,380,1147,1152
+S0549,25,Appendix: Further detail,number,0.100,0.1,,0.0005,definition,"Declared scenario, unit, notation or rule definition.",1164,1169,absolute,N2019,380,1164,1169
+S0550,27,Appendix: Further detail,number,8,8.0,,0.5,locator,Document identifier or cross-reference.,43,44,absolute,N2020,382,43,44
+S0551,27,Appendix: Further detail,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,89,92,,N2021,382,89,92
+S0552,27,Appendix: Further detail,number,1,1.0,,0.5,definition,,97,98,,N2022,382,97,98
+S0553,27,Appendix: Further detail,number,20,20.0,,0.5,definition,Prespecified fixed-limit range and unchanged 20 ms early-start distribution.,145,147,,N2023,382,145,147
+S0554,27,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",279,282,,N2024,382,279,282
+S0555,27,Appendix: Further detail,number,two,2,,0.5,language,"Narrative quantifier, count or ordinal.",301,304,,N2025,382,301,304
+S0556,27,Appendix: Further detail,number,0.75,0.75,af2.preview.1216,0.005,estimate,Executed derived arithmetic; absolute comparison at stated precision.,381,385,absolute,N2026,382,381,385
+S0557,27,Appendix: Further detail,number,0.80,0.8,af2.preview.1217,0.005,estimate,Executed derived arithmetic; absolute comparison at stated precision.,390,394,absolute,N2027,382,390,394
+S0558,27,Appendix: Further detail,number,0.05,0.05,,0.005,definition,,402,406,,N2028,382,402,406
+S0559,27,Appendix: Further detail,number,2,2.0,,0.5,definition,,410,411,,N2029,382,410,411
+S0560,27,Appendix: Further detail,number,0.78,0.78,af2.preview.1220,0.005,estimate,Executed derived arithmetic; absolute comparison at stated precision.,455,459,absolute,N2030,382,455,459
+S0561,27,Appendix: Further detail,number,0.82,0.82,af2.preview.1221,0.005,estimate,Executed derived arithmetic; absolute comparison at stated precision.,464,468,absolute,N2031,382,464,468
+S0562,27,Appendix: Further detail,number,0.10,0.1,af2.preview.1222,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,579,583,absolute,N2032,382,579,583
+S0563,27,Appendix: Further detail,number,0.37,0.37,af2.preview.1223,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,585,589,absolute,N2033,382,585,589
+S0564,27,Appendix: Further detail,number,0.65,0.65,af2.preview.1224,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,594,598,absolute,N2034,382,594,598
+S0565,27,Appendix: Further detail,number,0.5,0.5,,0.05,definition,,602,605,,N2035,382,602,605
+S0566,27,Appendix: Further detail,number,1,1.0,,0.5,definition,,607,608,,N2036,382,607,608
+S0567,27,Appendix: Further detail,number,2,2.0,,0.5,definition,,613,614,,N2037,382,613,614
+S0568,27,Appendix: Further detail,number,"9,840",9840.0,af2.preview.1228,0.5,estimate,Context-scoped numerical crosswalk; direct table field and unit conversion shown.,861,866,absolute,N2038,382,861,866
+S0569,27,Appendix: Further detail,number,"1,200",1200.0,af2.preview.1229,0.5,estimate,Context-scoped numerical crosswalk; direct table field and unit conversion shown.,983,988,absolute,N2039,382,983,988
+S0570,27,Appendix: Further detail,number,1,1.0,,0.5,definition,,1041,1042,,N2040,382,1041,1042
+S0571,27,Appendix: Further detail,number,5,5.0,,0.5,definition,Executed design or algebraic constant; no empirical estimate claimed.,1046,1047,,N2041,382,1046,1047
+S0572,27,Appendix: Further detail,number,916,916.0,af2.preview.1232,0.5,estimate,Context-scoped numerical crosswalk; direct table field and unit conversion shown.,1199,1202,absolute,N2042,382,1199,1202
+S0573,27,Appendix: Further detail,number,181,181.0,af2.preview.1233,0.5,estimate,Context-scoped numerical crosswalk; direct table field and unit conversion shown.,1239,1242,absolute,N2043,382,1239,1242
+S0574,27,Appendix: Further detail,number,0.78,0.78,af2.preview.1234,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1345,1349,absolute,N2044,382,1345,1349
+S0575,27,Appendix: Further detail,number,0.85,0.85,af2.preview.1235,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1420,1424,absolute,N2045,382,1420,1424
+S0576,27,Appendix: Further detail,number,0.89,0.89,af2.preview.1236,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1428,1432,absolute,N2046,382,1428,1432
+S0577,27,Appendix: Further detail,number,1.02,1.02,af2.preview.1237,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1452,1456,absolute,N2047,382,1452,1456
+S0578,27,Appendix: Further detail,number,1.32,1.32,af2.preview.1238,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1469,1473,absolute,N2048,382,1469,1473
+S0579,27,Appendix: Further detail,number,1.82,1.82,af2.preview.1239,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1496,1500,absolute,N2049,382,1496,1500
+S0580,27,Appendix: Further detail,number,2.84,2.84,af2.preview.1240,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,1537,1541,absolute,N2050,382,1537,1541
+S0581,27,Appendix: Further detail,number,1.02,1.02,af2.alarm_test_worst_total,0.005,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,1596,1600,absolute,N2051,382,1596,1600
+S0582,27,Appendix: Further detail,number,0.92,0.92,af2.moved_limit_worst_total,0.005,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,1622,1626,absolute,N2052,382,1622,1626
+S0583,27,Appendix: Further detail,number,Single,,,0.5,language,Narrative number word; requires semantic review.,1628,1634,absolute,N2053,382,1628,1634
+S0584,27,Appendix: Further detail,number,80,80.0,,0.5,definition,Prespecified fixed-limit range and unchanged 20 ms early-start distribution.,1647,1649,absolute,N2054,382,1647,1649
+S0585,27,Appendix: Further detail,number,120,120.0,,0.5,definition,Prespecified fixed-limit range and unchanged 20 ms early-start distribution.,1653,1656,absolute,N2055,382,1653,1656
+S0586,27,Appendix: Further detail,number,3,3.0,,0.5,locator,Document identifier or cross-reference.,1697,1698,absolute,N2056,382,1697,1698
+S0587,27,Appendix: Further detail,number,20,20.0,,0.5,definition,Prespecified fixed-limit range and unchanged 20 ms early-start distribution.,1776,1778,absolute,N2057,382,1776,1778
+S0588,29,Appendix: Further detail,number,0.25,0.25,,0.005,definition,,172,176,,N2058,384,172,176
+S0589,29,Appendix: Further detail,number,1,1.0,,0.5,definition,,209,210,,N2059,384,209,210
+S0590,29,Appendix: Further detail,number,5,5.0,,0.5,definition,External photo-finish margin in milliseconds; moved to external ledger below.,214,215,,N2060,384,214,215
+S0591,29,Appendix: Further detail,number,half,0.5,,0.5,language,Narrative number word; requires semantic review.,225,229,absolute,N2061,384,225,229
+S0592,29,Appendix: Further detail,number,0.12,0.12,af.attribution.frontier_sensitivity-b.F0001371.W,0.005,estimate,Executed semantic binding; same scenario and units as the printed claim.,282,286,absolute,N2062,384,282,286
+S0593,29,Appendix: Further detail,number,3%,3.0,af3.paper.30,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,327,329,absolute,N2063,384,327,329
+S0594,29,Appendix: Further detail,number,none,0,,0.5,language,Narrative number word; requires semantic review.,352,356,absolute,N2064,384,352,356
+S0595,29,Appendix: Further detail,number,0.19,0.19,af.attribution.frontier_sensitivity-b.F0001146.W,0.005,estimate,Executed semantic binding; same scenario and units as the printed claim.,366,370,absolute,N2065,384,366,370
+S0596,29,Appendix: Further detail,number,6%,6.0,af3.paper.31,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,375,377,absolute,N2066,384,375,377
+S0597,29,Appendix: Further detail,number,0.05,0.05,af2.preview.1242,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,486,490,absolute,N2067,384,486,490
+S0598,29,Appendix: Further detail,number,0.43,0.43,af2.preview.1243,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,494,498,absolute,N2068,384,494,498
+S0599,29,Appendix: Further detail,number,none,0,,0.5,language,"Narrative quantifier, count or ordinal.",548,552,,N2069,384,548,552
+S0600,29,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",600,603,,N2070,384,600,603
+S0601,29,Appendix: Further detail,number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",636,638,,N2071,384,636,638
+S0602,29,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",743,746,,N2072,384,743,746
+S0603,29,Appendix: Further detail,number,both,,,0.5,language,"Narrative quantifier, count or ordinal.",748,752,,N2073,384,748,752
+S0604,29,Appendix: Further detail,number,two,2,,0.5,language,"Narrative quantifier, count or ordinal.",837,840,,N2074,384,837,840
+S0605,29,Appendix: Further detail,number,44%,44.0,af2.preview.1251,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,894,897,absolute,N2075,384,894,897
+S0606,29,Appendix: Further detail,number,11.4,11.4,af2.preview.1253,0.05,estimate,Executed derived arithmetic; absolute comparison at stated precision.,915,919,absolute,N2076,384,915,919
+S0607,29,Appendix: Further detail,number,three,3,,0.5,language,"Narrative quantifier, count or ordinal.",928,933,,N2077,384,928,933
+S0608,29,Appendix: Further detail,number,26%,26.0,af2.preview.1255,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,1023,1026,absolute,N2078,384,1023,1026
+S0609,31,Appendix: Further detail,number,nine,9,,0.5,language,"Narrative quantifier, count or ordinal.",53,57,,N2079,386,53,57
+S0610,31,Appendix: Further detail,number,"20,000",20000.0,,0.5,definition,,85,91,,N2080,386,85,91
+S0611,31,Appendix: Further detail,number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",196,198,,N2081,386,196,198
+S0612,31,Appendix: Further detail,number,four,4,af3.paper.22,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,214,218,absolute,N2082,386,214,218
+S0613,31,Appendix: Further detail,number,nine,9,,0.5,language,"Narrative quantifier, count or ordinal.",340,344,,N2083,386,340,344
+S0614,31,Appendix: Further detail,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",374,379,,N2084,386,374,379
+S0615,31,Appendix: Further detail,number,two,2,af3.paper.23,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,553,556,absolute,N2085,386,553,556
+S0616,31,Appendix: Further detail,number,0.53,0.53,af3.alarm.report-001.icc.1.icc,0.005,estimate,Executed semantic binding; same scenario and units as the printed claim.,666,670,absolute,N2086,386,666,670
+S0617,31,Appendix: Further detail,number,95%,95.0,,0.5,definition,Declared confidence level.,672,675,absolute,N2087,386,672,675
+S0618,31,Appendix: Further detail,number,0.47,0.47,af3.alarm.report-001.icc.1.ci95_low,0.005,estimate,Executed semantic binding; same scenario and units as the printed claim.,685,689,absolute,N2088,386,685,689
+S0619,31,Appendix: Further detail,number,0.59,0.59,af3.alarm.report-001.icc.1.ci95_high,0.005,estimate,Executed semantic binding; same scenario and units as the printed claim.,693,697,absolute,N2089,386,693,697
+S0620,31,Appendix: Further detail,number,15,15.0,,0.5,definition,"Declared scenario, unit, count or notation.",738,740,absolute,N2090,386,738,740
+S0621,31,Appendix: Further detail,number,15,15.0,,0.5,definition,"Declared scenario, unit, count or notation.",749,751,absolute,N2091,386,749,751
+S0622,31,Appendix: Further detail,number,0.3,0.3,af3.paper.39,0.05,estimate,Executed semantic binding; same scenario and units as the printed claim.,793,796,absolute,N2092,386,793,796
+S0623,31,Appendix: Further detail,number,0.3,0.3,af3.paper.40,0.05,estimate,Executed semantic binding; same scenario and units as the printed claim.,798,801,absolute,N2093,386,798,801
+S0624,31,Appendix: Further detail,number,0.6,0.6,af3.paper.41,0.05,estimate,Executed semantic binding; same scenario and units as the printed claim.,803,806,absolute,N2094,386,803,806
+S0625,31,Appendix: Further detail,number,0.4%,0.4,af3.paper.42,0.05,estimate,Executed semantic binding; same scenario and units as the printed claim.,811,815,absolute,N2095,386,811,815
+S0626,31,Appendix: Further detail,number,four,4,af3.paper.22,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,843,847,absolute,N2096,386,843,847
+S0627,31,Appendix: Further detail,number,1.8%,1.8,af3.paper.5,0.05,estimate,Executed semantic binding; same scenario and units as the printed claim.,856,860,absolute,N2097,386,856,860
+S0628,31,Appendix: Further detail,number,25,25.0,,0.5,definition,,914,916,,N2098,386,914,916
+S0629,31,Appendix: Further detail,number,10,10.0,,0.5,definition,"Declared scenario, unit, count or notation.",925,927,,N2099,386,925,927
+S0630,31,Appendix: Further detail,number,0.5,0.5,af3.paper.43,0.05,estimate,Executed semantic binding; same scenario and units as the printed claim.,943,946,absolute,N2100,386,943,946
+S0631,31,Appendix: Further detail,number,1.5,1.5,af3.paper.44,0.05,estimate,Executed semantic binding; same scenario and units as the printed claim.,948,951,absolute,N2101,386,948,951
+S0632,31,Appendix: Further detail,number,3.4,3.4,af3.paper.45,0.05,estimate,Executed semantic binding; same scenario and units as the printed claim.,953,956,absolute,N2102,386,953,956
+S0633,31,Appendix: Further detail,number,2.0%,2.0,af3.paper.46,0.05,estimate,Executed semantic binding; same scenario and units as the printed claim.,961,965,absolute,N2103,386,961,965
+S0634,31,Appendix: Further detail,number,7.8%,7.8,af3.paper.6,0.05,estimate,Executed semantic binding; same scenario and units as the printed claim.,974,978,absolute,N2104,386,974,978
+S0635,33,Appendix: Further detail,number,Seventeen,17,af3.alarm.report-001.record-summary.1.under10_lines,0.5,estimate,Final bc-e wording; explicitly retained semantic binding.,29,38,absolute,N2105,388,29,38
+S0636,33,Appendix: Further detail,number,23,23.0,af3.alarm.report-001.record-summary.1.all_lines,0.5,estimate,Final bc-e wording; explicitly retained semantic binding.,46,48,absolute,N2106,388,46,48
+S0637,33,Appendix: Further detail,number,10,10.0,,0.5,definition,"Declared scenario, unit, count or notation.",73,75,absolute,N2107,388,73,75
+S0638,33,Appendix: Further detail,number,two,2,af3.alarm.report-001.record-summary.1.under10_alarm_lines,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,136,139,absolute,N2108,388,136,139
+S0639,33,Appendix: Further detail,number,200,200.0,,0.5,metadata,Event distance or line identifier.,153,156,absolute,N2109,388,153,156
+S0640,33,Appendix: Further detail,number,110,110.0,,0.5,metadata,Event distance or line identifier.,163,166,absolute,N2110,388,163,166
+S0641,33,Appendix: Further detail,number,2020,2020.0,,0.5,metadata,Recorded date or championship year.,197,201,absolute,N2111,388,197,201
+S0642,33,Appendix: Further detail,number,7,7.0,af3.paper.47,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,212,213,absolute,N2112,388,212,213
+S0643,33,Appendix: Further detail,number,9,9.0,af3.paper.48,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,218,219,absolute,N2113,388,218,219
+S0644,33,Appendix: Further detail,number,one,1,af3.alarm.report-001.record-summary.2.under10_alarm_lines,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,269,272,absolute,N2114,388,269,272
+S0645,33,Appendix: Further detail,number,200,200.0,,0.5,metadata,Event distance or line identifier.,279,282,absolute,N2115,388,279,282
+S0646,33,Appendix: Further detail,number,15,15.0,,0.5,definition,"Declared scenario, unit, count or notation.",302,304,,N2116,388,302,304
+S0647,33,Appendix: Further detail,number,20,20.0,,0.5,definition,"Declared scenario, unit, count or notation.",309,311,absolute,N2117,388,309,311
+S0648,33,Appendix: Further detail,number,first,,,0.5,language,Narrative number word; requires semantic review.,340,345,absolute,N2118,388,340,345
+S0649,33,Appendix: Further detail,number,77,77.0,af3.paper.11,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,353,355,absolute,N2119,388,353,355
+S0650,33,Appendix: Further detail,number,81%,81.0,af3.paper.12,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,359,362,absolute,N2120,388,359,362
+S0651,33,Appendix: Further detail,number,84,84.0,af3.paper.13,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,367,369,absolute,N2121,388,367,369
+S0652,33,Appendix: Further detail,number,85%,85.0,af3.paper.14,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,373,376,absolute,N2122,388,373,376
+S0653,33,Appendix: Further detail,number,58,58.0,af3.paper.7,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,419,421,absolute,N2123,388,419,421
+S0654,33,Appendix: Further detail,number,71%,71.0,af3.paper.8,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,425,428,absolute,N2124,388,425,428
+S0655,33,Appendix: Further detail,number,94,94.0,af3.paper.9,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,433,435,absolute,N2125,388,433,435
+S0656,33,Appendix: Further detail,number,97%,97.0,af3.paper.10,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,439,442,absolute,N2126,388,439,442
+S0657,33,Appendix: Further detail,number,first,,,0.5,language,Narrative number word; requires semantic review.,467,472,absolute,N2127,388,467,472
+S0658,33,Appendix: Further detail,number,two,2,,0.5,language,Narrative number word; requires semantic review.,473,476,absolute,N2128,388,473,476
+S0659,33,Appendix: Further detail,number,5,5.0,,0.5,definition,,508,509,,N2129,388,508,509
+S0660,33,Appendix: Further detail,number,5,5.0,af2.preview.1274,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,542,543,absolute,N2130,388,542,543
+S0661,33,Appendix: Further detail,number,13%,13.0,af2.preview.1275,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,547,550,absolute,N2131,388,547,550
+S0662,33,Appendix: Further detail,number,10,10.0,,0.5,definition,"Declared scenario, unit, count or notation.",578,580,,N2132,388,578,580
+S0663,33,Appendix: Further detail,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",601,606,,N2133,388,601,606
+S0664,33,Appendix: Further detail,number,45,45.0,af2.preview.1280,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,614,616,absolute,N2134,388,614,616
+S0665,33,Appendix: Further detail,number,48%,48.0,af2.preview.1281,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,620,623,absolute,N2135,388,620,623
+S0666,33,Appendix: Further detail,number,10,10.0,,0.5,definition,"Declared scenario, unit, count or notation.",650,652,absolute,N2136,388,650,652
+S0667,33,Appendix: Further detail,number,15,15.0,,0.5,definition,"Declared scenario, unit, count or notation.",654,656,absolute,N2137,388,654,656
+S0668,33,Appendix: Further detail,number,20,20.0,,0.5,definition,"Declared scenario, unit, count or notation.",661,663,absolute,N2138,388,661,663
+S0669,33,Appendix: Further detail,number,73,73.0,af2.preview.1286,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,701,703,absolute,N2139,388,701,703
+S0670,33,Appendix: Further detail,number,82%,82.0,af2.preview.1287,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,707,710,absolute,N2140,388,707,710
+S0671,33,Appendix: Further detail,number,99%,99.0,af2.preview.1288,0.5,estimate,Executed derived arithmetic; at_least comparison at stated precision.,722,725,at_least,N2141,388,722,725
+S0672,33,Appendix: Further detail,number,99.9%,99.9,af2.preview.1289,0.05,estimate,Executed derived arithmetic; at_least comparison at stated precision.,740,745,at_least,N2142,388,740,745
+S0673,35,Appendix: Further detail,number,18,18.0,af2.preview.1306,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,48,50,absolute,N2143,390,48,50
+S0674,35,Appendix: Further detail,number,12,12.0,af2.preview.1307,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,97,99,absolute,N2144,390,97,99
+S0675,35,Appendix: Further detail,number,2010,2010.0,,0.5,metadata,Championship year or competition date.,106,110,,N2145,390,106,110
+S0676,35,Appendix: Further detail,number,10,10.0,af2.preview.1309,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,143,145,absolute,N2146,390,143,145
+S0677,35,Appendix: Further detail,number,2015,2015.0,,0.5,metadata,Championship year or competition date.,152,156,,N2147,390,152,156
+S0678,35,Appendix: Further detail,number,9,9.0,af2.preview.1311,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,228,229,absolute,N2148,390,228,229
+S0679,35,Appendix: Further detail,number,2017,2017.0,,0.5,metadata,Championship year or competition date.,254,258,,N2149,390,254,258
+S0680,35,Appendix: Further detail,number,2025,2025.0,,0.5,metadata,Championship year or competition date.,262,266,,N2150,390,262,266
+S0681,35,Appendix: Further detail,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",280,283,,N2151,390,280,283
+S0682,35,Appendix: Further detail,number,3,3.0,,0.5,locator,Document identifier or cross-reference.,299,300,,N2152,390,299,300
+S0683,35,Appendix: Further detail,number,8,8.0,af2.preview.1316,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,306,307,absolute,N2153,390,306,307
+S0684,35,Appendix: Further detail,number,2015,2015.0,,0.5,metadata,Championship year or competition date.,336,340,,N2154,390,336,340
+S0685,35,Appendix: Further detail,number,5,5.0,af2.preview.1318,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,383,384,absolute,N2155,390,383,384
+S0686,35,Appendix: Further detail,number,2022,2022.0,,0.5,metadata,Championship year or competition date.,415,419,,N2156,390,415,419
+S0687,35,Appendix: Further detail,number,2025,2025.0,,0.5,metadata,Championship year or competition date.,423,427,,N2157,390,423,427
+S0688,35,Appendix: Further detail,number,4,4.0,af2.preview.1321,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,455,456,absolute,N2158,390,455,456
+S0689,37,Appendix: Further detail,number,two,2,,0.5,language,Narrative qualifier or family count; exact metrics are reported separately.,291,294,absolute,N2159,392,291,294
+S0690,37,Appendix: Further detail,number,31,31,shape_slognorm_limit_span shape_swald_limit_span,0.5,estimate,Both alternative-shape spans round to 31 ms.,395,397,absolute,N2160,392,395,397
+S0691,37,Appendix: Further detail,number,48,48.0,shape_exgauss_probability_ratio,0.5,estimate,Ratio of chances; the distinct literal-odds ratio is retained in the model outputs.,483,485,absolute,N2161,392,483,485
+S0692,37,Appendix: Further detail,number,three,3,,0.5,language,Narrative qualifier or family count; exact metrics are reported separately.,519,524,absolute,N2162,392,519,524
+S0693,37,Appendix: Further detail,number,3.5,3.5,robustness.results.calibration_error_x2.gap_calibration,0.05,estimate,,595,598,absolute,N2163,392,595,598
+S0694,39,Appendix: Further detail,number,One,1,,0.5,language,Ordinal or narrative number-word; no separate measured estimate.,63,66,absolute,N2164,394,63,66
+S0695,39,Appendix: Further detail,number,18,18.0,,0.5,definition,"Stated design, rule, unit, illustrative, or supplied literature constant; not newly estimated.",185,187,absolute,N2165,394,185,187
+S0696,39,Appendix: Further detail,number,20,20.0,,0.5,definition,"Stated design, rule, unit, illustrative, or supplied literature constant; not newly estimated.",228,230,absolute,N2166,394,228,230
+S0697,41,Appendix: Further detail,number,95%,95.0,,0.5,definition,Declared confidence level.,24,27,absolute,N2167,396,24,27
+S0698,41,Appendix: Further detail,number,10,10.0,,0.5,definition,"Stated design, rule, unit, illustrative, or supplied literature constant; not newly estimated.",136,138,absolute,N2168,396,136,138
+S0699,41,Appendix: Further detail,number,10,10.0,,0.5,definition,"Stated design, rule, unit, illustrative, or supplied literature constant; not newly estimated.",161,163,absolute,N2169,396,161,163
+S0700,41,Appendix: Further detail,number,20,20.0,,0.5,definition,"Stated design, rule, unit, illustrative, or supplied literature constant; not newly estimated.",169,171,absolute,N2170,396,169,171
+S0701,43,Appendix: Further detail,number,Once,1,,0.5,language,Table row label or quantile definition.,2,6,absolute,N2171,398,2,6
+S0702,43,Appendix: Further detail,number,thousand,1000,,0.5,language,Table row label or quantile definition.,12,20,absolute,N2172,398,12,20
+S0703,43,Appendix: Further detail,number,93,93.0,limit_min,0.5,estimate,,69,71,absolute,N2173,398,69,71
+S0704,43,Appendix: Further detail,number,124,124.0,limit_max,0.5,estimate,,75,78,absolute,N2174,398,75,78
+S0705,43,Appendix: Further detail,number,98,98.0,shape_slognorm_limit_min,0.5,estimate,,86,88,absolute,N2175,398,86,88
+S0706,43,Appendix: Further detail,number,129,129.0,shape_slognorm_limit_max,0.5,estimate,,92,95,absolute,N2176,398,92,95
+S0707,43,Appendix: Further detail,number,98,98.0,shape_swald_limit_min,0.5,estimate,,100,102,absolute,N2177,398,100,102
+S0708,43,Appendix: Further detail,number,129,129.0,shape_swald_limit_max,0.5,estimate,,106,109,absolute,N2178,398,106,109
+S0709,44,Appendix: Further detail,number,48,48.0,shape_exgauss_probability_ratio,0.5,estimate,,61,63,absolute,N2179,399,61,63
+S0710,44,Appendix: Further detail,number,27,27.0,chance_gap_low,0.5,estimate,,71,73,absolute,N2180,399,71,73
+S0711,44,Appendix: Further detail,number,74,74.0,chance_gap_high,0.5,estimate,,77,79,absolute,N2181,399,77,79
+S0712,45,Appendix: Further detail,number,1.9,1.9,robustness.results.baseline.gap_calibration,0.05,estimate,,25,28,absolute,N2182,400,25,28
+S0713,45,Appendix: Further detail,number,1.4,1.4,robustness.offset_ranges.gap_calibration.0,0.05,estimate,,36,39,absolute,N2183,400,36,39
+S0714,45,Appendix: Further detail,number,3.2,3.2,robustness.offset_ranges.gap_calibration.1,0.05,estimate,,43,46,absolute,N2184,400,43,46
+S0715,45,Appendix: Further detail,number,3.0,3.0,shape_slognorm_calibration_gap,0.05,estimate,,49,52,absolute,N2185,400,49,52
+S0716,45,Appendix: Further detail,number,3.0,3.0,shape_swald_calibration_gap,0.05,estimate,,54,57,absolute,N2186,400,54,57
+S0717,46,Appendix: Further detail,number,22,22.0,robustness.results.baseline.guard_cut,0.5,estimate,,39,41,absolute,N2187,401,39,41
+S0718,46,Appendix: Further detail,number,19,19.0,robustness.offset_ranges.guard_cut.0,0.5,estimate,,49,51,absolute,N2188,401,49,51
+S0719,46,Appendix: Further detail,number,26,26.0,robustness.offset_ranges.guard_cut.1,0.5,estimate,,55,57,absolute,N2189,401,55,57
+S0720,46,Appendix: Further detail,number,71,71.0,shape_slognorm_guard_cut,0.5,estimate,,60,62,absolute,N2190,401,60,62
+S0721,46,Appendix: Further detail,number,70,70.0,shape_swald_guard_cut,0.5,estimate,,64,66,absolute,N2191,401,64,66
+S0722,46,Appendix: Further detail,number,7,7.0,robustness.results.guard_10.guard_cut,0.5,estimate,,71,72,absolute,N2192,401,71,72
+S0723,46,Appendix: Further detail,number,74,74.0,robustness.results.guard_20.guard_cut,0.5,estimate,,75,77,absolute,N2193,401,75,77
+S0724,47,Appendix: Further detail,number,0.59,0.59,robustness.results.baseline.flags_current,0.005,estimate,,30,34,absolute,N2194,402,30,34
+S0725,47,Appendix: Further detail,number,0.48,0.48,robustness.offset_ranges.flags_current.0,0.005,estimate,,37,41,absolute,N2195,402,37,41
+S0726,47,Appendix: Further detail,number,0.76,0.76,robustness.offset_ranges.flags_current.1,0.005,estimate,,45,49,absolute,N2196,402,45,49
+S0727,48,Appendix: Further detail,number,0.02,0.02,robustness.results.baseline.flags_guard,0.005,estimate,,28,32,absolute,N2197,403,28,32
+S0728,48,Appendix: Further detail,number,0.02,0.02,robustness.offset_ranges.flags_guard.0,0.005,estimate,,35,39,absolute,N2198,403,35,39
+S0729,48,Appendix: Further detail,number,0.03,0.03,robustness.offset_ranges.flags_guard.1,0.005,estimate,,43,47,absolute,N2199,403,43,47
+S0730,48,Appendix: Further detail,number,0.07,0.07,robustness.results.guard_10.flags_guard,0.005,estimate,,54,58,absolute,N2200,403,54,58
+S0731,48,Appendix: Further detail,number,0.01,0.01,robustness.results.guard_20.flags_guard,0.005,estimate,,61,65,absolute,N2201,403,61,65
+S0732,49,Appendix: Further detail,number,0.12,0.12,robustness.results.baseline.flags_calibration,0.005,estimate,,29,33,absolute,N2202,404,29,33
+S0733,49,Appendix: Further detail,number,0.10,0.1,robustness.offset_ranges.flags_calibration.0,0.005,estimate,,36,40,absolute,N2203,404,36,40
+S0734,49,Appendix: Further detail,number,0.13,0.13,robustness.offset_ranges.flags_calibration.1,0.005,estimate,,44,48,absolute,N2204,404,44,48
+S0735,50,Appendix: Further detail,number,19%,19.0,robustness.results.baseline.early_current,0.5,estimate,,39,42,absolute,N2205,405,39,42
+S0736,50,Appendix: Further detail,number,17,17.0,robustness.offset_ranges.early_current.0,0.5,estimate,,45,47,absolute,N2206,405,45,47
+S0737,50,Appendix: Further detail,number,21%,21.0,robustness.offset_ranges.early_current.1,0.5,estimate,,51,54,absolute,N2207,405,51,54
+S0738,50,Appendix: Further detail,number,31%,31.0,robustness.results.early_90_100.early_current,0.5,estimate,,59,62,absolute,N2208,405,59,62
+S0739,51,Appendix: Further detail,number,68%,68.0,robustness.results.baseline.early_guard,0.5,estimate,,37,40,absolute,N2209,406,37,40
+S0740,51,Appendix: Further detail,number,65,65.0,robustness.offset_ranges.early_guard.0,0.5,estimate,,43,45,absolute,N2210,406,43,45
+S0741,51,Appendix: Further detail,number,70%,70.0,robustness.offset_ranges.early_guard.1,0.5,estimate,,49,52,absolute,N2211,406,49,52
+S0742,51,Appendix: Further detail,number,85%,85.0,robustness.results.early_90_100.early_guard,0.5,estimate,,57,60,absolute,N2212,406,57,60
+S0743,51,Appendix: Further detail,number,50%,50.0,robustness.results.guard_10.early_guard,0.5,estimate,,63,66,absolute,N2213,406,63,66
+S0744,51,Appendix: Further detail,number,81%,81.0,robustness.results.guard_20.early_guard,0.5,estimate,,69,72,absolute,N2214,406,69,72
+S0745,52,Appendix: Further detail,number,3%,3.0,robustness.results.baseline.early_calibration,0.5,estimate,,38,40,absolute,N2215,407,38,40
+S0746,52,Appendix: Further detail,number,1,1.0,robustness.offset_ranges.early_calibration.0,0.5,estimate,,43,44,absolute,N2216,407,43,44
+S0747,52,Appendix: Further detail,number,5%,5.0,robustness.offset_ranges.early_calibration.1,0.5,estimate,,48,50,absolute,N2217,407,48,50
+S0748,52,Appendix: Further detail,number,5%,5.0,robustness.results.early_90_100.early_calibration,0.5,estimate,,55,57,absolute,N2218,407,55,57
+S0749,53,Appendix: Further detail,number,4,4.0,fs_near,0.5,estimate,,42,43,absolute,N2219,408,42,43
+S0750,53,Appendix: Further detail,number,5.1,5.1,robustness.results.baseline.near_Eugene,0.05,estimate,,56,59,absolute,N2220,408,56,59
+S0751,53,Appendix: Further detail,number,3.7,3.7,robustness.offset_ranges.near_Eugene.0,0.05,estimate,,62,65,absolute,N2221,408,62,65
+S0752,53,Appendix: Further detail,number,7.0,7.0,robustness.offset_ranges.near_Eugene.1,0.05,estimate,,69,72,absolute,N2222,408,69,72
+S0753,53,Appendix: Further detail,number,5.1,5.1,shape_slognorm_near_Eugene,0.05,estimate,,75,78,absolute,N2223,408,75,78
+S0754,53,Appendix: Further detail,number,5.3,5.3,shape_swald_near_Eugene,0.05,estimate,,80,83,absolute,N2224,408,80,83
+S0755,54,Appendix: Further detail,number,eleven,11,,0.5,language,Table row label or quantile definition.,44,50,absolute,N2225,409,44,50
+S0756,54,Appendix: Further detail,number,0,0.0,fs_79_99_other,0.5,estimate,,52,53,absolute,N2226,409,52,53
+S0757,54,Appendix: Further detail,number,1.8,1.8,robustness.results.baseline.near_other11,0.05,estimate,,66,69,absolute,N2227,409,66,69
+S0758,54,Appendix: Further detail,number,1.4,1.4,robustness.offset_ranges.near_other11.0,0.05,estimate,,72,75,absolute,N2228,409,72,75
+S0759,54,Appendix: Further detail,number,2.3,2.3,robustness.offset_ranges.near_other11.1,0.05,estimate,,79,82,absolute,N2229,409,79,82
+S0760,54,Appendix: Further detail,number,0.8,0.8,shape_slognorm_near_other11,0.05,estimate,,85,88,absolute,N2230,409,85,88
+S0761,54,Appendix: Further detail,number,0.8,0.8,shape_swald_near_other11,0.05,estimate,,90,93,absolute,N2231,409,90,93
+S0762,60,Abstract,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,8,11,,N0030,10,296,299
+S0763,60,Abstract,number,30,30.0,line_WCH2025_100m_line,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,25,27,absolute,N0031,10,313,315
+S0764,60,Abstract,number,0.080,0.08,,0.0005,definition,Illustrative 80 ms input on the reference scale.,53,58,absolute,N0032,10,341,346
+S0765,60,Abstract,number,0.110,0.11,af3.paper.24,0.0005,estimate,Executed semantic binding; same scenario and units as the printed claim.,77,82,absolute,N0033,10,365,370
+S0766,62,Abstract,number,0.02,0.02,af2.preview.40,0.005,estimate,Executed derived arithmetic; absolute comparison at stated precision.,4,8,absolute,N0041,12,552,556
+S0767,62,Abstract,number,20,20.0,af2.preview.41,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,38,40,absolute,N0042,12,586,588
+S0768,62,Abstract,number,31,31.0,af2.preview.42,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,48,50,absolute,N0043,12,596,598
+S0769,62,Abstract,number,eight,8,af2.preview.43,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,70,75,absolute,N0044,12,618,623
+S0770,62,Abstract,number,2015,2015.0,,0.5,metadata,Championship year or competition date.,96,100,,N0045,12,644,648
+S0771,62,Abstract,number,three,3,af2.preview.45,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,174,179,absolute,N0046,12,722,727
+S0772,64,Abstract,number,six,6,af2.preview.51,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,22,25,absolute,N0052,14,305,308
+S0773,64,Abstract,number,10,10.0,,0.5,definition,Declared scenario/identifier; numerical claims use separate executed fields.,48,50,,N0053,14,331,333
+S0774,64,Abstract,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",71,76,,N0054,14,354,359
+S0775,66,Abstract,number,two,2,,0.5,language,"Narrative quantifier, count or ordinal.",47,50,,N0055,14,412,415
+S0776,66,Abstract,number,10,10.0,,0.5,definition,Declared scenario/identifier; numerical claims use separate executed fields.,79,81,,N0056,14,444,446
+S0777,66,Abstract,number,eleven,11,,0.5,language,,93,99,absolute,N0057,14,458,464
+S0778,66,Abstract,number,one,1,af3.paper.2,0,estimate,Maximum mean no-shift rate across the four schemes at the frozen setting is below 1 percent.,148,151,at_most,N0058,14,513,516
+S0779,66,Abstract,number,100,100.0,,0.5,definition,Per-100 probability denominator.,168,171,absolute,N0059,14,533,536
+S0780,68,Abstract,number,three,3,af2.preview.60,0.5,estimate,,29,34,absolute,N0060,14,567,572
+S0781,68,Abstract,number,four,4,af2.preview.61,0.5,estimate,,42,46,absolute,N0061,14,580,584
+S0782,68,Abstract,number,no,0,af2.preview.62,0.5,estimate,"Zero newly flagged legal readings under all nine tested alarm settings, each replayed across the nine championships with histories.",73,75,absolute,N0062,14,611,613
+S0783,68,Abstract,number,nine,9,af2.preview.63,0.5,estimate,,91,95,absolute,N0063,14,629,633
+S0784,68,Abstract,number,both,2,,0.5,definition,"Error-category count, not the number of Tokyo start lines.",134,138,absolute,N0064,14,672,676
+S0785,70,Abstract,number,2,2.0,,0.5,locator,Fix identifier in the abstract.,1,2,,N0065,14,767,768
+S0786,70,Abstract,number,0.87,0.87,af2.preview.66,0.005,estimate,,54,58,absolute,N0066,14,820,824
+S0787,70,Abstract,number,0.03,0.03,af2.preview.67,0.005,estimate,,62,66,absolute,N0067,14,828,832
+S0788,70,Abstract,number,two,66.66666666666667,af2.preview.68,2,estimate,"Approximate two-thirds guard-band passing share; compare to 66.6667 percent with a declared 2 percentage-point approximation allowance. Executed share is 65.3364 percent, printed elsewhere as 65 percent.",95,98,absolute,N0068,14,861,864
+S0789,70,Abstract,number,three,3,,0.5,definition,Denominator of the approximate two-thirds early-passing fraction; numerator is bound to the modeled percentage.,108,113,absolute,N0069,14,874,879
+S0790,72,Abstract,number,3,3.0,,0.5,locator,Fix identifier in the abstract.,1,2,,N0070,14,895,896
+S0791,74,1. One evening in Eugene,number,1,1.0,,0.5,locator,Document identifier or cross-reference.,3,4,absolute,N0084,18,3,4
+S0792,74,1. One evening in Eugene,number,One,1,,0.5,locator,Document identifier or cross-reference.,6,9,absolute,N0085,18,6,9
+S0793,76,1. One evening in Eugene,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",4,9,,N0120,24,791,796
+S0794,78,1. One evening in Eugene,number,second,,,0.5,language,"Narrative quantifier, count or ordinal.",4,10,,N0121,24,851,857
+S0795,80,1. One evening in Eugene,number,Both,,,0.5,language,"Narrative quantifier, count or ordinal.",0,4,,N0122,24,930,934
+S0796,80,1. One evening in Eugene,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",75,80,,N0123,24,1005,1010
+S0797,82,1. One evening in Eugene,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",18,21,,N0129,26,317,320
+S0798,82,1. One evening in Eugene,number,97,97.0,replay.Tokyo100.day1.n,0.5,estimate,,23,25,absolute,N0130,26,322,324
+S0799,82,1. One evening in Eugene,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,63,66,,N0131,26,362,365
+S0800,82,1. One evening in Eugene,number,25.5,25.5,replay.Tokyo100.day1.estimate_ms,0.05,estimate,,88,92,absolute,N0132,26,387,391
+S0801,82,1. One evening in Eugene,number,20,20.0,,0.5,definition,"Declared scenario value, interval threshold, or exact shared-delay algebra; not an estimated effect.",146,148,,N0133,26,445,447
+S0802,84,1. One evening in Eugene,number,8,8.0,,0.5,locator,Document identifier or cross-reference.,100,101,,N0162,37,100,101
+S0803,84,1. One evening in Eugene,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,155,158,,N0163,37,155,158
+S0804,84,1. One evening in Eugene,number,3.8,3.8,lane_race_centered_b,0.05,estimate,,168,171,absolute,N0164,37,168,171
+S0805,84,1. One evening in Eugene,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",241,244,,N0165,37,241,244
+S0806,86,1. One evening in Eugene,number,7,7.0,,0.5,locator,Document identifier or cross-reference.,69,70,,N0166,38,69,70
+S0807,86,1. One evening in Eugene,number,10,10.0,,0.5,locator,Document identifier or cross-reference.,102,104,,N0167,38,102,104
+S0808,86,1. One evening in Eugene,number,24,24.0,,0.5,locator,Document identifier or cross-reference.,106,108,,N0168,38,106,108
+S0809,86,1. One evening in Eugene,number,93,93.0,limit_min,0.5,estimate,,134,136,absolute,N0169,38,134,136
+S0810,86,1. One evening in Eugene,number,124,124.0,limit_max,0.5,estimate,,140,143,absolute,N0170,38,140,143
+S0811,86,1. One evening in Eugene,number,18,18.0,evidence.count.all.per1000,0.5,estimate,,166,168,absolute,N0171,38,166,168
+S0812,86,1. One evening in Eugene,number,"1,000",1000.0,,0.5,definition,Per-thousand probability scale.,172,177,,N0172,38,172,177
+S0813,86,1. One evening in Eugene,number,0.100,0.1,equation_fit_lower_s,0,estimate,"The current 100 ms acceptance threshold, expressed in seconds; executed Equation 2/legal fit-cut check.",217,222,absolute,N0173,38,217,222
+S0814,86,1. One evening in Eugene,number,14,14.0,evidence.count.all.model_donor_mix_per1000,0.5,estimate,,242,244,absolute,N0174,38,242,244
+S0815,86,1. One evening in Eugene,number,48,48.0,shape_exgauss_probability_ratio,1,estimate,"Reference-curve Eugene/typical ratio, as explicitly defined in Section 4: 13.8326525939 / 0.288029424903 = 48.02513701. Counted all-legal mix comparison rounds to model 14 per 1,000; population definitions retained.",246,248,absolute,N0175,38,246,248
+S0816,86,1. One evening in Eugene,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,281,284,,N0176,38,281,284
+S0817,86,1. One evening in Eugene,number,30,30.0,line_WCH2025_100m_line,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,294,296,absolute,N0177,38,294,296
+S0818,86,1. One evening in Eugene,number,0.080,0.08,,0.0005,definition,Illustrative 80 ms input on the reference scale.,314,319,absolute,N0178,38,314,319
+S0819,86,1. One evening in Eugene,number,0.110,0.11,af3.paper.25,0.0005,estimate,Executed semantic binding; same scenario and units as the printed claim.,325,330,absolute,N0179,38,325,330
+S0820,88,1. One evening in Eugene,number,No,0,,0.5,language,"Narrative quantifier, count or ordinal.",39,41,,N0185,40,39,41
+S0821,88,1. One evening in Eugene,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",192,197,,N0186,40,192,197
+S0822,88,1. One evening in Eugene,number,three,3,af2.preview.100,0.5,estimate,,242,247,absolute,N0187,40,242,247
+S0823,88,1. One evening in Eugene,number,31,31.0,af2.preview.101,0.5,estimate,,273,275,absolute,N0188,40,273,275
+S0824,90,1. One evening in Eugene,number,No,0,,0.5,language,"Narrative quantifier, count or ordinal.",43,45,,N0189,41,43,45
+S0825,90,1. One evening in Eugene,number,1,1.0,af3.paper.18,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,190,191,absolute,N0190,41,190,191
+S0826,90,1. One evening in Eugene,number,19,19.0,line_WCH2022_110mH_line,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,219,221,absolute,N0191,41,219,221
+S0827,90,1. One evening in Eugene,number,seven,7,af3.paper.19,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,240,245,absolute,N0192,41,240,245
+S0828,90,1. One evening in Eugene,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",286,289,,N0193,41,286,289
+S0829,90,1. One evening in Eugene,number,no,0,,0.5,language,,321,323,absolute,N0194,41,321,323
+S0830,92,1. One evening in Eugene,number,8,8.0,,0.5,locator,Document identifier or cross-reference.,76,77,,N0195,42,76,77
+S0831,92,1. One evening in Eugene,number,24,24.0,,0.5,locator,Document identifier or cross-reference.,134,136,,N0196,42,134,136
+S0832,92,1. One evening in Eugene,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",146,149,,N0197,42,146,149
+S0833,92,1. One evening in Eugene,number,three,3,af2.preview.108,0.5,estimate,,181,186,absolute,N0198,42,181,186
+S0834,92,1. One evening in Eugene,number,four,4,af2.preview.109,0.5,estimate,,190,194,absolute,N0199,42,190,194
+S0835,92,1. One evening in Eugene,number,no,0,af2.preview.110,0.5,estimate,,220,222,absolute,N0200,42,220,222
+S0836,92,1. One evening in Eugene,number,nine,9,af2.preview.111,0.5,estimate,,246,250,absolute,N0201,42,246,250
+S0837,92,1. One evening in Eugene,number,2,2,af2.preview.112,0.5,estimate,Selected-setting alarms among the later eleven start lines.,304,305,absolute,N0202,42,304,305
+S0838,92,1. One evening in Eugene,number,11,11,af2.preview.113,0.5,estimate,Start-line count in the five later championships.,309,311,absolute,N0203,42,309,311
+S0839,92,1. One evening in Eugene,number,two,2,af2.preview.114,0.5,estimate,The two later start lines whose retrospective shift exceeds 10 ms.,335,338,absolute,N0204,42,335,338
+S0840,92,1. One evening in Eugene,number,10,10.0,,0.5,definition,"Strict absolute start-line-shift comparison threshold, ms.",344,346,,N0205,42,344,346
+S0841,92,1. One evening in Eugene,number,1,1.0,af3.paper.2,0,estimate,Executed semantic binding; same scenario and units as the printed claim.,396,397,at_most,N0206,42,396,397
+S0842,92,1. One evening in Eugene,number,100,100.0,,0.5,definition,"Declared scenario, unit, count or notation.",414,417,absolute,N0207,42,414,417
+S0843,94,1. One evening in Eugene,number,16,16.0,,0.5,locator,Document identifier or cross-reference.,67,69,,N0208,43,67,69
+S0844,94,1. One evening in Eugene,number,22,22.0,,0.5,locator,Document identifier or cross-reference.,71,73,,N0209,43,71,73
+S0845,94,1. One evening in Eugene,number,13,13.0,af2.preview.121,0.5,estimate,,110,112,absolute,N0210,43,110,112
+S0846,94,1. One evening in Eugene,number,89,89.0,af2.preview.122,0.5,estimate,,116,118,absolute,N0211,43,116,118
+S0847,94,1. One evening in Eugene,number,7,7.0,af2.preview.123,0.5,estimate,,141,142,absolute,N0212,43,141,142
+S0848,94,1. One evening in Eugene,number,15,15.0,af2.preview.124,0.5,estimate,,146,148,absolute,N0213,43,146,148
+S0849,94,1. One evening in Eugene,number,threefold,3,,0.5,definition,Four operational rule rows plus a ceiling; scale ratio 1.5 / 0.5 is three.,158,167,,N0214,43,158,167
+S0850,94,1. One evening in Eugene,number,100,100.0,,0.5,metadata,Event distance or line identifier.,259,262,absolute,N0215,43,259,262
+S0851,94,1. One evening in Eugene,number,Four,4,,0.5,language,"Narrative quantifier, count or ordinal.",308,312,,N0216,43,308,312
+S0852,96,1. One evening in Eugene,number,1,1.0,,0.5,locator,Document identifier or cross-reference.,7,8,absolute,N0217,45,7,8
+S0853,96,1. One evening in Eugene,number,four,4,,0.5,definition,"Figure identifier, four displayed results, or the declared two-championship comparison.",15,19,absolute,N0218,45,15,19
+S0854,96,1. One evening in Eugene,number,one,1,,0.5,definition,"Figure identifier, four displayed results, or the declared two-championship comparison.",38,41,absolute,N0219,45,38,41
+S0855,96,1. One evening in Eugene,number,two,2,,0.5,definition,"Figure identifier, four displayed results, or the declared two-championship comparison.",70,73,absolute,N0220,45,70,73
+S0856,96,1. One evening in Eugene,number,one,1,,0.5,definition,"Figure identifier, four displayed results, or the declared two-championship comparison.",166,169,absolute,N0221,45,166,169
+S0857,98,2. Data and methods,number,2,2.0,,0.5,locator,Document identifier or cross-reference.,3,4,absolute,N0223,47,3,4
+S0858,100,2. Data and methods,number,15.2,15.2,guard_width,0.05,estimate,,12,16,absolute,N0273,77,12,16
+S0859,100,2. Data and methods,number,1.645,1.645,equation_guard_multiplier,0.0005,estimate,,30,35,absolute,N0274,77,30,35
+S0860,100,2. Data and methods,number,9.26,9.26,model.u,0.005,estimate,"Championship random-effect SD from Equation 1 refitted by restricted maximum likelihood; equations/random_championship_spread.json checks method, random terms, convergence and sqrt(model.var_comp.comp_year).",84,88,absolute,N0275,77,84,88
+S0861,100,2. Data and methods,number,1,1.0,,0.5,locator,Document identifier or cross-reference.,155,156,,N0276,77,155,156
+S0862,100,2. Data and methods,number,85,85.0,nine_guard_cut_ms,0.5,estimate,Actual continuous guard cut 84.77018 ms rounds to 85; on integer-ms readings the strict rule flags only readings below 85.,252,254,absolute,N0277,77,252,254
+S0863,102,2. Data and methods,number,two,2,,0.5,definition,Pair design: the same event in two different rounds of a single championship; comparator is one excluded eligible athlete.,80,83,,N0308,97,186,189
+S0864,102,2. Data and methods,number,one,1,,0.5,definition,Pair design: the same event in two different rounds of a single championship; comparator is one excluded eligible athlete.,94,97,,N0309,97,200,203
+S0865,104,2. Data and methods,number,one,1,,0.5,definition,Pair design: the same event in two different rounds of a single championship; comparator is one excluded eligible athlete.,108,111,,N0310,97,458,461
+S0866,104,2. Data and methods,number,"10,000",10000.0,new.simulation.draws,0.5,estimate,,143,149,,N0311,97,493,499
+S0867,106,2. Data and methods,number,26,26.0,scan_lines,0.5,estimate,,116,118,absolute,N0318,109,207,209
+S0868,106,2. Data and methods,number,26,26.0,scan_lines,0.5,estimate,,178,180,absolute,N0319,109,269,271
+S0869,108,"3. The same sprinters, different readings",number,3,3.0,,0.5,locator,Document identifier or cross-reference.,3,4,absolute,N0321,111,3,4
+S0870,110,"3. The same sprinters, different readings",number,twice,,,0.5,language,"Narrative quantifier, count or ordinal.",61,66,,N0342,115,504,509
+S0871,112,"3. The same sprinters, different readings",number,0.91,0.91,af2.preview.141,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,72,76,absolute,N0343,115,583,587
+S0872,112,"3. The same sprinters, different readings",number,0.94,0.94,af2.preview.142,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,94,98,absolute,N0344,115,605,609
+S0873,112,"3. The same sprinters, different readings",number,26,26.0,af2.preview.143,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,119,121,absolute,N0345,115,630,632
+S0874,112,"3. The same sprinters, different readings",number,29,29.0,af2.preview.144,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,125,127,absolute,N0346,115,636,638
+S0875,114,"3. The same sprinters, different readings",number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",20,23,,N0347,115,660,663
+S0876,114,"3. The same sprinters, different readings",number,29,29.0,af2.preview.146,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,42,44,absolute,N0348,115,682,684
+S0877,114,"3. The same sprinters, different readings",number,ten,10,af2.preview.147,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,57,60,absolute,N0349,115,697,700
+S0878,114,"3. The same sprinters, different readings",number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",89,92,,N0350,115,729,732
+S0879,114,"3. The same sprinters, different readings",number,ten,10,af2.preview.149,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,100,103,absolute,N0351,115,740,743
+S0880,114,"3. The same sprinters, different readings",number,0.93,0.93,af2.preview.150,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,143,147,absolute,N0352,115,783,787
+S0881,114,"3. The same sprinters, different readings",number,0.97,0.97,af2.preview.151,0.005,estimate,Semantically checked table row/field; absolute comparison at stated precision.,152,156,absolute,N0353,115,792,796
+S0882,116,"3. The same sprinters, different readings",number,"20,000",20000.0,af2.preview.152,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,73,79,absolute,N0354,115,871,877
+S0883,118,"3. The same sprinters, different readings",number,136,136.0,scales.all.fast_median_ms,0.5,estimate,,34,37,absolute,N0368,117,535,538
+S0884,118,"3. The same sprinters, different readings",number,491,491.0,scales.all.slow_readings_above_fast_median,0.5,estimate,,57,60,absolute,N0369,117,558,561
+S0885,118,"3. The same sprinters, different readings",number,513,513.0,scales.all.slow_n,0.5,estimate,,72,75,absolute,N0370,117,573,576
+S0886,118,"3. The same sprinters, different readings",number,96%,96.0,percent.median_rank,0.5,estimate,,90,93,absolute,N0371,117,591,594
+S0887,120,"3. The same sprinters, different readings",number,eight,8,new.wind.championships,0.5,estimate,,7,12,,N0375,117,821,826
+S0888,120,"3. The same sprinters, different readings",number,1,1.0,new.start_wind.b,0.5,estimate,,68,69,,N0376,117,882,883
+S0889,120,"3. The same sprinters, different readings",number,95%,95.0,,0.5,definition,Declared confidence level.,95,98,,N0377,117,909,912
+S0890,120,"3. The same sprinters, different readings",number,-0.4,-0.4,new.start_wind.lo,0.05,estimate,,108,112,,N0378,117,923,926
+S0891,120,"3. The same sprinters, different readings",number,2.3,2.3,new.start_wind.hi,0.05,estimate,,116,119,,N0379,117,930,933
+S0892,120,"3. The same sprinters, different readings",number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",148,150,,N0380,117,962,964
+S0893,120,"3. The same sprinters, different readings",number,0.13,0.13,new.start_wind.max_offset,0.005,estimate,The claim is an upper bound: unrounded maximum 0.123374391719 ms is below 0.13 ms.,186,190,at_most,N0381,117,1000,1004
+S0894,122,"3. The same sprinters, different readings",number,fourth,,,0.5,language,"Narrative quantifier, count or ordinal.",45,51,,N0400,121,343,349
+S0895,122,"3. The same sprinters, different readings",number,48,48.0,af2.preview.163,0.5,estimate,,65,67,absolute,N0401,121,363,365
+S0896,122,"3. The same sprinters, different readings",number,2015,2015.0,,0.5,metadata,Championship year or competition date.,123,127,absolute,N0402,121,421,425
+S0897,122,"3. The same sprinters, different readings",number,40,40.0,af2.preview.165,0.5,estimate,,131,133,absolute,N0403,121,429,431
+S0898,122,"3. The same sprinters, different readings",number,three,3,,0.5,language,"Narrative quantifier, count or ordinal.",168,173,,N0404,121,466,471
+S0899,122,"3. The same sprinters, different readings",number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",247,249,,N0405,121,545,547
+S0900,124,4. It moves the human limit,number,4,4.0,,0.5,locator,Document identifier or cross-reference.,3,4,absolute,N0412,125,3,4
+S0901,126,4. It moves the human limit,number,once,1,,0.5,language,Narrative ordinal or methodological count.,53,57,absolute,N0414,127,175,179
+S0902,126,4. It moves the human limit,number,thousand,1000,,0.5,definition,Definition of the once-in-one-thousand quantile.,63,71,absolute,N0415,127,185,193
+S0903,126,4. It moves the human limit,number,93,93.0,af2.preview.177,0.5,estimate,,82,84,absolute,N0416,127,204,206
+S0904,126,4. It moves the human limit,number,2022,2022.0,,0.5,metadata,Championship year or competition date.,98,102,absolute,N0417,127,220,224
+S0905,126,4. It moves the human limit,number,124,124.0,af2.preview.179,0.5,estimate,,107,110,absolute,N0418,127,229,232
+S0906,126,4. It moves the human limit,number,2013,2013.0,,0.5,metadata,Championship year or competition date.,124,128,absolute,N0419,127,246,250
+S0907,126,4. It moves the human limit,number,sixteen,16,af2.preview.181,0.5,estimate,Explicitly counted quantity.,145,152,absolute,N0420,127,267,274
+S0908,126,4. It moves the human limit,number,1,1.0,,0.5,locator,Document identifier or cross-reference.,186,187,absolute,N0421,127,308,309
+S0909,128,4. It moves the human limit,number,two,2,,0.5,language,"Narrative quantifier, count or ordinal.",27,30,absolute,N0422,127,551,554
+S0910,130,4. It moves the human limit,number,10,10.0,,0.5,definition,Specified 10 ms legal band above the 100 ms rule.,7,9,,N0447,135,94,96
+S0911,130,4. It moves the human limit,number,ten,10,new.near.pooled_ratio,0.5,estimate,,48,51,,N0448,135,135,138
+S0912,130,4. It moves the human limit,number,seventeen,17,new.near.other_championships,0.5,estimate,,94,103,absolute,N0449,135,181,190
+S0913,130,4. It moves the human limit,number,16,16.0,new.near.eugene_k,0.5,estimate,,119,121,,N0450,135,206,208
+S0914,130,4. It moves the human limit,number,487,487.0,new.near.eugene_n,0.5,estimate,,125,128,,N0451,135,212,215
+S0915,130,4. It moves the human limit,number,19,19.0,new.near.other17_k,0.5,estimate,,137,139,,N0452,135,224,226
+S0916,130,4. It moves the human limit,number,"5,921",5921.0,new.near.other17_n,0.5,estimate,,143,148,,N0453,135,230,235
+S0917,130,4. It moves the human limit,number,95%,95.0,,0.5,definition,Declared confidence level.,150,153,,N0454,135,237,240
+S0918,130,4. It moves the human limit,number,3,3.0,new.near.pooled_ci_low,0.5,estimate,,163,164,,N0455,135,250,251
+S0919,130,4. It moves the human limit,number,31,31.0,new.near.pooled_ci_high,0.5,estimate,,168,170,,N0456,135,255,257
+S0920,132,4. It moves the human limit,number,1.7,1.7,evidence.band.130_140.ratio,0.05,estimate,,37,40,absolute,N0457,135,297,300
+S0921,132,4. It moves the human limit,number,130,130.0,,0.5,definition,"Specified half-open legal reaction-time band boundary, not event distance.",52,55,,N0458,135,312,315
+S0922,132,4. It moves the human limit,number,140,140.0,,0.5,definition,"Specified half-open legal reaction-time band boundary, not event distance.",59,62,,N0459,135,319,322
+S0923,132,4. It moves the human limit,number,4.9,4.9,evidence.band.120_130.ratio,0.05,estimate,,67,70,absolute,N0460,135,327,330
+S0924,132,4. It moves the human limit,number,120,120.0,,0.5,definition,"Specified half-open legal reaction-time band boundary, not event distance.",76,79,,N0461,135,336,339
+S0925,132,4. It moves the human limit,number,130,130.0,,0.5,definition,"Specified half-open legal reaction-time band boundary, not event distance.",83,86,,N0462,135,343,346
+S0926,132,4. It moves the human limit,number,7.4,7.4,evidence.band.110_120.ratio,0.05,estimate,,88,91,absolute,N0463,135,348,351
+S0927,132,4. It moves the human limit,number,110,110.0,,0.5,definition,"Specified half-open legal reaction-time band boundary, not event distance.",97,100,,N0464,135,357,360
+S0928,132,4. It moves the human limit,number,120,120.0,,0.5,definition,"Specified half-open legal reaction-time band boundary, not event distance.",104,107,,N0465,135,364,367
+S0929,132,4. It moves the human limit,number,10.2,10.2,evidence.band.100_110.ratio,0.05,estimate,,112,116,absolute,N0466,135,372,376
+S0930,132,4. It moves the human limit,number,100,100.0,,0.5,definition,"Specified half-open legal reaction-time band boundary, not event distance.",122,125,,N0467,135,382,385
+S0931,132,4. It moves the human limit,number,110,110.0,,0.5,definition,"Specified half-open legal reaction-time band boundary, not event distance.",129,132,,N0468,135,389,392
+S0932,134,4. It moves the human limit,number,14,14.0,af2.preview.202,0.5,estimate,,48,50,absolute,N0492,137,766,768
+S0933,134,4. It moves the human limit,number,"1,000",1000.0,,0.5,definition,Per-thousand probability scale.,54,59,,N0493,137,772,777
+S0934,136,5. It moves the science,number,5,5.0,,0.5,locator,Document identifier or cross-reference.,3,4,absolute,N0502,139,3,4
+S0935,138,5. It moves the science,number,40,40.0,af2.preview.219,0.5,estimate,,4,6,absolute,N0537,145,376,378
+S0936,138,5. It moves the science,number,558,558.0,af2.preview.220,0.5,estimate,,80,83,absolute,N0538,145,452,455
+S0937,138,5. It moves the science,number,second,,,0.5,language,"Narrative quantifier, count or ordinal.",119,125,absolute,N0539,145,491,497
+S0938,138,5. It moves the science,number,"3,135",3135.0,af2.preview.222,0.5,estimate,,141,146,absolute,N0540,145,513,518
+S0939,138,5. It moves the science,number,36,36.0,af2.preview.223,0.5,estimate,,165,167,absolute,N0541,145,537,539
+S0940,138,5. It moves the science,number,32,32,af2.preview.224,0.5,estimate,"At least 32: count of one-to-one exact metadata links, tabulated from data/literature/search_overlap_links.csv.",186,188,absolute,N0542,145,558,560
+S0941,138,5. It moves the science,number,40,40.0,af2.preview.225,0.5,estimate,,207,209,absolute,N0543,145,579,581
+S0942,140,5. It moves the science,number,second,,,0.5,language,"Narrative quantifier, count or ordinal.",2,8,,N0544,145,585,591
+S0943,140,5. It moves the science,number,27,27.0,af.statistics.check_g.G_settings.studies,0.5,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,52,54,absolute,N0545,145,635,637
+S0944,140,5. It moves the science,number,26,26.0,af.statistics.check_g.G_settings.second_exposed,0.5,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,77,79,absolute,N0546,145,660,662
+S0945,140,5. It moves the science,number,first,,,0.5,language,,98,103,absolute,N0547,145,681,686
+S0946,140,5. It moves the science,number,22,22.0,af.statistics.check_g.G_settings.first_exposed,0.5,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,114,116,absolute,N0548,145,697,699
+S0947,142,"6. It moves the calls, in both directions",number,6,6.0,,0.5,locator,Document identifier or cross-reference.,3,4,absolute,N0577,153,3,4
+S0948,142,"6. It moves the calls, in both directions",number,both,,,0.5,locator,Document identifier or cross-reference.,29,33,absolute,N0578,153,29,33
+S0949,144,"6. It moves the calls, in both directions",number,second,,,0.5,language,"Narrative quantifier, count or ordinal.",9,15,,N0593,157,202,208
+S0950,144,"6. It moves the calls, in both directions",number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",66,68,,N0594,157,259,261
+S0951,146,"6. It moves the calls, in both directions",number,5.1,5.1,af2.preview.243,0.05,estimate,,57,60,absolute,N0629,161,122,125
+S0952,146,"6. It moves the calls, in both directions",number,1.8,1.8,af2.preview.244,0.05,estimate,,95,98,absolute,N0630,161,160,163
+S0953,146,"6. It moves the calls, in both directions",number,eleven,11,af2.preview.245,0.5,estimate,Explicitly counted quantity.,112,118,absolute,N0631,161,177,183
+S0954,146,"6. It moves the calls, in both directions",number,four,4,af2.preview.246,0.5,estimate,Explicitly counted quantity.,143,147,absolute,N0632,161,208,212
+S0955,146,"6. It moves the calls, in both directions",number,none,0,af2.preview.247,0.5,estimate,Explicitly counted quantity.,152,156,absolute,N0633,161,217,221
+S0956,148,"6. It moves the calls, in both directions",number,1.5,1.5,af2.preview.248,0.05,estimate,,11,14,absolute,N0634,161,234,237
+S0957,148,"6. It moves the calls, in both directions",number,2.8,2.8,af2.preview.249,0.05,estimate,,40,43,absolute,N0635,161,263,266
+S0958,148,"6. It moves the calls, in both directions",number,twelve,12,af2.preview.250,0.5,estimate,Explicitly counted quantity.,91,97,absolute,N0636,161,314,320
+S0959,148,"6. It moves the calls, in both directions",number,one,1,af2.preview.251,0.5,estimate,Explicitly counted quantity.,113,116,absolute,N0637,161,336,339
+S0960,148,"6. It moves the calls, in both directions",number,two,2,af2.preview.252,0.5,estimate,Explicitly counted quantity.,130,133,absolute,N0638,161,353,356
+S0961,148,"6. It moves the calls, in both directions",number,7,7.0,af2.preview.253,0.5,estimate,Maximum 100 minus recorded reading among the one final and two semifinals: 7 ms.,168,169,absolute,N0639,161,391,392
+S0962,150,"6. It moves the calls, in both directions",number,four,4,af2.preview.259,0.5,estimate,,51,55,absolute,N0645,161,634,638
+S0963,150,"6. It moves the calls, in both directions",number,none,0,af2.preview.260,0.5,estimate,,70,74,absolute,N0646,161,653,657
+S0964,150,"6. It moves the calls, in both directions",number,"4,760",4760.0,af2.preview.261,0.5,estimate,,82,87,absolute,N0647,161,665,670
+S0965,150,"6. It moves the calls, in both directions",number,eleven,11,af2.preview.262,0.5,estimate,,108,114,absolute,N0648,161,691,697
+S0966,150,"6. It moves the calls, in both directions",number,"15,000",15000.0,af2.preview.263,500,estimate,"About 15,000: ratio rounded to the nearest thousand.",139,145,absolute,N0649,161,722,728
+S0967,152,7. At Tokyo the delay sat on the home straight and grew with every lane,number,7,7.0,,0.5,locator,Document identifier or cross-reference.,3,4,absolute,N0660,165,3,4
+S0968,154,7. At Tokyo the delay sat on the home straight and grew with every lane,number,once,,,0.5,language,"Narrative quantifier, count or ordinal.",42,46,,N0701,171,496,500
+S0969,156,7. At Tokyo the delay sat on the home straight and grew with every lane,number,4.1,4.1,af2.preview.284,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,49,52,absolute,N0702,171,551,554
+S0970,158,7. At Tokyo the delay sat on the home straight and grew with every lane,number,3.4,3.4,af2.preview.285,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,121,124,absolute,N0703,171,687,690
+S0971,158,7. At Tokyo the delay sat on the home straight and grew with every lane,number,4.6,4.6,af2.preview.286,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,129,132,absolute,N0704,171,695,698
+S0972,160,7. At Tokyo the delay sat on the home straight and grew with every lane,number,3.3,3.3,af2.preview.287,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,6,9,absolute,N0705,171,706,709
+S0973,160,7. At Tokyo the delay sat on the home straight and grew with every lane,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",13,18,,N0706,171,713,718
+S0974,160,7. At Tokyo the delay sat on the home straight and grew with every lane,number,4.5,4.5,af2.preview.289,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,35,38,absolute,N0707,171,735,738
+S0975,160,7. At Tokyo the delay sat on the home straight and grew with every lane,number,4.5,4.5,af2.preview.290,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,65,68,absolute,N0708,171,765,768
+S0976,160,7. At Tokyo the delay sat on the home straight and grew with every lane,number,3.4,3.4,af2.preview.291,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,81,84,absolute,N0709,171,781,784
+S0977,162,7. At Tokyo the delay sat on the home straight and grew with every lane,number,3.6,3.6,af2.preview.292,0.05,estimate,,40,43,absolute,N0710,171,891,894
+S0978,164,7. At Tokyo the delay sat on the home straight and grew with every lane,number,141,141.0,af2.preview.293,0.5,estimate,,36,39,absolute,N0711,171,958,961
+S0979,164,7. At Tokyo the delay sat on the home straight and grew with every lane,number,176,176.0,af2.preview.294,0.5,estimate,,56,59,absolute,N0712,171,978,981
+S0980,164,7. At Tokyo the delay sat on the home straight and grew with every lane,number,6,6.0,,0.5,locator,Document identifier or cross-reference.,154,155,absolute,N0713,171,1076,1077
+S0981,166,7. At Tokyo the delay sat on the home straight and grew with every lane,number,1.1,1.1,af2.preview.312,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,24,27,absolute,N0730,173,785,788
+S0982,166,7. At Tokyo the delay sat on the home straight and grew with every lane,number,-0.5,-0.5,af2.preview.313,0.05,estimate,Context-scoped numerical crosswalk; direct table field and unit conversion shown.,32,36,absolute,N0731,173,794,797
+S0983,168,7. At Tokyo the delay sat on the home straight and grew with every lane,number,both,,,0.5,language,"Narrative quantifier, count or ordinal.",3,7,,N0732,173,802,806
+S0984,168,7. At Tokyo the delay sat on the home straight and grew with every lane,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,36,39,,N0733,173,835,838
+S0985,168,7. At Tokyo the delay sat on the home straight and grew with every lane,number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",65,67,,N0734,173,864,866
+S0986,168,7. At Tokyo the delay sat on the home straight and grew with every lane,number,72,72.0,af2.preview.317,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,136,138,absolute,N0735,173,935,937
+S0987,168,7. At Tokyo the delay sat on the home straight and grew with every lane,number,162,162.0,af2.preview.318,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,143,146,absolute,N0736,173,942,945
+S0988,170,8. The same gun starts the clock,number,8,8.0,,0.5,locator,Document identifier or cross-reference.,3,4,absolute,N0750,177,3,4
+S0989,172,8. The same gun starts the clock,number,10,10.0,,0.5,definition,Specified 10 ms delay or 10 m split distance.,41,43,,N0754,179,324,326
+S0990,172,8. The same gun starts the clock,number,10,10.0,,0.5,definition,Specified 10 ms delay or 10 m split distance.,63,65,,N0755,179,346,348
+S0991,174,8. The same gun starts the clock,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,25,28,,N0756,179,450,453
+S0992,174,8. The same gun starts the clock,number,10,10.0,,0.5,definition,Specified 10 ms delay or 10 m split distance.,46,48,absolute,N0757,179,471,473
+S0993,174,8. The same gun starts the clock,number,11.2,11.2,af2.preview.329,0.05,estimate,,54,58,absolute,N0758,179,479,483
+S0994,174,8. The same gun starts the clock,number,25,25.0,,0.5,locator,Document identifier or cross-reference.,64,66,,N0759,179,489,491
+S0995,174,8. The same gun starts the clock,number,10,10.0,,0.5,definition,Specified 10 ms delay or 10 m split distance.,72,74,,N0760,179,497,499
+S0996,174,8. The same gun starts the clock,number,11,11.0,af2.preview.332,0.5,estimate,,81,83,absolute,N0761,179,506,508
+S0997,176,8. The same gun starts the clock,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,71,74,,N0763,181,130,133
+S0998,178,8. The same gun starts the clock,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",43,48,,N0764,181,186,191
+S0999,178,8. The same gun starts the clock,number,6,6.0,,0.5,locator,Document identifier or cross-reference.,62,63,,N0765,181,205,206
+S1000,180,8. The same gun starts the clock,number,three,3,af2.preview.339,0.5,estimate,"Three distinct Tokyo 2025 dates for the shared 100 m / women's 100 m hurdles start line, regenerated by src/evidence.py from own starts and race dates.",107,112,absolute,N0766,181,557,562
+S1001,180,8. The same gun starts the clock,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,185,188,,N0767,181,635,638
+S1002,182,8. The same gun starts the clock,number,-0.5,-0.5,af2.preview.341,0.05,estimate,,37,41,absolute,N0768,181,686,689
+S1003,182,8. The same gun starts the clock,number,95%,95.0,,0.5,definition,Declared confidence level.,53,56,,N0769,181,701,704
+S1004,182,8. The same gun starts the clock,number,-1.9,-1.9,af2.preview.343,0.05,estimate,,66,70,absolute,N0770,181,715,718
+S1005,182,8. The same gun starts the clock,number,0.9,0.9,af2.preview.344,0.05,estimate,,74,77,absolute,N0771,181,722,725
+S1006,184,8. The same gun starts the clock,number,No,0,,0.5,language,"Narrative quantifier, count or ordinal.",0,2,absolute,N0772,181,728,730
+S1007,184,8. The same gun starts the clock,number,second,,,0.5,language,"Narrative quantifier, count or ordinal.",79,85,,N0773,181,807,813
+S1008,186,8. The same gun starts the clock,number,4.8,4.8,af2.preview.347,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,106,109,absolute,N0774,181,1175,1178
+S1009,186,8. The same gun starts the clock,number,-4.7,-4.7,af2.preview.348,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,152,156,absolute,N0775,181,1222,1225
+S1010,186,8. The same gun starts the clock,number,14.3,14.3,af2.preview.349,0.05,estimate,Semantically checked table row/field; absolute comparison at stated precision.,160,164,absolute,N0776,181,1229,1233
+S1011,188,8. The same gun starts the clock,number,11,11.0,,0.5,locator,Document identifier or cross-reference.,108,110,,N0778,181,1537,1539
+S1012,190,8. The same gun starts the clock,number,6,6.0,,0.5,locator,Document identifier or cross-reference.,116,117,absolute,N0779,183,170,171
+S1013,192,8. The same gun starts the clock,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",62,65,,N0789,183,493,496
+S1014,192,8. The same gun starts the clock,number,31,31.0,margins.any_medal.50,0.5,estimate,"All 31 finals have a smallest medal boundary at most 50 ms, strictly below the separately regenerated 51 ms start-line span.",73,75,absolute,N0790,183,504,506
+S1015,192,8. The same gun starts the clock,number,2015,2015.0,,0.5,metadata,Championship year or competition date.,132,136,,N0791,183,563,567
+S1016,192,8. The same gun starts the clock,number,20,20.0,margins.any_medal.20,0.5,estimate,,141,143,absolute,N0792,183,572,574
+S1017,192,8. The same gun starts the clock,number,0.02,0.02,,0.005,definition,"Declared scenario value, interval threshold, or exact shared-delay algebra; not an estimated effect.",175,179,,N0793,183,606,610
+S1018,194,8. The same gun starts the clock,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,12,15,absolute,N0841,187,96,99
+S1019,194,8. The same gun starts the clock,number,2021,2021.0,,0.5,metadata,Championship year or competition date.,50,54,absolute,N0842,187,134,138
+S1020,194,8. The same gun starts the clock,number,2025,2025.0,,0.5,metadata,Championship year or competition date.,95,99,absolute,N0843,187,179,183
+S1021,194,8. The same gun starts the clock,number,both,,,0.5,language,"Narrative quantifier, count or ordinal.",133,137,absolute,N0844,187,217,221
+S1022,194,8. The same gun starts the clock,number,10.61,10.61,finish.winning.OG2020.W finish.winning.WCH2025.W,0.005,estimate,,145,150,absolute,N0845,187,229,234
+S1023,196,8. The same gun starts the clock,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",4,9,absolute,N0846,187,242,247
+S1024,196,8. The same gun starts the clock,number,10,10.0,finish.shift_abs.OG2020.100m_line,0.5,estimate,,21,23,absolute,N0847,187,259,261
+S1025,196,8. The same gun starts the clock,number,second,,,0.5,language,"Narrative quantifier, count or ordinal.",40,46,absolute,N0848,187,278,284
+S1026,196,8. The same gun starts the clock,number,30,30.0,finish.shift_abs.WCH2025.100m_line,0.5,estimate,,47,49,absolute,N0849,187,285,287
+S1027,198,8. The same gun starts the clock,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,32,35,absolute,N0850,187,329,332
+S1028,198,8. The same gun starts the clock,number,eight,8,count_outdoor_champs,0.5,estimate,,53,58,absolute,N0851,187,350,355
+S1029,198,8. The same gun starts the clock,number,9.76,9.76,finish.winning.WCH2019.M,0.005,estimate,,84,88,absolute,N0852,187,381,385
+S1030,198,8. The same gun starts the clock,number,2019,2019.0,,0.5,metadata,Championship year or competition date.,94,98,absolute,N0853,187,391,395
+S1031,198,8. The same gun starts the clock,number,2025,2025.0,,0.5,metadata,Championship year or competition date.,104,108,absolute,N0854,187,401,405
+S1032,198,8. The same gun starts the clock,number,9.77,9.77,finish.winning.WCH2025.M,0.005,estimate,,126,130,absolute,N0855,187,423,427
+S1033,200,8. The same gun starts the clock,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,9,12,absolute,N0864,187,664,667
+S1034,200,8. The same gun starts the clock,number,16,16.0,medals_start_line_fast_ms,0.5,estimate,,26,28,absolute,N0865,187,681,683
+S1035,202,8. The same gun starts the clock,number,19.31,19.31,medals_winning_200m_seconds,0.005,estimate,,80,85,absolute,N0866,187,773,778
+S1036,202,8. The same gun starts the clock,number,200,200.0,,0.5,metadata,Event distance or start-line identifier.,107,110,absolute,N0867,187,800,803
+S1037,202,8. The same gun starts the clock,number,18,18.0,,0.5,locator,Document identifier or cross-reference.,149,151,absolute,N0868,187,842,844
+S1038,204,8. The same gun starts the clock,number,One,1,,0.5,language,,0,3,absolute,N0869,189,0,3
+S1039,204,8. The same gun starts the clock,number,one,1,,0.5,language,,131,134,absolute,N0870,189,131,134
+S1040,204,8. The same gun starts the clock,number,both,,,0.5,language,,199,203,absolute,N0871,189,199,203
+S1041,206,9. What holds whatever the cause,number,9,9.0,,0.5,locator,Document identifier or cross-reference.,3,4,,N0872,191,3,4
+S1042,208,9. What holds whatever the cause,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,33,36,,N0883,199,347,350
+S1043,210,9. What holds whatever the cause,number,seven,7,af3.paper.19,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,9,14,absolute,N0897,199,806,811
+S1044,210,9. What holds whatever the cause,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,84,87,,N0898,199,881,884
+S1045,210,9. What holds whatever the cause,number,1,1.0,,0.5,definition,,92,93,,N0899,199,889,890
+S1046,210,9. What holds whatever the cause,number,95%,95,af2.preview.397,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,148,151,absolute,N0900,199,945,948
+S1047,210,9. What holds whatever the cause,number,19,19.0,line_WCH2022_110mH_line,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,159,161,absolute,N0901,199,956,958
+S1048,210,9. What holds whatever the cause,number,93,93.0,af2.preview.399,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,204,206,absolute,N0902,199,1001,1003
+S1049,210,9. What holds whatever the cause,number,96%,96.0,af2.preview.400,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,210,213,absolute,N0903,199,1007,1010
+S1050,210,9. What holds whatever the cause,number,three,3,af2.preview.401,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,253,258,absolute,N0904,199,1050,1055
+S1051,210,9. What holds whatever the cause,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,259,262,,N0905,199,1056,1059
+S1052,210,9. What holds whatever the cause,number,81,81.0,af2.preview.403,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,288,290,absolute,N0906,199,1085,1087
+S1053,210,9. What holds whatever the cause,number,77,77.0,af2.preview.404,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,292,294,absolute,N0907,199,1089,1091
+S1054,210,9. What holds whatever the cause,number,67%,67.0,af2.preview.405,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,299,302,absolute,N0908,199,1096,1099
+S1055,212,"10. Same rule, different wind",number,10,10.0,,0.5,locator,Document identifier or cross-reference.,3,5,,N0957,207,3,5
+S1056,214,"10. Same rule, different wind",number,19,19.0,af2.preview.447,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,10,12,absolute,N0977,211,392,394
+S1057,214,"10. Same rule, different wind",number,105,105.0,af2.preview.448,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,91,94,absolute,N0978,211,473,476
+S1058,214,"10. Same rule, different wind",number,47,47.0,af2.preview.449,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,107,109,absolute,N0979,211,489,491
+S1059,214,"10. Same rule, different wind",number,58,58.0,af2.preview.450,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,113,115,absolute,N0980,211,495,497
+S1060,214,"10. Same rule, different wind",number,317,317.0,af2.preview.451,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,134,137,absolute,N0981,211,516,519
+S1061,216,"10. Same rule, different wind",number,four,4,,0.5,language,"Narrative quantifier, count or ordinal.",9,13,,N1028,215,791,795
+S1062,216,"10. Same rule, different wind",number,two,2,,0.5,definition,The two explicitly named event groups in the executed sum.,81,84,,N1029,215,863,866
+S1063,216,"10. Same rule, different wind",number,three,3,,0.5,language,"Narrative quantifier, count or ordinal.",98,103,,N1030,215,880,885
+S1064,216,"10. Same rule, different wind",number,256,256.0,af2.preview.491,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,105,108,absolute,N1031,215,887,890
+S1065,216,"10. Same rule, different wind",number,389,389.0,af2.preview.492,0.5,estimate,Semantically checked table row/field; absolute comparison at stated precision.,112,115,absolute,N1032,215,894,897
+S1066,218,"11. Five fixes, and the first would have rung on day one in Eugene",number,11,11.0,,0.5,locator,Document identifier or cross-reference.,3,5,,N1067,221,3,5
+S1067,218,"11. Five fixes, and the first would have rung on day one in Eugene",number,Five,5,,0.5,locator,Document identifier or cross-reference.,7,11,absolute,N1068,221,7,11
+S1068,218,"11. Five fixes, and the first would have rung on day one in Eugene",number,first,,,0.5,locator,Document identifier or cross-reference.,27,32,absolute,N1069,221,27,32
+S1069,218,"11. Five fixes, and the first would have rung on day one in Eugene",number,one,1,,0.5,locator,Document identifier or cross-reference.,56,59,absolute,N1070,221,56,59
+S1070,220,"11. Five fixes, and the first would have rung on day one in Eugene",number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",18,23,,N1083,225,18,23
+S1071,220,"11. Five fixes, and the first would have rung on day one in Eugene",number,five,5,,0.5,language,"Narrative quantifier, count or ordinal.",27,31,,N1084,225,27,31
+S1072,220,"11. Five fixes, and the first would have rung on day one in Eugene",number,2,2.0,,0.5,locator,Document identifier or cross-reference.,45,46,,N1085,225,45,46
+S1073,222,"11. Five fixes, and the first would have rung on day one in Eugene",number,five,5,,0.5,locator,Document identifier or cross-reference.,4,8,,N1096,227,15,19
+S1074,224,"11. Five fixes, and the first would have rung on day one in Eugene",number,1,1.0,,0.5,locator,Number of the proposed fix.,2,3,,N1097,231,2,3
+S1075,224,"11. Five fixes, and the first would have rung on day one in Eugene",number,one,1,,0.5,definition,Rule label; no separately estimated numeric result.,9,12,absolute,N1098,231,9,12
+S1076,224,"11. Five fixes, and the first would have rung on day one in Eugene",number,once,,,0.5,language,"Narrative quantifier, count or ordinal.",50,54,,N1099,231,50,54
+S1077,224,"11. Five fixes, and the first would have rung on day one in Eugene",number,nine,9,af2.preview.518,0.5,estimate,,126,130,absolute,N1100,231,126,130
+S1078,224,"11. Five fixes, and the first would have rung on day one in Eugene",number,Three,3,af2.preview.519,0.5,estimate,,147,152,absolute,N1101,231,147,152
+S1079,224,"11. Five fixes, and the first would have rung on day one in Eugene",number,four,4,af2.preview.520,0.5,estimate,,160,164,absolute,N1102,231,160,164
+S1080,224,"11. Five fixes, and the first would have rung on day one in Eugene",number,no,0,af2.preview.521,0.5,estimate,,190,192,absolute,N1103,231,190,192
+S1081,224,"11. Five fixes, and the first would have rung on day one in Eugene",number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",219,221,,N1104,231,219,221
+S1082,224,"11. Five fixes, and the first would have rung on day one in Eugene",number,0.3,0.3,af3.paper.34,0.05,estimate,Executed semantic binding; same scenario and units as the printed claim.,247,250,absolute,N1105,231,247,250
+S1083,224,"11. Five fixes, and the first would have rung on day one in Eugene",number,3.4%,3.4,af3.paper.35,0.05,estimate,Executed semantic binding; same scenario and units as the printed claim.,254,258,absolute,N1106,231,254,258
+S1084,224,"11. Five fixes, and the first would have rung on day one in Eugene",number,two,,,0.5,definition,Two declared settings: printed 25/10 and frozen 15/15; the executed lead table checks both.,277,280,absolute,N1107,231,277,280
+S1085,224,"11. Five fixes, and the first would have rung on day one in Eugene",number,four,4,af3.paper.22,0.5,estimate,Four resampling schemes counted from the executed dependent-alarm lead table.,291,295,absolute,N1108,231,291,295
+S1086,226,"11. Five fixes, and the first would have rung on day one in Eugene",number,2,2.0,,0.5,locator,Number of the proposed fix.,2,3,,N1109,232,2,3
+S1087,226,"11. Five fixes, and the first would have rung on day one in Eugene",number,85,85.0,nine_guard_cut_ms,0.5,estimate,Actual continuous guard cut 84.77018 ms rounds to 85; on integer-ms readings the strict rule flags only readings below 85.,44,46,absolute,N1110,232,44,46
+S1088,226,"11. Five fixes, and the first would have rung on day one in Eugene",number,four,4,record_nine_guard_cleared,0.5,estimate,,106,110,absolute,N1111,232,106,110
+S1089,226,"11. Five fixes, and the first would have rung on day one in Eugene",number,two,66.66666666666667,nine_guard_early_all_reviews_pct,3,estimate,Nearly two in three early starts; model 65.336%.,140,143,absolute,N1112,232,140,143
+S1090,226,"11. Five fixes, and the first would have rung on day one in Eugene",number,three,3,,0.5,definition,Denominator of the approximate two-thirds fraction.,153,158,,N1113,232,153,158
+S1091,228,"11. Five fixes, and the first would have rung on day one in Eugene",number,3,3.0,,0.5,locator,Number of the proposed fix.,2,3,,N1114,233,2,3
+S1092,228,"11. Five fixes, and the first would have rung on day one in Eugene",number,2,2.0,af3.paper.20,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,112,113,absolute,N1115,233,112,113
+S1093,228,"11. Five fixes, and the first would have rung on day one in Eugene",number,0.1%,0.1,af3.paper.27,0.05,estimate,Executed semantic binding; same scenario and units as the printed claim.,177,181,absolute,N1116,233,177,181
+S1094,228,"11. Five fixes, and the first would have rung on day one in Eugene",number,0.05,0.05,af.attribution.frontier_sensitivity-b.F0002046.W,0.005,estimate,Executed semantic binding; same scenario and units as the printed claim.,209,213,absolute,N1117,233,209,213
+S1095,230,"11. Five fixes, and the first would have rung on day one in Eugene",number,4,4.0,,0.5,locator,Number of the proposed fix.,2,3,,N1118,234,2,3
+S1096,230,"11. Five fixes, and the first would have rung on day one in Eugene",number,86,86.0,af2.preview.526,0.5,estimate,,109,111,absolute,N1119,234,109,111
+S1097,230,"11. Five fixes, and the first would have rung on day one in Eugene",number,100,100.0,,0.5,metadata,Event distance or line identifier.,175,178,absolute,N1120,234,175,178
+S1098,230,"11. Five fixes, and the first would have rung on day one in Eugene",number,four,4,,0.5,definition,Four operational wind rules; ceiling listed separately.,224,228,,N1121,234,224,228
+S1099,230,"11. Five fixes, and the first would have rung on day one in Eugene",number,13,13.0,af2.preview.528,0.5,estimate,,247,249,absolute,N1122,234,247,249
+S1100,230,"11. Five fixes, and the first would have rung on day one in Eugene",number,89,89.0,af2.preview.529,0.5,estimate,,253,255,absolute,N1123,234,253,255
+S1101,230,"11. Five fixes, and the first would have rung on day one in Eugene",number,7,7.0,af2.preview.530,0.5,estimate,,281,282,absolute,N1124,234,281,282
+S1102,230,"11. Five fixes, and the first would have rung on day one in Eugene",number,15,15.0,af2.preview.531,0.5,estimate,,286,288,absolute,N1125,234,286,288
+S1103,230,"11. Five fixes, and the first would have rung on day one in Eugene",number,33,33.0,af2.preview.532,0.5,estimate,,360,362,absolute,N1126,234,360,362
+S1104,230,"11. Five fixes, and the first would have rung on day one in Eugene",number,6,6.0,af2.preview.533,0.5,estimate,,366,367,absolute,N1127,234,366,367
+S1105,232,"11. Five fixes, and the first would have rung on day one in Eugene",number,5,5.0,,0.5,locator,Number of the proposed fix.,2,3,,N1128,235,2,3
+S1106,232,"11. Five fixes, and the first would have rung on day one in Eugene",number,"1,778",1778.0,hold.pooled.n,0.5,estimate,,84,89,absolute,N1129,235,84,89
+S1107,232,"11. Five fixes, and the first would have rung on day one in Eugene",number,0.22,0.22,hold.pooled.r,0.005,estimate,,156,160,absolute,N1130,235,156,160
+S1108,232,"11. Five fixes, and the first would have rung on day one in Eugene",number,0.04,0.04,hold.centred.r,0.005,estimate,,164,168,absolute,N1131,235,164,168
+S1109,232,"11. Five fixes, and the first would have rung on day one in Eugene",number,four,80,research.naive_percent,2,estimate,"About four in five: 81.155% over 60,000 labelings.",221,225,absolute,N1132,235,221,225
+S1110,232,"11. Five fixes, and the first would have rung on day one in Eugene",number,five,5,,0.5,language,"Narrative quantifier, count or ordinal.",229,233,,N1133,235,229,233
+S1111,232,"11. Five fixes, and the first would have rung on day one in Eugene",number,one,5,research.checked_percent,0.5,estimate,About one in twenty (5%): the exact check yields 4.71%.,237,240,absolute,N1134,235,237,240
+S1112,232,"11. Five fixes, and the first would have rung on day one in Eugene",number,twenty,20,,0.5,definition,Denominator of the approximate one-in-twenty fraction.,244,250,,N1135,235,244,250
+S1113,232,"11. Five fixes, and the first would have rung on day one in Eugene",number,One,1,,0.5,language,"Narrative quantifier, count or ordinal.",253,256,,N1136,235,253,256
+S1114,234,"11. Five fixes, and the first would have rung on day one in Eugene",number,one,1,,0.5,definition,"Prespecified operational rule, confidence level, or numbered step.",44,47,absolute,N1145,237,682,685
+S1115,234,"11. Five fixes, and the first would have rung on day one in Eugene",number,6,6.0,,0.5,locator,Document identifier or cross-reference.,170,171,absolute,N1146,237,808,809
+S1116,236,"11. Five fixes, and the first would have rung on day one in Eugene",number,one,1,,0.5,language,,72,75,absolute,N1274,249,442,445
+S1117,236,"11. Five fixes, and the first would have rung on day one in Eugene",number,two,2,,0.5,language,,105,108,absolute,N1275,249,475,478
+S1118,236,"11. Five fixes, and the first would have rung on day one in Eugene",number,none,0,,0.5,language,,209,213,absolute,N1276,249,579,583
+S1119,236,"11. Five fixes, and the first would have rung on day one in Eugene",number,0.88,0.88,af2.final.719,0.005,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,224,228,absolute,N1277,249,594,598
+S1120,236,"11. Five fixes, and the first would have rung on day one in Eugene",number,0.54,0.54,af2.final.720,0.005,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,277,281,absolute,N1278,249,647,651
+S1121,236,"11. Five fixes, and the first would have rung on day one in Eugene",number,0.41,0.41,af2.final.721,0.005,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,304,308,absolute,N1279,249,674,678
+S1122,236,"11. Five fixes, and the first would have rung on day one in Eugene",number,0.33,0.33,af2.final.722,0.005,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,327,331,absolute,N1280,249,697,701
+S1123,236,"11. Five fixes, and the first would have rung on day one in Eugene",number,1.22,1.22,af2.final.723,0.005,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,370,374,absolute,N1281,249,740,744
+S1124,238,"11. Five fixes, and the first would have rung on day one in Eugene",number,3,3.0,,0.5,locator,Document identifier or cross-reference.,297,298,absolute,N1282,249,1043,1044
+S1125,240,"11. Five fixes, and the first would have rung on day one in Eugene",number,nine,9,,0.5,language,,28,32,absolute,N1284,251,39,43
+S1126,240,"11. Five fixes, and the first would have rung on day one in Eugene",number,2017,2017.0,,0.5,metadata,Date or championship year.,48,52,absolute,N1285,251,59,63
+S1127,240,"11. Five fixes, and the first would have rung on day one in Eugene",number,2025,2025.0,,0.5,metadata,Date or championship year.,56,60,absolute,N1286,251,67,71
+S1128,242,"11. Five fixes, and the first would have rung on day one in Eugene",number,20,20.0,,0.5,definition,"Declared scenario, unit, notation or rule definition.",101,103,absolute,N1287,251,234,236
+S1129,244,"11. Five fixes, and the first would have rung on day one in Eugene",number,one,1,,0.5,language,,36,39,absolute,N1288,251,293,296
+S1130,244,"11. Five fixes, and the first would have rung on day one in Eugene",number,9,9.0,,0.5,locator,Document identifier or cross-reference.,65,66,absolute,N1289,251,322,323
+S1131,244,"11. Five fixes, and the first would have rung on day one in Eugene",number,no,0,,0.5,language,,166,168,absolute,N1290,251,423,425
+S1132,246,"11. Five fixes, and the first would have rung on day one in Eugene",number,2,2.0,af3.paper.20,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,71,72,absolute,N1291,251,516,517
+S1133,246,"11. Five fixes, and the first would have rung on day one in Eugene",number,4,4.0,af3.paper.21,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,140,141,absolute,N1292,251,585,586
+S1134,248,"11. Five fixes, and the first would have rung on day one in Eugene",number,two,66.66666666666667,nine_guard_early_all_reviews_pct,3,estimate,Nearly two in three early starts; model 65.336%.,44,47,absolute,N1351,263,199,202
+S1135,248,"11. Five fixes, and the first would have rung on day one in Eugene",number,three,3,,0.5,definition,Denominator of the approximate two-thirds fraction.,57,62,,N1352,263,212,217
+S1136,250,"11. Five fixes, and the first would have rung on day one in Eugene",number,3,3.0,,0.5,locator,Number of the proposed fix.,6,7,absolute,N1353,265,6,7
+S1137,250,"11. Five fixes, and the first would have rung on day one in Eugene",number,one,1,,0.5,language,Narrative number word; requires semantic review.,212,215,absolute,N1354,265,212,215
+S1138,252,"11. Five fixes, and the first would have rung on day one in Eugene",number,2,2.0,af3.paper.20,0.5,estimate,Executed semantic binding; same scenario and units as the printed claim.,50,51,absolute,N1357,265,457,458
+S1139,252,"11. Five fixes, and the first would have rung on day one in Eugene",number,one,1,,0.5,language,Narrative number word; requires semantic review.,56,59,absolute,N1358,265,463,466
+S1140,252,"11. Five fixes, and the first would have rung on day one in Eugene",number,6,6.0,,0.5,locator,Document identifier or cross-reference.,207,208,absolute,N1359,265,614,615
+S1141,254,"11. Five fixes, and the first would have rung on day one in Eugene",number,3,3.0,,0.5,locator,Document identifier or cross-reference.,22,23,,N1364,267,22,23
+S1142,254,"11. Five fixes, and the first would have rung on day one in Eugene",number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",99,101,,N1365,267,99,101
+S1143,256,"11. Five fixes, and the first would have rung on day one in Eugene",number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",8,11,,N1371,267,247,250
+S1144,258,"11. Five fixes, and the first would have rung on day one in Eugene",number,18,18.0,championships,0.5,estimate,,11,13,absolute,N1372,267,368,370
+S1145,258,"11. Five fixes, and the first would have rung on day one in Eugene",number,48,48.0,shape_exgauss_probability_ratio,0.5,estimate,,131,133,absolute,N1373,267,488,490
+S1146,258,"11. Five fixes, and the first would have rung on day one in Eugene",number,1.9,1.9,policy_all_18_calibration_worst_to_median_odds,0.05,estimate,,142,145,absolute,N1374,267,499,502
+S1147,258,"11. Five fixes, and the first would have rung on day one in Eugene",number,22,22.0,shape_exgauss_guard_cut,0.5,estimate,,253,255,absolute,N1375,267,610,612
+S1148,258,"11. Five fixes, and the first would have rung on day one in Eugene",number,1,1.0,,0.5,locator,Document identifier or cross-reference.,269,270,absolute,N1376,267,626,627
+S1149,260,"11. Five fixes, and the first would have rung on day one in Eugene",number,4,4.0,,0.5,locator,Document identifier or cross-reference.,6,7,,N1381,269,308,309
+S1150,260,"11. Five fixes, and the first would have rung on day one in Eugene",number,86,86.0,af2.preview.664,0.5,estimate,,46,48,absolute,N1382,269,348,350
+S1151,260,"11. Five fixes, and the first would have rung on day one in Eugene",number,one,1,,0.5,definition,Simulation design: two truth models and a uniform scale from 0.5 to 1.5; comparator is one excluded eligible runner.,142,145,,N1383,269,444,447
+S1152,262,"11. Five fixes, and the first would have rung on day one in Eugene",number,32,32.0,af2.preview.666,0.5,estimate,,61,63,absolute,N1384,269,519,521
+S1153,262,"11. Five fixes, and the first would have rung on day one in Eugene",number,none,0,af2.preview.667,0.5,estimate,,91,95,absolute,N1385,269,549,553
+S1154,264,"11. Five fixes, and the first would have rung on day one in Eugene",number,"10,000",10000.0,af2.preview.668,0.5,estimate,,13,19,absolute,N1386,269,568,574
+S1155,264,"11. Five fixes, and the first would have rung on day one in Eugene",number,half,0.5,,0.5,definition,Simulation design: two truth models and a uniform scale from 0.5 to 1.5; comparator is one excluded eligible runner.,84,88,,N1387,269,639,643
+S1156,264,"11. Five fixes, and the first would have rung on day one in Eugene",number,one,1,,0.5,definition,Simulation design: two truth models and a uniform scale from 0.5 to 1.5; comparator is one excluded eligible runner.,92,95,,N1388,269,647,650
+S1157,264,"11. Five fixes, and the first would have rung on day one in Eugene",number,half,0.5,,0.5,definition,Simulation design: two truth models and a uniform scale from 0.5 to 1.5; comparator is one excluded eligible runner.,102,106,,N1389,269,657,661
+S1158,264,"11. Five fixes, and the first would have rung on day one in Eugene",number,one,1,,0.5,definition,Simulation design: two truth models and a uniform scale from 0.5 to 1.5; comparator is one excluded eligible runner.,127,130,,N1390,269,682,685
+S1159,266,"11. Five fixes, and the first would have rung on day one in Eugene",number,33,33.0,af2.preview.673,0.5,estimate,,28,30,absolute,N1391,269,804,806
+S1160,266,"11. Five fixes, and the first would have rung on day one in Eugene",number,6,6.0,af2.preview.674,0.5,estimate,,69,70,absolute,N1392,269,845,846
+S1161,268,"11. Five fixes, and the first would have rung on day one in Eugene",number,0.01,0.01,,0.005,definition,Predeclared strictly-greater-than switch margin.,22,26,,N1393,269,870,874
+S1162,268,"11. Five fixes, and the first would have rung on day one in Eugene",number,4,4.0,,0.5,locator,Document identifier or cross-reference.,205,206,,N1394,269,1053,1054
+S1163,270,"11. Five fixes, and the first would have rung on day one in Eugene",number,both,2,,0.5,definition,Simulation design: two truth models and a uniform scale from 0.5 to 1.5; comparator is one excluded eligible runner.,3,7,,N1395,269,1162,1166
+S1164,272,12. What World Athletics can do before the next championship,number,12,12.0,,0.5,locator,Document identifier or cross-reference.,3,5,,N1439,283,3,5
+S1165,274,12. What World Athletics can do before the next championship,number,5,5.0,,0.5,locator,Document identifier or cross-reference.,6,7,,N1440,285,6,7
+S1166,276,12. What World Athletics can do before the next championship,number,5,5.0,,0.5,locator,Document identifier or cross-reference.,8,9,,N1442,287,8,9
+S1167,278,12. What World Athletics can do before the next championship,number,one,1,,0.5,language,"Narrative quantifier, count or ordinal.",148,151,,N1443,291,148,151
+S1168,278,12. What World Athletics can do before the next championship,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",390,395,,N1444,291,390,395
+S1169,278,12. What World Athletics can do before the next championship,number,No,0,,0.5,language,"Narrative quantifier, count or ordinal.",403,405,,N1445,291,403,405
+S1170,278,12. What World Athletics can do before the next championship,number,6,6.0,,0.5,locator,Document identifier or cross-reference.,469,470,,N1446,291,469,470
+S1171,280,12. What World Athletics can do before the next championship,number,11,11.0,,0.5,locator,Document identifier or cross-reference.,195,197,,N1447,292,195,197
+S1172,280,12. What World Athletics can do before the next championship,number,15,15.0,replay.control.selected_min_starts,0.5,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,247,249,absolute,N1448,292,247,249
+S1173,280,12. What World Athletics can do before the next championship,number,15,15.0,replay.control.selected_threshold_ms,0.5,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,258,260,absolute,N1449,292,258,260
+S1174,280,12. What World Athletics can do before the next championship,number,No,0,,0.5,language,"Narrative quantifier, count or ordinal.",267,269,,N1450,292,267,269
+S1175,280,12. What World Athletics can do before the next championship,number,No,0,,0.5,language,"Narrative quantifier, count or ordinal.",308,310,,N1451,292,308,310
+S1176,282,12. What World Athletics can do before the next championship,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",112,117,,N1452,293,112,117
+S1177,282,12. What World Athletics can do before the next championship,number,No,0,,0.5,language,"Narrative quantifier, count or ordinal.",215,217,,N1453,293,215,217
+S1178,284,12. What World Athletics can do before the next championship,number,one,1,,0.5,language,,157,160,absolute,N1454,294,157,160
+S1179,284,12. What World Athletics can do before the next championship,number,one,1,,0.5,language,,322,325,absolute,N1455,294,322,325
+S1180,284,12. What World Athletics can do before the next championship,number,two,2,,0.5,language,,413,416,absolute,N1456,294,413,416
+S1181,284,12. What World Athletics can do before the next championship,number,No,0,,0.5,language,,487,489,absolute,N1457,294,487,489
+S1182,286,12. What World Athletics can do before the next championship,number,0.01,0.01,,0.005,definition,,97,101,,N1458,295,97,101
+S1183,286,12. What World Athletics can do before the next championship,number,first,,,0.5,language,"Narrative quantifier, count or ordinal.",307,312,,N1459,295,307,312
+S1184,288,12. What World Athletics can do before the next championship,number,No,0,,0.5,language,"Narrative quantifier, count or ordinal.",208,210,,N1460,296,208,210

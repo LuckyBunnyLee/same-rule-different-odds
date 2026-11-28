@@ -1,0 +1,420 @@
+{
+  "af3.paper.1": {
+    "operator": "min",
+    "keys": [
+      "af3.alarm.report-001.lead.2.mean_probability",
+      "af3.alarm.report-001.lead.4.mean_probability",
+      "af3.alarm.report-001.lead.6.mean_probability",
+      "af3.alarm.report-001.lead.8.mean_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.2": {
+    "operator": "max",
+    "keys": [
+      "af3.alarm.report-001.lead.2.mean_probability",
+      "af3.alarm.report-001.lead.4.mean_probability",
+      "af3.alarm.report-001.lead.6.mean_probability",
+      "af3.alarm.report-001.lead.8.mean_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.3": {
+    "operator": "min",
+    "keys": [
+      "af3.alarm.report-001.lead.1.mean_probability",
+      "af3.alarm.report-001.lead.3.mean_probability",
+      "af3.alarm.report-001.lead.5.mean_probability",
+      "af3.alarm.report-001.lead.7.mean_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.4": {
+    "operator": "max",
+    "keys": [
+      "af3.alarm.report-001.lead.1.mean_probability",
+      "af3.alarm.report-001.lead.3.mean_probability",
+      "af3.alarm.report-001.lead.5.mean_probability",
+      "af3.alarm.report-001.lead.7.mean_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.5": {
+    "operator": "max",
+    "keys": [
+      "af3.alarm.report-001.lead.2.worst_probability",
+      "af3.alarm.report-001.lead.4.worst_probability",
+      "af3.alarm.report-001.lead.6.worst_probability",
+      "af3.alarm.report-001.lead.8.worst_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.6": {
+    "operator": "max",
+    "keys": [
+      "af3.alarm.report-001.lead.1.worst_probability",
+      "af3.alarm.report-001.lead.3.worst_probability",
+      "af3.alarm.report-001.lead.5.worst_probability",
+      "af3.alarm.report-001.lead.7.worst_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.7": {
+    "operator": "min",
+    "keys": [
+      "af3.alarm.baseline-003.averages.7.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.8.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.17.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.18.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.7.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.8.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.17.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.18.day1_equal_champ_equal_line_mean"
+    ],
+    "scale": 100
+  },
+  "af3.paper.8": {
+    "operator": "max",
+    "keys": [
+      "af3.alarm.baseline-003.averages.7.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.8.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.17.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.18.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.7.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.8.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.17.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.18.day1_equal_champ_equal_line_mean"
+    ],
+    "scale": 100
+  },
+  "af3.paper.9": {
+    "operator": "min",
+    "keys": [
+      "af3.alarm.baseline-003.averages.9.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.10.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.19.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.20.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.9.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.10.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.19.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.20.day1_equal_champ_equal_line_mean"
+    ],
+    "scale": 100
+  },
+  "af3.paper.10": {
+    "operator": "max",
+    "keys": [
+      "af3.alarm.baseline-003.averages.9.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.10.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.19.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.20.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.9.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.10.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.19.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.20.day1_equal_champ_equal_line_mean"
+    ],
+    "scale": 100
+  },
+  "af3.paper.11": {
+    "operator": "min",
+    "keys": [
+      "af3.alarm.baseline-003.averages.2.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.3.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.12.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.13.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.2.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.3.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.12.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.13.day1_equal_champ_equal_line_mean"
+    ],
+    "scale": 100
+  },
+  "af3.paper.12": {
+    "operator": "max",
+    "keys": [
+      "af3.alarm.baseline-003.averages.2.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.3.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.12.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.13.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.2.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.3.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.12.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.13.day1_equal_champ_equal_line_mean"
+    ],
+    "scale": 100
+  },
+  "af3.paper.13": {
+    "operator": "min",
+    "keys": [
+      "af3.alarm.baseline-003.averages.4.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.5.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.14.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.15.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.4.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.5.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.14.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.15.day1_equal_champ_equal_line_mean"
+    ],
+    "scale": 100
+  },
+  "af3.paper.14": {
+    "operator": "max",
+    "keys": [
+      "af3.alarm.baseline-003.averages.4.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.5.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.14.day1_equal_champ_equal_line_mean",
+      "af3.alarm.baseline-003.averages.15.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.4.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.5.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.14.day1_equal_champ_equal_line_mean",
+      "af3.alarm.dependence-001.averages.15.day1_equal_champ_equal_line_mean"
+    ],
+    "scale": 100
+  },
+  "af3.paper.15": {
+    "operator": "difference",
+    "keys": [
+      "equation_rule_ms",
+      "af.attribution.eugene_rho_thresholds.1.reading_ms"
+    ],
+    "scale": 1
+  },
+  "af3.paper.16": {
+    "operator": "difference",
+    "keys": [
+      "equation_rule_ms",
+      "af.attribution.eugene_rho_thresholds.2.reading_ms"
+    ],
+    "scale": 1
+  },
+  "af3.paper.17": {
+    "operator": "difference",
+    "keys": [
+      "equation_rule_ms",
+      "af.attribution.eugene_rho_thresholds.3.reading_ms"
+    ],
+    "scale": 1
+  },
+  "af3.paper.18": {
+    "operator": "difference",
+    "keys": [
+      "equation_rule_ms",
+      "af.attribution.eugene_rho_thresholds.4.reading_ms"
+    ],
+    "scale": 1
+  },
+  "af3.paper.19": {
+    "operator": "outdoor_reference_count",
+    "keys": [],
+    "scale": 1
+  },
+  "af3.paper.20": {
+    "operator": "test_sd",
+    "keys": [],
+    "scale": 1
+  },
+  "af3.paper.21": {
+    "operator": "test_review_width",
+    "keys": [],
+    "scale": 1
+  },
+  "af3.paper.22": {
+    "operator": "alarm_schemes",
+    "keys": [],
+    "scale": 1
+  },
+  "af3.paper.23": {
+    "operator": "athlete_preserving_schemes",
+    "keys": [],
+    "scale": 1
+  },
+  "af3.paper.24": {
+    "operator": "add_seconds",
+    "keys": [
+      "line_WCH2025_100m_line"
+    ],
+    "scale": 0.001,
+    "constant": 0.08
+  },
+  "af3.paper.25": {
+    "operator": "add_seconds",
+    "keys": [
+      "line_WCH2025_100m_line"
+    ],
+    "scale": 0.001,
+    "constant": 0.08
+  },
+  "af3.paper.26": {
+    "operator": "mean_counterfactual_seconds",
+    "keys": [
+      "line_WCH2022_110mH_line",
+      "line_WCH2022_100m_line"
+    ],
+    "scale": 1
+  },
+  "af3.paper.27": {
+    "operator": "scale",
+    "keys": [
+      "af.attribution.frontier_sensitivity-b.F0002046.M"
+    ],
+    "scale": 100
+  },
+  "af3.paper.28": {
+    "operator": "scale",
+    "keys": [
+      "af.attribution.frontier_sensitivity-b.F0002046.M"
+    ],
+    "scale": 100
+  },
+  "af3.paper.29": {
+    "operator": "scale",
+    "keys": [
+      "af.attribution.frontier_sensitivity-b.F0001146.M"
+    ],
+    "scale": 100
+  },
+  "af3.paper.30": {
+    "operator": "scale",
+    "keys": [
+      "af.attribution.frontier_sensitivity-b.F0001371.M"
+    ],
+    "scale": 100
+  },
+  "af3.paper.31": {
+    "operator": "scale",
+    "keys": [
+      "af.attribution.frontier_sensitivity-b.F0001146.M"
+    ],
+    "scale": 100
+  },
+  "af3.paper.32": {
+    "operator": "scale",
+    "keys": [
+      "af.attribution.frontier_sensitivity-b.F0002042.M"
+    ],
+    "scale": 100
+  },
+  "af3.paper.34": {
+    "operator": "min",
+    "keys": [
+      "af3.alarm.report-001.lead.2.mean_probability",
+      "af3.alarm.report-001.lead.4.mean_probability",
+      "af3.alarm.report-001.lead.6.mean_probability",
+      "af3.alarm.report-001.lead.8.mean_probability",
+      "af3.alarm.report-001.lead.1.mean_probability",
+      "af3.alarm.report-001.lead.3.mean_probability",
+      "af3.alarm.report-001.lead.5.mean_probability",
+      "af3.alarm.report-001.lead.7.mean_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.35": {
+    "operator": "max",
+    "keys": [
+      "af3.alarm.report-001.lead.2.mean_probability",
+      "af3.alarm.report-001.lead.4.mean_probability",
+      "af3.alarm.report-001.lead.6.mean_probability",
+      "af3.alarm.report-001.lead.8.mean_probability",
+      "af3.alarm.report-001.lead.1.mean_probability",
+      "af3.alarm.report-001.lead.3.mean_probability",
+      "af3.alarm.report-001.lead.5.mean_probability",
+      "af3.alarm.report-001.lead.7.mean_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.36": {
+    "operator": "replay_count",
+    "keys": [],
+    "scale": 1
+  },
+  "af3.paper.37": {
+    "operator": "min",
+    "keys": [
+      "af3.alarm.report-001.record-line-check.13.shift_ms",
+      "af3.alarm.report-001.record-line-check.15.shift_ms",
+      "af3.alarm.report-001.record-line-check.17.shift_ms"
+    ],
+    "scale": 1,
+    "absolute": true
+  },
+  "af3.paper.38": {
+    "operator": "max",
+    "keys": [
+      "af3.alarm.report-001.record-line-check.13.shift_ms",
+      "af3.alarm.report-001.record-line-check.15.shift_ms",
+      "af3.alarm.report-001.record-line-check.17.shift_ms"
+    ],
+    "scale": 1,
+    "absolute": true
+  },
+  "af3.paper.39": {
+    "operator": "scale",
+    "keys": [
+      "af3.alarm.report-001.lead.2.mean_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.40": {
+    "operator": "scale",
+    "keys": [
+      "af3.alarm.report-001.lead.4.mean_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.41": {
+    "operator": "scale",
+    "keys": [
+      "af3.alarm.report-001.lead.6.mean_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.42": {
+    "operator": "scale",
+    "keys": [
+      "af3.alarm.report-001.lead.8.mean_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.43": {
+    "operator": "scale",
+    "keys": [
+      "af3.alarm.report-001.lead.1.mean_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.44": {
+    "operator": "scale",
+    "keys": [
+      "af3.alarm.report-001.lead.3.mean_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.45": {
+    "operator": "scale",
+    "keys": [
+      "af3.alarm.report-001.lead.5.mean_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.46": {
+    "operator": "scale",
+    "keys": [
+      "af3.alarm.report-001.lead.7.mean_probability"
+    ],
+    "scale": 100
+  },
+  "af3.paper.47": {
+    "operator": "abs",
+    "keys": [
+      "af3.alarm.report-001.record-line-check.13.shift_ms"
+    ],
+    "scale": 1
+  },
+  "af3.paper.48": {
+    "operator": "abs",
+    "keys": [
+      "af3.alarm.report-001.record-line-check.17.shift_ms"
+    ],
+    "scale": 1
+  }
+}

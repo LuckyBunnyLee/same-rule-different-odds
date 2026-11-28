@@ -20,6 +20,7 @@
     "6": "100 m wind",
     "7": "200 m wind",
     "8": "sprint-hurdles wind",
-    "9": "shared signal delay"
+    "9": "shared signal delay",
+    "10": "alpha=e+d+p; rho=p/alpha; tau=(d+p)/alpha"
   }
 }

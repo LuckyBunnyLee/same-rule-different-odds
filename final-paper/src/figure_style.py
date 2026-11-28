@@ -49,6 +49,8 @@ def save(fig, stem):
     assert abs(fig.get_size_inches()[0] - 6.5) < 1e-09
     fig.text(0.035, 0.012, 'Source: verified championship results and analyses.', fontsize=8, color=GRAY, va='bottom')
     fig.canvas.draw()
+    from figure_compact import prepare,TARGETS,ORIGINAL_SCRIPTS
+    fig,number=prepare(fig,stem)
     texts = [t for t in fig.findobj(Text) if t.get_visible() and t.get_text().strip()]
     assert min((t.get_fontsize() for t in texts)) >= 8
     panel_fonts = [ax._left_title.get_fontsize() for ax in fig.axes if ax.get_title(loc='left')]
@@ -57,7 +59,7 @@ def save(fig, stem):
     for ext in ['png', 'pdf', 'layout.json']:
         assert not (dest / (stem + '.' + ext)).exists()
     fig.savefig(dest / (stem + '.png'), dpi=300)
-    fig.savefig(dest / (stem + '.pdf'), metadata={'Creator': 'Research figures', 'Author': '', 'CreationDate': None, 'ModDate': None})
+    fig.savefig(dest / (stem + '.pdf'), metadata={'Creator': 'SSAC compact print figures', 'Author': '', 'CreationDate': None, 'ModDate': None})
     with (dest / (stem + '.layout.json')).open('x', encoding='utf-8') as f:
-        json.dump({'inches': fig.get_size_inches().tolist(), 'print_width_inches': 6.5, 'minimum_visible_text_pt': min((t.get_fontsize() for t in texts)), 'minimum_panel_title_pt': min(panel_fonts) if panel_fonts else 9.4, 'source_lines': 1, 'texts': [t.get_text() for t in texts]}, f, indent=2)
+        json.dump({'inches': fig.get_size_inches().tolist(), 'print_width_inches': 6.5, 'minimum_visible_text_pt': min((t.get_fontsize() for t in texts)), 'minimum_panel_title_pt': min(panel_fonts) if panel_fonts else 9.4, 'source_lines': 0, 'height_pt': TARGETS[number], 'original_script': ORIGINAL_SCRIPTS[number], 'texts': [t.get_text() for t in texts]}, f, indent=2)
     plt.close(fig)

@@ -1,0 +1,154 @@
+{
+  "analysis": "lane_validation",
+  "quantities": 1953,
+  "passed": 1948,
+  "failed": 5,
+  "tables": [
+    {
+      "file": "analysis_cohort_counts-v02.csv",
+      "seat_rows": 6,
+      "stage_rows": 6
+    },
+    {
+      "file": "analysis_seeds-v02.csv",
+      "seat_rows": 8,
+      "stage_rows": 8
+    },
+    {
+      "file": "geometry_constants-v01.csv",
+      "seat_rows": 9,
+      "stage_rows": 9
+    },
+    {
+      "file": "geometry_grid_slopes-v01.csv",
+      "seat_rows": 36,
+      "stage_rows": 36
+    },
+    {
+      "file": "part1_headline_predictions-v02.csv",
+      "seat_rows": 8,
+      "stage_rows": 8
+    },
+    {
+      "file": "part1_line_difference_studentized-v01.csv",
+      "seat_rows": 1,
+      "stage_rows": 1
+    },
+    {
+      "file": "part1_line_slope_difference-v01.csv",
+      "seat_rows": 1,
+      "stage_rows": 1
+    },
+    {
+      "file": "part1_observed_slopes-v01.csv",
+      "seat_rows": 3,
+      "stage_rows": 3
+    },
+    {
+      "file": "part1_predictions-v01.csv",
+      "seat_rows": 36,
+      "stage_rows": 36
+    },
+    {
+      "file": "part1_refit_checks-v01.csv",
+      "seat_rows": 15,
+      "stage_rows": 15
+    },
+    {
+      "file": "part2_cv_differences-v01.csv",
+      "seat_rows": 3,
+      "stage_rows": 3
+    },
+    {
+      "file": "part2_cv_summary-v01.csv",
+      "seat_rows": 4,
+      "stage_rows": 4
+    },
+    {
+      "file": "part2_existing_model_comparison-v01.csv",
+      "seat_rows": 4,
+      "stage_rows": 4
+    },
+    {
+      "file": "part2_segment_difference-v01.csv",
+      "seat_rows": 1,
+      "stage_rows": 1
+    },
+    {
+      "file": "part2_segment_slopes-v01.csv",
+      "seat_rows": 2,
+      "stage_rows": 2
+    },
+    {
+      "file": "part2_sound_cap_test-v01.csv",
+      "seat_rows": 1,
+      "stage_rows": 1
+    },
+    {
+      "file": "part3_best_field_check-v01.csv",
+      "seat_rows": 3,
+      "stage_rows": 3
+    },
+    {
+      "file": "part3_controlled_slopes-v02.csv",
+      "seat_rows": 16,
+      "stage_rows": 16
+    },
+    {
+      "file": "part3_covariate_coverage-v02.csv",
+      "seat_rows": 5,
+      "stage_rows": 5
+    },
+    {
+      "file": "part3_repository_reconciliation-v01.csv",
+      "seat_rows": 2,
+      "stage_rows": 2
+    },
+    {
+      "file": "part3_rule_record_check-v01.csv",
+      "seat_rows": 4,
+      "stage_rows": 4
+    },
+    {
+      "file": "part4_finishing_headlines-v02.csv",
+      "seat_rows": 5,
+      "stage_rows": 5
+    },
+    {
+      "file": "part4_finishing_sensitivity-v02.csv",
+      "seat_rows": 6,
+      "stage_rows": 6
+    },
+    {
+      "file": "part4_force_coverage-v02.csv",
+      "seat_rows": 26,
+      "stage_rows": 26
+    },
+    {
+      "file": "part4_force_pairs-v02.csv",
+      "seat_rows": 11,
+      "stage_rows": 11
+    },
+    {
+      "file": "part4_force_slopes_copy-v02.csv",
+      "seat_rows": 33,
+      "stage_rows": 33
+    },
+    {
+      "file": "part4_tracking-v02.csv",
+      "seat_rows": 6,
+      "stage_rows": 6
+    },
+    {
+      "file": "prediction_loss_uncertainty-v01.csv",
+      "seat_rows": 16,
+      "stage_rows": 16
+    },
+    {
+      "file": "source_parameters_saved-v01.csv",
+      "seat_rows": 5,
+      "stage_rows": 5
+    }
+  ],
+  "note": "Numeric targets plus all 26 force-availability Boolean flags. The five corrected alias matches intentionally differ from the original seat."
+}

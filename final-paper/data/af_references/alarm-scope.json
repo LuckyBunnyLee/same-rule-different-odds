@@ -1,0 +1,133 @@
+{
+  "analysis": "alarm",
+  "quantities": 70338,
+  "passed": 70338,
+  "failed": 0,
+  "tables": [
+    {
+      "file": "conservative-settings-c.csv",
+      "seat_rows": 24,
+      "stage_rows": 24
+    },
+    {
+      "file": "cost-averages-c.csv",
+      "seat_rows": 192,
+      "stage_rows": 192
+    },
+    {
+      "file": "cost-championships-c.csv",
+      "seat_rows": 1728,
+      "stage_rows": 1728
+    },
+    {
+      "file": "dataset-summary-c.csv",
+      "seat_rows": 1,
+      "stage_rows": 1
+    },
+    {
+      "file": "detection-averages-c.csv",
+      "seat_rows": 960,
+      "stage_rows": 960
+    },
+    {
+      "file": "eligible-settings-c.csv",
+      "seat_rows": 25,
+      "stage_rows": 25
+    },
+    {
+      "file": "grid-calibration-c.csv",
+      "seat_rows": 32,
+      "stage_rows": 32
+    },
+    {
+      "file": "lead-shift-summary-c.csv",
+      "seat_rows": 21,
+      "stage_rows": 21
+    },
+    {
+      "file": "lead-table-c.csv",
+      "seat_rows": 3,
+      "stage_rows": 3
+    },
+    {
+      "file": "null-averages-c.csv",
+      "seat_rows": 64,
+      "stage_rows": 64
+    },
+    {
+      "file": "null-championships-c.csv",
+      "seat_rows": 576,
+      "stage_rows": 576
+    },
+    {
+      "file": "null-lines-c.csv",
+      "seat_rows": 1472,
+      "stage_rows": 1472
+    },
+    {
+      "file": "pool-centering-sensitivity.csv",
+      "seat_rows": 3,
+      "stage_rows": 3
+    },
+    {
+      "file": "record-eugene-four.csv",
+      "seat_rows": 128,
+      "stage_rows": 128
+    },
+    {
+      "file": "record-settings.csv",
+      "seat_rows": 32,
+      "stage_rows": 32
+    },
+    {
+      "file": "record-six-shifted-lines.csv",
+      "seat_rows": 192,
+      "stage_rows": 192
+    },
+    {
+      "file": "report-costs.csv",
+      "seat_rows": 18,
+      "stage_rows": 18
+    },
+    {
+      "file": "report-eligible.csv",
+      "seat_rows": 25,
+      "stage_rows": 25
+    },
+    {
+      "file": "report-lead-dates.csv",
+      "seat_rows": 18,
+      "stage_rows": 18
+    },
+    {
+      "file": "report-paper-grid.csv",
+      "seat_rows": 9,
+      "stage_rows": 9
+    },
+    {
+      "file": "report-shifts.csv",
+      "seat_rows": 21,
+      "stage_rows": 21
+    },
+    {
+      "file": "strict-frozen-test-alarms.csv",
+      "seat_rows": 8,
+      "stage_rows": 8
+    },
+    {
+      "file": "strict-frozen-test.csv",
+      "seat_rows": 4,
+      "stage_rows": 4
+    },
+    {
+      "file": "strict-training-null-calibration.csv",
+      "seat_rows": 256,
+      "stage_rows": 256
+    },
+    {
+      "file": "strict-training-selection-lock.csv",
+      "seat_rows": 4,
+      "stage_rows": 4
+    }
+  ]
+}

@@ -1,65 +1,55 @@
 # Same Rule, Different Odds: When the Start, Not the Sprinter, Breaks the Human Limit
 
-This folder contains the offline reproduction for the final paper. It is self-contained when placed as `final-paper/` inside the containing repository. Run the command from this folder using Python 3.13.11 and the package versions in `requirements.txt`:
+This is the reproduction folder for the compact paper and its supplement. Place it as `final-paper/` inside the containing repository. With Python 3.13.11 and the versions in `requirements.txt`, run:
 
 ```sh
 python run_all.py
 ```
 
-The historical input is obtained separately as described below. With that verified file present, no network is needed. The command creates a new `outputs/reproduction-NNN/` directory and takes about seven to eight minutes in the pinned environment. Allow longer on a slower computer. It runs 64 stages, including all analyses, 600 tail bootstrap fits, nine figures, 17 independent check programs and nine checks covering the nine equations, including the guard calculation and all wind formulas. After rebuilding, runtime reads are restricted to this folder, Python and its dependencies, and system fonts; writes stay in this folder.
+The command runs 75 stages with all seeds and replication counts retained. It creates a new `outputs/reproduction-NNN/` folder. `execution.json` records actual stage and total wall times. Seeds, bootstrap sizes, simulation sizes and all 600 tail bootstrap fits are preserved. The ten figures regenerate as PNG, PDF and layout metadata.
 
-`REPORT.md` and `paper_number_report.csv` in the output directory list the single paper's numeric and reference occurrences, regenerated values, precision, PASS/FAIL and evidence. Execution success is separate from agreement with the manuscript. There is one paper ledger and one figure numbering scheme; the earlier two-variant machinery has been removed. Locators, definitions and metadata are labeled separately from empirical estimates. External facts have their own ledger and receive no numerical PASS/FAIL. `data/audit_scope.json` preserves sentences requiring a rounding or source-scope qualification.
-
+The paper ledger is pinned to the final short manuscript SHA-256 `bad2a3ba2bc8e5a3d84813b6b38199b41641e83d5c1090ccef622e9588ceed7e`. `paper_number_report.csv` and `REPORT.md` classify every numeric/reference occurrence. Empirical results are compared with executed values at printed precision; definitions, metadata, narrative numbers and locators are labeled documentary. `data/occurrence_coverage.csv` records every position. External rule, hardware, published-study and sporting-history facts are in `data/external_facts.csv` and `data/external_statements.json`; they receive no numerical PASS. Bibliographic entries are external too. Execution success and manuscript agreement are separate.
 
 ## Historical third-party input
 
-The 1999–2013 World Championships readings come from `Data/rxntime.csv` in `github.com/ofiore/Thesis`. That repository carries no licence, so this folder redistributes neither the file nor tables containing its readings, finishing times, stage or batch values. Third-party material keeps its own terms; see `LICENSE-DATA.md`.
+The 1999–2013 World Championships readings come from `Data/rxntime.csv` in `github.com/ofiore/Thesis`. That repository carries no license. This folder ships neither that file nor tables containing its readings, finishing times, stage or batch values. See `LICENSE-DATA.md`.
 
-Before the analyses, the command looks for `../data/raw/fiore/rxntime.csv` (the parent repository location when this folder is named `final-paper/`), then `data/raw/fiore/rxntime.csv` inside this folder. To prepare it through the parent repository, run `python scripts/fetch_third_party.py` from that repository's root. Otherwise `python run_all.py` downloads only this one missing file, with the generic User-Agent `repro/1.0`, from:
+The command looks first for `../data/raw/fiore/rxntime.csv`, then `data/raw/fiore/rxntime.csv`. Prepare the parent input using `python scripts/fetch_third_party.py` from the containing repository. If absent, the default command can fetch only the pinned input with generic User-Agent `repro/1.0` from:
 
 `https://raw.githubusercontent.com/ofiore/Thesis/3cf1db7adebb493f3a5c2e957a1b09cf0986a7cd/Data/rxntime.csv`
 
-Pinned commit: `3cf1db7adebb493f3a5c2e957a1b09cf0986a7cd`.
-Required SHA-256: `5b8d3144a5771e90019ff8283fc4f884ac70577d30193bdcb1047d69f0a607cf`.
+Commit: `3cf1db7adebb493f3a5c2e957a1b09cf0986a7cd`. Required SHA-256: `5b8d3144a5771e90019ff8283fc4f884ac70577d30193bdcb1047d69f0a607cf`.
 
-`python run_all.py --no-download` forbids fetching and stops immediately with preparation instructions if the file is absent. A hash mismatch always stops; the command never silently switches to another file. All later stages deny network access. The first stage alone may read the designated parent file and make the one pinned request when needed.
+```sh
+python run_all.py --no-download
+```
 
-The shipped keys contain only our row links, recoded competition keys and anonymous identifiers. `data/public/starts.csv` contains the independently sourced modern starts. The first stage rebuilds `data/derived/rt_fiore.csv`, `data/lanes/historical.csv` and `data/starts.csv` into git-ignored paths and checks every byte against `data/runtime_manifest.json`. The 2,805-row third-party-derived table is rebuilt in full, including later years. The rebuilt historical tables match the registered analysis baseline. Do not package ignored downloads, reconstructed inputs, outputs or caches as part of the source folder.
+This forbids fetching and stops with preparation instructions if the input is absent. Hash mismatches always stop. Later stages deny network access. After rebuilding, reads are restricted to this folder, Python/dependencies and system fonts; writes stay in this folder.
 
-The command fits championship effects and three distribution shapes; compares the same athletes; replays alarms start by start and with updates at the end of each day; tests start-line and lane differences; compares finishing times; replays qualifying after wind adjustment in four events; and replays hypothetical medal changes under a lane delay. It also tabulates two literature searches and the blind second coding. These are comparisons and conditional scenarios, not corrections to official decisions or evidence that every shift is a physical signal delay.
+Only our row links, recoded competition keys and anonymous identifiers are shipped for that source. The first stage rebuilds `data/derived/rt_fiore.csv`, `data/lanes/historical.csv` and `data/starts.csv` into ignored paths and checks their exact hashes against `data/runtime_manifest.json`. Modern independently sourced starts are in `data/public/starts.csv`. Do not distribute ignored downloads, reconstructed inputs, outputs or caches with the source.
 
-| Analysis | Executed source | Main output folder |
+## Analyses and checks
+
+The existing analyses fit championship effects and three distribution shapes, compare the same athletes, replay rules in timetable order and at the end of each day, test lane patterns, compare finishing times, replay wind qualifying in four events, tabulate literature searches and coding, and replay hypothetical medal changes. There are 19 independent check programs and ten equation checks. `DATA.md` describes sources, fields, uncertainty and supplied evidence.
+
+| Review analysis | Executed source | Output |
 |---|---|---|
-| Championship model, distributions and limits | `src/championships.py` | `model/` |
-| Variance shares, sex-specific limits and scale counts | `src/scales.py` | `scales/` |
-| Same athletes and research comparisons | `src/athletes_*.py`, `src/figure_data.py` | `athletes/` |
-| Literature searches and blind coding | `src/literature.py`, `src/search_audit.py` | `literature/`, `search/` |
-| Start-by-start and end-of-day rules | `src/prospective.py`, `src/end_of_day.py` | `prospective/`, `end_of_day/` |
-| Five fixes on the same nine championships | `src/common_nine.py`, `src/impact.py` | `comparison/`, `impact/` |
-| Start lines, lanes and signal evidence | `src/lanes.py`, `src/live.py`, `src/force.py` | `lanes/`, `live/`, `model/` |
-| Finishing times and comparisons between championships | `src/finishing.py` | `finishing/` |
-| Wind qualifying in four events | `src/wind_all.py` | `wind_all/` |
-| Same-sprinter wind calibration, direct effects and corrected favourable count | `src/wind_pairs.py` | `wind_extended/pairs/` |
-| Scaled wind replays, championship replication and still-air gaps | `src/wind_variants.py`, `src/wind_repetition.py`, `src/wind_stakes.py` | `wind_extended/variants/`, `repetition/`, `stakes/` |
-| Fixed-field wind rules and 10,000 joint simulated truths | `src/wind_rules.py` | `wind_extended/rules/` |
-| Within-championship wind association and crossed-model offset sensitivity | `src/wind_starts.py` | `wind_extended/start_wind/` |
-| Exact observed near-limit shares and conservative risk-ratio intervals | `src/near_limit.py` | `near_limit/` |
-| Select alarm settings through 2022, then lock and replay five later championships | `src/start_split.py`, `src/start_select.py`, `src/start_test.py` | `start_selection/` |
-| Independent raw counts, calibration covariance, policy fields and replay checks | `src/wind_start_checks.py` | `wind_extended/validation.json`, `metrics.csv` |
-| Exact printed medal margins | `src/medal_margins.py` | `medal_margins/` |
-| Outdoor and indoor matched-cell start-line shifts | `src/line_shifts.py` | `line_shifts/` |
-| Independent integer-boundary and rational-shift recount | `checks/new_analyses.py` | `new_analyses/` |
-| Wind rounding with one wind per heat | `src/wind_rounding.py` | `wind_rounding/` |
-| Pooled and exact championship-level random-label tests | `src/research_randomization.py` | `research_randomization/` |
-| Confirmed overlap, provisional flags and capture–recapture | `src/capture_recapture.py` | `capture_recapture/` |
-| Speeds and distances from external published splits | `src/finishing_speeds.py` | `finishing_speeds/` |
-| Independent checks of the updated analyses | `checks/updated_analyses.py` | `updated_checks/` |
-| Conditional medal replay | `src/medals.py` | `medals/` |
-| Robustness table and calibration check | `src/robustness.py`, `src/calibration_check.py` | `robustness/`, `calibration_check/` |
+| Cause split, rule frontier, regret, thresholds and medal shares | `src/attribution.py` | `af_attribution/` |
+| Independent attribution and corrected 26-line record scope | `src/attribution_check.py`, `checks/af_attribution/` | `checks/af_attribution/` |
+| Whole-championship alarms, detection and unnecessary-alarm costs | `src/alarm_validation.py` | `af_alarm/` |
+| Disjoint athletes, dependence, truncation, missing readings, selection and coding | `src/statistical_checks.py` | `af_statistics/` |
+| Held-out wind fits, qualifying replays and rule comparisons | `src/wind_held_out.py` | `af_wind_held_out/` |
+| Source predictions, lane controls, timing reference and finishing sensitivity | `src/lane_validation.py` | `af_lane_validation/` |
 
-Nine figures regenerate as PNG, PDF and layout metadata in the output's `figures/` folder. Stable filenames map to the paper numbers in `data/figure_map.json`.
+Each review stage writes `metrics.csv`, `validation.json`, `comparison.csv` and program timings. Compressed references in `data/af_references/` are validation targets only. Calculations read our loaders, original observations and this run's fitted objects. Exact stored-precision comparison differences remain explicit FAIL cells; small residuals are not silently rounded away. Five force-coverage flags correct line aliases in the supplied target. The primary attribution analysis omitted the two indoor lines; the independent program checks all 26. Exact and Sobol medal expectations are kept distinct.
 
-| Figure | Subject | Script | Output stem |
+`src/evidence.py` collects the old and six new metric sets. `src/paper_evidence.py` executes final-text selectors and arithmetic, review-only counts, worst-case totals and Equation 10. Its metrics are joined by `src/verify_b.py`; frozen results do not supply calculations. Numba and llvmlite are pinned additional numerical dependencies.
+
+## Figures
+
+`data/figure_map.json` is the single numbering scheme. The eight retained figures run in `src/figures.py`. After the review analyses, `src/figure_values_af.py` prepares fresh inputs for the two review figures; `src/figure_attribution.py` and `src/figure_07.py` draw them as separate stages. No stored figure input or image from the original analysis runs is shipped.
+
+| Paper figure | Subject | Script | Output stem |
 |---:|---|---|---|
 | 1 | Overview | `src/figure_01.py` | `figure_01` |
 | 2 | Framework | `src/figure_framework.py` | `figure_framework` |
@@ -68,55 +58,55 @@ Nine figures regenerate as PNG, PDF and layout metadata in the output's `figures
 | 5 | False-start record | `src/figure_04.py` | `figure_04` |
 | 6 | Start lines, lanes and force | `src/figure_05.py` | `figure_05` |
 | 7 | Finishing times | `src/figure_times.py` | `figure_times` |
-| 8 | Wind: same-sprinter calibration, changed places, sensitivity and ranking | `src/figure_06.py` | `figure_06` |
-| 9 | Fixes on the same nine championships | `src/figure_07.py` | `figure_07` |
+| 8 | What holds whatever the cause | `src/figure_attribution.py` | `figure_attribution` |
+| 9 | Wind | `src/figure_06.py` | `figure_06` |
+| 10 | Rules on both errors and Eugene | `src/figure_07.py` | `figure_07` |
 
-The lane analysis groups 100 m and women's 100 m hurdles on one start line; men's 110 m hurdles use a separate line. Start-by-start estimates use only earlier championships and completed races. Races follow date, scheduled local start time from `data/derived/races.csv`, numeric heat and race identifier. Timetable race numbers count the scheduled race without start rows too. `round_heat_control` is the explicitly named earlier-order control. An unsettled review retains the original 100 ms outcome inside the review interval. The end-of-day check reports both settled and unsettled review endpoints, rather than conflating that change with review success.
+Figure 8 uses counts per 1,000 in A, response share rho in A/B and finishing-time share tau in C. Figure 10 uses the same normal-error test model for Fix 3 and the test after an alarm. Its common-limit curve runs from 70 to 120 ms. Date-label positions in its Eugene panel are artwork coordinates; the paths and decisions use freshly replayed timetable order. Figure 9 says favorable in panel A; its historical data column names retain their original spelling.
 
-The finishing-time model controls for athlete and race, and the championship-transfer interval uses a leave-one-championship-out jackknife. Subtracting reaction from finishing time checks the shared-delay algebra; it cannot establish which part of an observed shift is in the signal. The medal replay treats printed hundredths as rounded upward and conditions on official order, retaining joint bronze categories and excluding the appeal-decided final. Its 31 finals and all required columns already occur in the anonymous finishing table. An independent exponential-spacing simulation checks the primary sorted-uniform/Sobol calculation.
+## Interpretation and limits
 
-The all-event wind replay retains only rounds where raw-time selection reproduces the recorded list and no boundary tie occurs. Rational bounds certify changes across all permitted rounding values; an independent decimal calculation checks them. The original 100 m analysis remains separately labeled. A wind range across an entire round and wind exposure of individual time places are different counts.
+The lane fit groups 100 m and women's 100 m hurdles on one start line; men's 110 m hurdles use another. Replay estimates use only earlier championships and completed races. Race order is date, scheduled local time, numeric heat and race identifier; the named round-and-heat control is retained. An unsettled review retains the original decision.
 
-Literature coding is supplied evidence. Execution tabulates 558 original screening decisions, 40 primary studies, the later 3,135-record search and both coding tables; it does not repeat the searches or independently establish the original screening judgments. The later overlap convention is 27 yes plus seven supplied likely matches. A separate exact metadata check against the original primary studies confirms 32 links; unresolved identities remain a source limitation. Absence from a search does not establish that a journal is absent from an index. The original protocol's stated date and sequence are documentary history.
+The traces use the start system's own reference. They do not establish independent physical synchronization across lanes. Broad location-shift and shape evidence cannot identify the cause. The split algebra checks what follows conditionally, not how the offset is physically divided. With zero calibration error the standardized modeled gap is 1.0; with offset uncertainty it is about 1.9.
 
-`DATA.md` describes every new data file and column. `data/manifest.json` pins shipped and reconstructed input hashes; the three reconstructed files are intentionally absent from the shipped tree. Supplied annotations, published model parameters, score anchors, rule identifiers, study findings and sporting-history details remain external evidence. Their tabulations and arithmetic are reproducible. Zero calibration error gives a standardized modeled odds gap of 1.0; retaining offset uncertainty gives about 1.9.
+The medal replay conditions on official order, treats published hundredths as rounded upward, retains joint bronze and excludes the appeal-decided final. The exact 0.005 s photo margin and national-record improvement are external facts. The hypothetical delays change no official result.
 
-The overview calibration dots use the exact-offset plug-in probability, matching the released figure; the uncertainty-propagated calibration medians remain separately available in `model/probabilities.csv`. Figure 7 uses 24 signed outdoor start-line shifts in eight championship rows, calculated by the new line-shift stage, alongside the existing finishing and medal replays. `src/figure_times_values.py` exports the 128 numerical provenance records. Its displayed medal probabilities retain the repository's independently calculated replay values; rounding gives the same displayed percentages as the released artwork.
+Wind pair intervals, clustered calibration intervals, rounding certificates and simulated truth ranges have different meanings. The 10,000-draw rules keep chosen fields fixed. Direct held-out coefficients come from the other championships. The 19 omitted rounds comprise 18 raw-or-adjusted cutoff ties and one unreproduced recorded list.
 
-The final ledger uses the corrected 31 ms alternative-shape span and an at-least-32 lower bound from `data/literature/search_overlap_links.csv`. After removing the 32 confirmed links, the table has three residual provisional title-match flags (IDs 15, 29 and 33). Their count regenerates; their identities remain supplied judgments.
-
-The exact medal-margin recount uses the three category boundaries: first/second, second/third, and the last bronze recipient/first nonmedalist. Joint bronze is retained and the appeal-decided final is excluded. Integer milliseconds avoid floating-point ambiguity at inclusive 20, 30 and 50 ms thresholds. The line-shift comparison gives each other championship equal weight within an exact event/sex/round cell, then weights cell differences by the target starts. Unmatched cells are excluded; whole races are resampled 10,000 times with a fixed seed. The 24 outdoor rows use only outdoor references. Absolute point thresholds are strict and applied before rounding. The independent check uses integer boundaries and rational arithmetic for all 26 point shifts.
-
-The wind guarantee now uses true wind in (printed − 0.10, printed] m/s, shared by everyone in a heat, and true time in (printed − 0.01, printed] seconds. Exact polynomial envelopes and shared-heat differences certify pair reversals and conservative whole-field reassignment lower bounds. All permitted pairing choices are checked. The guarantee is 28 of 32 places overall and 10 of 13 into finals.
-
-The invented-rule diagnostic uses the same 60,000 random labelings for pooled Welch tests and a two-sided exact randomization test of equal-weight championship means. The reference permutes A/B/unused labels over all 18 championships, so one-versus-one comparisons use the full championship background. The 40/36 search coverage calculation uses the 32 confirmed links and inverts exact hypergeometric tails for the population interval. Independence, a closed eligible population and comparable capture probabilities are assumptions; shared indexes and citation seeds can violate them. The supplied provisional flags are not counted as confirmed overlaps.
-
-Distances at the finish use the anonymous 16-row external transcription in `data/external/finish_splits_2017.csv`, cited in `split_sources.json`. The command checks each row's split sum and published finish against the own marks table, then divides 10 m by the sex-specific mean final split. The plotted men's distance axis uses its explicitly rounded 1.12 cm/ms scale. The older declared 10 m/s scenario metrics are retained with their original labels, and do not supply the current paper's distance claims. Framework equation labels follow the nine-equation numbering; the policy drawing follows the order of the five fixes.
-
-## Wind-rule and chronological-selection details
-
-All new wind and start analyses use the same local observations already documented here. No output table from another analysis is an input. Figure 8 is redrawn as four panels by `src/figure_06.py`: eight equal-count means of the freshly regenerated 100 m pairs with descriptive pair-level t intervals; the existing five semifinal comparisons; changed final places across five wind scales with a separate own-estimate level; and the unchanged ranking-score example. Its plotted slope and interval come from the freshly fitted athlete-clustered regression, not a fit to the eight means. Values, source-row bin membership and display receipts are saved beside the figure.
-
-The wind simulation seed is **20261127058**. Each of 10,000 joint draws uses one uniform effect multiplier from 0.5 to 1.5 across all rounds, or independent normal coefficients for the three fitted event families shared across each family's rounds. Both truth models use the same latent time and heat-wind draws. Each heat shares a normal wind error with SD 0.2 m/s conditioned to the preceding tenth [-0.1,0]; each run has a uniform time in its preceding hundredth. The fitted coefficient signs are not truncated. The rule fields are chosen on the printed record and held fixed while scoring each simulated truth. Joint total means, Monte Carlo standard errors and 90% draw ranges are saved; these are model scenarios rather than confidence intervals about real lost places.
-
-The loss is the number of the best k eligible non-automatic candidates absent from the selected field, equivalently the minimum replacements needed to restore that top k. It is not the literal number of all selected athletes slower than any excluded one; that separate diagnostic is exported. A margin rule exchanges the slowest adjusted selected time qualifier for the fastest adjusted excluded candidate only when their improvement strictly exceeds the margin. The ceiling can replace automatic qualifiers and is not an implementable time-place-only rule. A shared heat wind is used for rounding certificates; a certificate establishes the swap's improvement, not unique optimal membership in every latent truth.
-
-The alarm selection is a retrospective chronological check. The splitter inspects only championship identifiers and excludes later records before the selector loads outcome fields. It chooses among nine settings by zero legal flags, most Eugene readings cleared, largest threshold, then most starts, and locks the choice before the test stage loads the five later meets. Earlier completed test meets can contribute histories for later meets. The published record had already been examined in earlier analysis, so this separation does not make it a previously untouched prospective test. The separate replay implementation is checked against every default-control decision.
+Literature coding, protocol dates, source identities and external split measurements are supplied evidence. Execution recomputes their counts and arithmetic. The 32 exact metadata links are distinct from three residual provisional flags. Capture–recapture intervals condition on independent searches, comparable capture probabilities and a closed eligible population. Chronological alarm selection is a retrospective check of already examined championships, not an untouched prospective trial.
 
 
-`src/derived_statements.py` executes the manuscript's combined-event, approximate two-thirds, unrounded wind-rule minimum, four-declared-analysis and middle-alarm-grid checks. Outputs are `derived_statements/metrics.csv` and `validation.json`. The minimum compares the four Table 4 rows that retain automatic qualifiers and excludes the ceiling. The methods enumeration checks the four labels in Section 2.8 against their executed output groups; it does not independently establish when plans were written. `data/methods_scope.json` pins the current manuscript hash, the Section 2.8 sentence and the Table A1 comparison cell; earlier statement pins remain under an explicit archive key. No new statistical fit or figure is introduced.
+## Final review additions
 
-The derived checks also verify that the one unreproduced wind round is the remaining exclusion after the 18 cutoff-tie rounds, since raw-list mismatch labels overlap those ties.
+The final ledger is pinned to the final short manuscript, whose hash is recorded in the data files. Fixed limits are recalculated by `src/af_ports/attribution/fixed_limits_a.py` inside the attribution stage. They use the run's reference model and field templates, keep true early starts in the 20 ms below each championship's right limit, and independently check the direct formulas and continuity at 85 and 100 ms. The full source table covers 80 to 120 ms, including 94, 95 and 115 ms; the graphic extends the retained guard curve down to 70 ms. The deleted 95 ms sentence has no final ledger entry.
 
+The alarm stage also runs two athlete-preserving generators in `src/af_ports/alarm/dependence/`: a common random sign for all an athlete's starts at a line, and complete donor-athlete blocks matched on start count. Each retains 20,000 replays per championship and the original seeds. The exact two-scheme baseline reuses the existing prefix arrays instead of recalculating them; strict subtract-then-add floating arithmetic and every baseline null count are checked. A 10,000-person bootstrap gives the intraclass-correlation interval. All 23 lines, the 17 with absolute full shift below 10 ms, and both settings' record alarms are enumerated. These are conditional resampling rates, not population error guarantees.
 
-## Distribution and near-limit evidence
+`src/af3_support.py` compares every numerical target from the fixed-limit and dependence handoffs at stored precision, separately from successful execution. Compressed references under `data/af3_references/` are check targets only. `src/af3_paper.py` exports source-selected percentages, ranges, margins 100 minus the four readings, common-test results and documentary wind-method checks. Every printed Fix 3 value now uses the verified rule with normal error SD 2 ms and a review half-width of 4 ms; no printed value is pinned to the older installation calculation. The one command still has 75 stages and ten figures and records its measured wall time in execution.json. Figure 10 is the only artwork changed; Figures 1 to 9 retain their scripts and values.
 
-Four evidence stages run from the reconstructed local starts and the command's fitted championship offsets. `src/shape_evidence.py` exports matched percentile shifts, own-history subgroup shifts, disjoint-history speed thirds, centered common-support shape comparisons and race-permutation tests. `src/band_evidence.py` counts legal starts in successive 10 ms bands and computes exact share-ratio intervals. `src/count_evidence.py` counts average-scale shares at fast championships, resamples athlete clusters with 20,000 draws and reconstructs the policy totals by sex/event/round cells. `src/split_evidence.py` calculates the probability of the recorded four-and-zero split under fitted and zero championship offsets, using both Poisson and independent-start Poisson-binomial calculations.
+The final Olympic day-one range uses each start line's own first day, not the whole-championship estimate. The executed alarm records R022548, R022825 and R022945 give 12.0, 17.0 and 11.5 ms fast. Their signed medians agree with the independently calculated timetable replay. The rounded range is about 12 to 17 ms. Table 2 explicitly labels two settings, four resampling schemes, test-error standard deviation and correctly settled reviews.
 
-Their output folders are `shape_evidence/`, `band_evidence/`, `count_evidence/` and `split_evidence/`. Each writes `metrics.csv` and `validation.json`; the latter compares every supplied aggregate target with the freshly calculated value. `data/evidence_targets.json` supplies these reference-check values. The bootstrap and permutation seeds are fixed in the source. The earlier statistical stages and their outputs remain in the command, including finishing regressions and other sensitivity variants.
+## Compact paper and supplement
 
-Figure 7 uses the title “A delay at the start is a delay at the finish.” and the single small-print sentence “Replays hold each run fixed and change no official result.” Its data panels, dimensions and source line retain their verified layout. The other eight main figures retain their existing scripts and designs. The saved earlier documentary statement checks retain their own text pins.
+This pin identifies the final short manuscript. The scientific analyses, seeds, simulation sizes and independent checks are retained. The command runs 75 stages. The complete cold parent-layout run took 1385.230 seconds (23.09 minutes), with all 75 stages passing and zero network attempts. Its extreme-limit bootstrap stage took 172.531 seconds (2.88 minutes), including the independent check. Six wording replacements to the manuscript followed; the final ledger and supplement were re-pinned and their evidence and verification stages rerun on those completed scientific outputs.
 
-The derived-statement stage also checks that both alternative distribution-shape gaps are strictly larger than the printed 48-fold reference in Table A1, using fresh unrounded `model/shape_summary.csv` ratios.
+All ten figures use the compact layout in src/figure_compact.py, applied to this run's plot artists and values. The combined image height is 2,910 pt at 6.5 inches wide; visible text is at least 8 pt. Figure 7 uses the final compact figure layout with separated labels; the other figures use the final compact figure layout. Source footers and the three approved redundant subtitles are removed. The figure-map table above still identifies each data/drawing script; both figure_style.py and figure_af_style.py apply the shared compact layout at saving.
 
-The wording/source check stage verifies the sixteen intermediate championship offsets against the shape comparison group, the fitted quantile definition, the final-place median gap and the dashed Figure 7 markers. Its results are mandatory in verification.
+SUPPLEMENT.md preserves the entire Appendix and Table A1 of the long manuscript verbatim, then every removed numeric body sentence or table row, in paper order under its original section. Original section/table references remain historical. In the short paper the former five-fix overview table is removed, old Tables 3/4/5 become 2/3/4, and Table A1 is in the supplement only. The supplement build tool lives outside the release and takes the long and short texts; its input hashes and exact Appendix slice are recorded in data/supplement_provenance.json.
+
+Every supplement numeric occurrence retains its original metric, expected value, tolerance, scope and source ID. data/supplement_numbers.csv and supplement_number_report.csv are separate from the main-paper ledger/report. Positions and source fragments are checked by the command; the Appendix bytes are checked against their recorded source hash. External facts remain separate and receive no numerical PASS.
+
+The short-text check recounts strict/primary/upper study codes and the paired coder makeup from inventory.csv, search_audit.csv and second_coding.csv. Only basis=abstract rows enter the 27-study paired comparison; title-only rows are excluded. Unclassified designs add to the primary count for the upper bound, not to the strict count. The study-design judgments themselves remain supplied evidence. Tokyo's illustrative 0.130 s adds the printed integer 30 ms line shift to 0.100 s. The abstract's alarm ranges are selected separately for the printed and frozen settings from the four-scheme outputs.
+
+The retained pin is the final short manuscript. The supplement is rebuilt against that final text.
+
+## Extreme-limit bootstrap and final short-text checks
+
+The limit_bootstrap stage runs immediately after championships. src/limit_bootstrap.py runs the primary 18-championship resampling in src/limit_ci_ports/, seed 20261128, with 2,000 attempted fits per championship (36,000 total), without a timing-based reduction. Athletes are the resampling units where identified; unidentified starts are singleton units. Both original starting vectors are regenerated and CSV-round-tripped before the fits. Nonconverged fits are omitted explicitly, and central 95% percentile endpoints use linear quantiles. The fixed Moscow-minus-Eugene contrast (D001) is separate from the selected 18-championship span (D002). These intervals condition on the fitted distribution model.
+
+The independent.py driver uses its own athlete grouping, initial values, seed 9055282026 and 2,000 draws for each extreme championship. It reads the primary intervals only after its own fits, to check endpoint agreement within 1.5 ms. Primary outputs, omitted-fit counts, timing and the independent check are in limit_bootstrap/. Compressed data/limit_ci_reference.json.gz contains summary comparison targets only, read after computation. Every stored-precision difference is reported; the stage rejects differences above 1e-9 ms and never substitutes reference values. The final cold bootstrap stage took 172.531 seconds, including the independent check; the complete cold command took 1385.230 seconds. execution.json records every stage.
+
+src/af4b_checks.py checks all five detector medians individually (negative means ahead of the 5%-of-peak push mark), the three frozen 15-start/15-ms rule rows and both review endpoints, their printed early-start percentages against the 25/10 setting, alarms at later lines, and the joint three-winner probability. The final-text and supplement ledgers remain separate. The final supplement retains the full earlier Appendix byte for byte and 101 removed numeric body units plus the two expressly requested retained sentences (legal-band counts and the wind-round count), all with their original bindings. Rule quotations, Technical Rules 16.7 and 19.19, and finish-clock requirements remain external evidence.
+
+The final wording pin follows a complete cold run on its immediate predecessor, then a fresh execution of evidence, paper_evidence and verify on this exact final pin. Analysis code, observation inputs, seeds, replication counts and figure scripts are byte-identical to the cold-tested source. Only manuscript/supplement bindings, their hashes and documentation changed. The final ledger covers 1,827 entries (885 empirical); the supplement covers 1,184 (667 empirical). External facts remain separate. The 31 medal finals are those retained after the one appeal exclusion, and the guard-band passing share refers to starts up to 20 ms early.

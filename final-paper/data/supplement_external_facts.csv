@@ -1,0 +1,12 @@
+line,kind,token,reason,start,end,source_id,source_line,source_start,source_end
+29,external evidence,0.005, Published photo-finish margin; not regenerated,881,886,,384,881,886
+29,external photo-finish margin,5,Reference 17: 0.005 s margin expressed as 5 ms; supplied external fact.,901,902,,384,901,902
+190,external fact,0.1,Rule-book wind reporting/record limit [6]; external regulatory fact.,49,52,,183,103,106
+190,external fact,2.0,Rule-book wind reporting/record limit [6]; external regulatory fact.,97,100,,183,151,154
+202,external fact,0.01,Published national-record improvement [18].,141,145,,187,834,838
+278,external rule interpretation,zero,"Local RULE-CHECK-2024-a.md and Reference 6: 2024 edition, finish zero control, and interpretation of the two proposed changes requiring new rules.",438,442,,291,438,442
+284,external rule identifier,16.6,"2024 Technical Rules; local RULE-CHECK-2024-a.md and Reference 6. Documentary, not regenerated.",373,377,,294,373,377
+284,external rule identifier,8.4.1,"2024 Technical Rules; local RULE-CHECK-2024-a.md and Reference 6. Documentary, not regenerated.",382,387,,294,382,387
+284,external rule identifier,16.6,"2024 Technical Rules; local RULE-CHECK-2024-a.md and Reference 6. Documentary, not regenerated.",620,624,,294,620,624
+284,external rule identifier,8.4.1,"2024 Technical Rules; local RULE-CHECK-2024-a.md and Reference 6. Documentary, not regenerated.",629,634,,294,629,634
+286,external evidence,20," Technical Rules, supplied 2024 edition",257,259,,295,257,259

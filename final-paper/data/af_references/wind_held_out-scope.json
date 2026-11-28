@@ -1,0 +1,133 @@
+{
+  "analysis": "wind_held_out",
+  "quantities": 13921,
+  "passed": 13701,
+  "failed": 220,
+  "tables": [
+    {
+      "file": "all-round-bounds-a.csv",
+      "seat_rows": 14,
+      "stage_rows": 14
+    },
+    {
+      "file": "baseline-pair-metrics-a.csv",
+      "seat_rows": 7,
+      "stage_rows": 7
+    },
+    {
+      "file": "calibration-summary-a.csv",
+      "seat_rows": 7,
+      "stage_rows": 7
+    },
+    {
+      "file": "census-b.csv",
+      "seat_rows": 9,
+      "stage_rows": 9
+    },
+    {
+      "file": "continuous-scale-summary-a.csv",
+      "seat_rows": 2,
+      "stage_rows": 2
+    },
+    {
+      "file": "excluded-rounds-a.csv",
+      "seat_rows": 19,
+      "stage_rows": 19
+    },
+    {
+      "file": "fold-improvements-a.csv",
+      "seat_rows": 28,
+      "stage_rows": 28
+    },
+    {
+      "file": "fold-model-summary-a.csv",
+      "seat_rows": 8,
+      "stage_rows": 8
+    },
+    {
+      "file": "fold-models-a.csv",
+      "seat_rows": 24,
+      "stage_rows": 24
+    },
+    {
+      "file": "fold-pair-summary-a.csv",
+      "seat_rows": 56,
+      "stage_rows": 56
+    },
+    {
+      "file": "fold-replay-view-a.csv",
+      "seat_rows": 9,
+      "stage_rows": 9
+    },
+    {
+      "file": "fold-round-means-a.csv",
+      "seat_rows": 166,
+      "stage_rows": 166
+    },
+    {
+      "file": "heldout-replay-rounds-a.csv",
+      "seat_rows": 86,
+      "stage_rows": 86
+    },
+    {
+      "file": "heldout-replay-summary-a.csv",
+      "seat_rows": 63,
+      "stage_rows": 63
+    },
+    {
+      "file": "in-sample-baseline-b.csv",
+      "seat_rows": 7,
+      "stage_rows": 7
+    },
+    {
+      "file": "part1-metrics-a.csv",
+      "seat_rows": 563,
+      "stage_rows": 563
+    },
+    {
+      "file": "prediction-error-summary-a.csv",
+      "seat_rows": 7,
+      "stage_rows": 7
+    },
+    {
+      "file": "protocol-b.csv",
+      "seat_rows": 14,
+      "stage_rows": 14
+    },
+    {
+      "file": "result-comparison-a.csv",
+      "seat_rows": 23,
+      "stage_rows": 23
+    },
+    {
+      "file": "rule-comparison-a.csv",
+      "seat_rows": 5,
+      "stage_rows": 5
+    },
+    {
+      "file": "rule-order-a.csv",
+      "seat_rows": 12,
+      "stage_rows": 12
+    },
+    {
+      "file": "rule-order-differences-a.csv",
+      "seat_rows": 3,
+      "stage_rows": 3
+    },
+    {
+      "file": "rule-simulation-summary-a.csv",
+      "seat_rows": 300,
+      "stage_rows": 300
+    },
+    {
+      "file": "training-cell-coverage-a.csv",
+      "seat_rows": 166,
+      "stage_rows": 166
+    },
+    {
+      "file": "verification-a.csv",
+      "seat_rows": 38,
+      "stage_rows": 38
+    }
+  ]
+}

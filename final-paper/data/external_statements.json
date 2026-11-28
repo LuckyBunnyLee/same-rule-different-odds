@@ -73,5 +73,15 @@
     "reference": "External physical propagation statement",
     "fact": "An electrical signal crosses a lane in a few billionths of a second.",
     "source": "Manuscript-supplied physical statement; not estimated from the championship data, with no wiring-propagation model among the analysis inputs."
+  },
+  {
+    "reference": "6: updated rule statements",
+    "fact": "2024 TR 16.6 and 8.4.1; system evidence assists officials, a protest may concern failure to recall; finish zero control before each session. Proposed operational roles are recommendations.",
+    "source": "Local 2024 rule check, sha256 fa87d9f2cf74e6ad58ed25cdb2e38eff0bf597c30fa8717d1c230ab148c242a0. Documentary source; no network verification."
+  },
+  {
+    "reference": "7;10",
+    "fact": "The attribution of the 94 and 115 ms proposed limits is a cited-publication fact; the repository recalculates their consequences as specified policies.",
+    "source": "References 7 and 10."
   }
 ]
