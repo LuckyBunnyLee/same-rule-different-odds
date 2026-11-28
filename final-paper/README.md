@@ -6,7 +6,7 @@ This folder contains the offline reproduction for the final paper. It is self-co
 python run_all.py
 ```
 
-The historical input is obtained separately as described below. With that verified file present, no network is needed. The command creates a new `outputs/reproduction-NNN/` directory and takes about seven to eight minutes in the pinned environment. Allow longer on a slower computer. It runs 63 stages, including all analyses, 600 tail bootstrap fits, nine figures, 17 independent check programs and nine checks covering the nine equations, including the guard calculation and all wind formulas. After rebuilding, runtime reads are restricted to this folder, Python and its dependencies, and system fonts; writes stay in this folder.
+The historical input is obtained separately as described below. With that verified file present, no network is needed. The command creates a new `outputs/reproduction-NNN/` directory and takes about seven to eight minutes in the pinned environment. Allow longer on a slower computer. It runs 64 stages, including all analyses, 600 tail bootstrap fits, nine figures, 17 independent check programs and nine checks covering the nine equations, including the guard calculation and all wind formulas. After rebuilding, runtime reads are restricted to this folder, Python and its dependencies, and system fonts; writes stay in this folder.
 
 `REPORT.md` and `paper_number_report.csv` in the output directory list the single paper's numeric and reference occurrences, regenerated values, precision, PASS/FAIL and evidence. Execution success is separate from agreement with the manuscript. There is one paper ledger and one figure numbering scheme; the earlier two-variant machinery has been removed. Locators, definitions and metadata are labeled separately from empirical estimates. External facts have their own ledger and receive no numerical PASS/FAIL. `data/audit_scope.json` preserves sentences requiring a rounding or source-scope qualification.
 
@@ -118,3 +118,5 @@ Their output folders are `shape_evidence/`, `band_evidence/`, `count_evidence/` 
 Figure 7 uses the title “A delay at the start is a delay at the finish.” and the single small-print sentence “Replays hold each run fixed and change no official result.” Its data panels, dimensions and source line retain their verified layout. The other eight main figures retain their existing scripts and designs. The saved earlier documentary statement checks retain their own text pins.
 
 The derived-statement stage also checks that both alternative distribution-shape gaps are strictly larger than the printed 48-fold reference in Table A1, using fresh unrounded `model/shape_summary.csv` ratios.
+
+The wording/source check stage verifies the sixteen intermediate championship offsets against the shape comparison group, the fitted quantile definition, the final-place median gap and the dashed Figure 7 markers. Its results are mandatory in verification.

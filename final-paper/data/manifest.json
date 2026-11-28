@@ -226,13 +226,13 @@
   {
     "path": "data/methods_scope.json",
     "generated": false,
-    "bytes": 1490,
-    "sha256": "6618ac040124dbe775a5d379dafc67b4e4c5b344e8eb1ef5c733bb4d9a33ab0b"
+    "bytes": 1523,
+    "sha256": "3ada086f2c580fb7d1c177358e446972e8a3e1e0e75a40841ae23346995ceb60"
   },
   {
     "path": "data/paper_numbers.csv",
-    "bytes": 211041,
-    "sha256": "1d26c36553deb0b3e9e18c0c7f34078b9e2657413c6e9f64d1d0584bb803b515",
+    "bytes": 213068,
+    "sha256": "95bbb202fd6f885c4bab032b3b7520545795ddea5e0885d11f1c85f49b2ccd2b",
     "generated": false
   },
   {

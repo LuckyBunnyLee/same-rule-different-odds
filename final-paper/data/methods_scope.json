@@ -1,5 +1,5 @@
 {
-  "paper_sha256": "0c8bedd392dfd9c2f14973878b82b42876dbb929464031d190ea391547f7c267",
+  "paper_sha256": "a7c86440c88fe7624f524106e2e1395878ebb335d2b10305c8b21b517a84fdcc",
   "section_2_8_sentence": "The tests of the hold effect, the limits, the guard band and the literature audit were written down before they were run.",
   "table_a1_larger": {
     "row_text": "| Gap between worst and typical championship, current rule | 48-fold | 27 to 74 | larger | | | |",
@@ -19,5 +19,5 @@
     "scope": "Manuscript enumeration and executed-output correspondence; not independent proof of protocol timing.",
     "audit_role": "Archived documentary statement check retained with its saved manuscript hash."
   },
-  "paper_role": "Built final text; all numeric/reference positions pinned to this manuscript hash."
+  "paper_role": "Final text with exact wording and sentence splits; all numeric/reference positions pinned to this manuscript hash."
 }
