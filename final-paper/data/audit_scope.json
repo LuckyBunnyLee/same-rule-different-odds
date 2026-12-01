@@ -1,18 +1,18 @@
 [
   {
-    "line": 364,
+    "line": 368,
     "sentence": "The second search, with wider terms, returned 3,135 records and 36 included studies, at least 32 of them among the 40.",
     "interpretation": "32 exact metadata links regenerate; provisional identification and historical index coverage remain supplied evidence.",
     "scope": "supplied coding and conditional inference"
   },
   {
-    "line": 119,
+    "line": 121,
     "sentence": "Nor is it guessing by the sprinters.",
     "interpretation": "Broad location-shift evidence does not identify the physical or behavioral cause. Shape non-rejection is not an equivalence test.",
     "scope": "interpretation beyond numeric regeneration"
   },
   {
-    "line": 181,
+    "line": 183,
     "sentence": "The traces are timed from the start system's own reference, so they cannot show whether that reference was itself early or late.",
     "interpretation": "No independent lane synchronization or physical clock identity is established by the supplied reference values.",
     "scope": "hardware documentation and identification limit"
