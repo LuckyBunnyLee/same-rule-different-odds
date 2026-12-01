@@ -227,12 +227,12 @@
     "path": "data/methods_scope.json",
     "generated": false,
     "bytes": 1801,
-    "sha256": "c2836a94a59660cbe3b74aa999728e8739e7fbb406cb398b33e2e56eba461722"
+    "sha256": "276d1f8b12e3d13c8f5f615be3128451667c17cec6215a4058a1e6b68c12f854"
   },
   {
     "path": "data/paper_numbers.csv",
-    "bytes": 278995,
-    "sha256": "ab4a771d8c3ebc6076ba899679bb182de4bd7b926aa09c65bd0acbb317f68d4a",
+    "bytes": 278996,
+    "sha256": "0f867a68af25cb7d1cc1b5518128fa68602d6965bab2296e9dc04ff6c921cdae",
     "generated": false
   },
   {
@@ -351,8 +351,8 @@
   },
   {
     "path": "data/occurrence_coverage.csv",
-    "bytes": 54363,
-    "sha256": "94dc4c63fa1f37f177ac7d5271a449bf512e8379ff520009a83ea559c5b4c346"
+    "bytes": 54364,
+    "sha256": "81c9e84504e6132d7e7550e525fba4e58874c552d6dccd84c86eee6c7e3ff47a"
   },
   {
     "path": "data/af3_references/attribution.json.gz",
@@ -392,7 +392,7 @@
   {
     "path": "data/supplement_provenance.json",
     "bytes": 28970,
-    "sha256": "4f60ad36ab7b9ef04959a253807f02a5060e4d78dd97b57e040a27104861f644"
+    "sha256": "598aa4773aafaa11b35d3a8ef98084291e999947c244cd66e94749ba71769ee3"
   },
   {
     "path": "SUPPLEMENT.md",

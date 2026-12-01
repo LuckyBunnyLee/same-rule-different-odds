@@ -2,21 +2,21 @@ id,line,section,kind,token,expected,metrics,tolerance,scope,note,start,end,compa
 N0001,4,Front matter,number,327,327.0,,0.5,locator,Document identifier or cross-reference; not an empirical result.,10,13,absolute
 N0002,8,Abstract,number,One,1,,0.5,language,"Narrative quantifier, design count, or ordinal; not a separately estimated result.",0,3,absolute
 N0003,8,Abstract,number,0.100,0.1,,0.0005,definition,"Stated design, rule, unit, illustrative, or supplied literature constant; not newly estimated.",24,29,absolute
-N0004,8,Abstract,number,2022,2022.0,,0.5,metadata,Championship year or competition date.,97,101,absolute
-N0005,8,Abstract,number,0.099,0.099,af2.preview.4,0.0005,estimate,,117,122,absolute
-N0006,8,Abstract,number,"6,408",6408.0,af2.preview.5,0.5,estimate,,245,250,absolute
-N0007,8,Abstract,number,18,18.0,af2.preview.6,0.5,estimate,,280,282,absolute
-N0008,8,Abstract,number,34,34.0,af2.preview.7,0.5,estimate,,330,332,absolute
-N0009,8,Abstract,number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",361,363,absolute
-N0010,8,Abstract,number,87,87.0,af2.preview.9,0.5,estimate,,400,402,absolute
-N0011,8,Abstract,number,137,137.0,af2.preview.10,0.5,estimate,,424,427,absolute
-N0012,8,Abstract,number,2022,2022.0,,0.5,metadata,Championship year or competition date.,441,445,absolute
-N0013,8,Abstract,number,171,171.0,af2.preview.12,0.5,estimate,,450,453,absolute
-N0014,8,Abstract,number,2025,2025.0,,0.5,metadata,Championship year or competition date.,466,470,absolute
-N0015,8,Abstract,number,26,26.0,af2.preview.14,0.5,estimate,,476,478,absolute
-N0016,8,Abstract,number,29,29.0,af2.preview.15,0.5,estimate,,482,484,absolute
-N0017,8,Abstract,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,584,587,
-N0018,8,Abstract,number,3.8,3.8,af2.preview.17,0.05,estimate,,607,610,absolute
+N0004,8,Abstract,number,2022,2022.0,,0.5,metadata,Championship year or competition date.,100,104,absolute
+N0005,8,Abstract,number,0.099,0.099,af2.preview.4,0.0005,estimate,,120,125,absolute
+N0006,8,Abstract,number,"6,408",6408.0,af2.preview.5,0.5,estimate,,248,253,absolute
+N0007,8,Abstract,number,18,18.0,af2.preview.6,0.5,estimate,,283,285,absolute
+N0008,8,Abstract,number,34,34.0,af2.preview.7,0.5,estimate,,333,335,absolute
+N0009,8,Abstract,number,no,0,,0.5,language,"Narrative quantifier, count or ordinal.",364,366,absolute
+N0010,8,Abstract,number,87,87.0,af2.preview.9,0.5,estimate,,403,405,absolute
+N0011,8,Abstract,number,137,137.0,af2.preview.10,0.5,estimate,,427,430,absolute
+N0012,8,Abstract,number,2022,2022.0,,0.5,metadata,Championship year or competition date.,444,448,absolute
+N0013,8,Abstract,number,171,171.0,af2.preview.12,0.5,estimate,,453,456,absolute
+N0014,8,Abstract,number,2025,2025.0,,0.5,metadata,Championship year or competition date.,469,473,absolute
+N0015,8,Abstract,number,26,26.0,af2.preview.14,0.5,estimate,,479,481,absolute
+N0016,8,Abstract,number,29,29.0,af2.preview.15,0.5,estimate,,485,487,absolute
+N0017,8,Abstract,number,100,100.0,,0.5,metadata,Event distance or start-line identifier.,587,590,
+N0018,8,Abstract,number,3.8,3.8,af2.preview.17,0.05,estimate,,610,613,absolute
 N0019,10,Abstract,number,once,,,0.5,language,"Narrative quantifier, count or ordinal.",66,70,
 N0020,10,Abstract,number,thousand,1000,,0.5,language,"Narrative quantifier, count or ordinal.",76,84,
 N0021,10,Abstract,number,93,93.0,af2.preview.20,0.5,estimate,Executed derived arithmetic; absolute comparison at stated precision.,98,100,absolute
@@ -1206,7 +1206,7 @@ N1204,237,"11. Five fixes, and the first would have rung on day one in Eugene",n
 N1205,237,"11. Five fixes, and the first would have rung on day one in Eugene",number,0.46,0.46,af4e.15_15.base_worst_total.alarm_test,0.005,estimate,Executed semantic selector on regenerated tables at the explicitly named alarm setting.,581,585,absolute
 N1206,237,"11. Five fixes, and the first would have rung on day one in Eugene",number,0.35,0.35,af4e.15_15.base_worst_total.review,0.005,estimate,Executed semantic selector on regenerated tables at the explicitly named alarm setting.,590,594,absolute
 N1207,237,"11. Five fixes, and the first would have rung on day one in Eugene",number,1.22,1.22,af2.final.723,0.005,estimate,Explicitly reviewed semantic binding to executed final-text evidence.,657,661,absolute
-N1208,237,"11. Five fixes, and the first would have rung on day one in Eugene",number,2,,,0.5,locator,Final document cross-reference.,892,893,absolute
+N1208,237,"11. Five fixes, and the first would have rung on day one in Eugene",number,2,,,0.5,locator,Final document cross-reference.,875,876,absolute
 N1209,239,"11. Five fixes, and the first would have rung on day one in Eugene",number,0.05,0.05,operating_range.15_15.design.kappa.1.all,0.005,estimate,Executed semantic selector on regenerated tables at the explicitly named alarm setting.,122,126,absolute
 N1210,239,"11. Five fixes, and the first would have rung on day one in Eugene",number,2,2.0,operating_range.15_15.design.kappa.5.all,0.5,estimate,Executed semantic selector on regenerated tables at the explicitly named alarm setting.,130,131,absolute
 N1211,239,"11. Five fixes, and the first would have rung on day one in Eugene",number,1,1.0,operating_range.15_15.design.test_sd_ms.1.all,0.5,estimate,Executed semantic selector on regenerated tables at the explicitly named alarm setting.,169,170,absolute
